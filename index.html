@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latihan SKD CPNS</title>
+<meta name="claude:search" content="Buku latihan SKD CPNS untuk mengejar skor 430: rencana belajar dengan target skor TWK, TIU dan TKP, latihan kilat perkalian dengan pengatur waktu, kumpulan trik berhitung cepat, contoh coretan cepat bergambar untuk TIU, latihan cepat 15 soal berwaktu dengan umpan balik langsung, sistem XP dan lencana, game kejar waktu TIU dengan soal acak, game benar-salah TWK dan game mengurutkan jawaban TKP, tombol pengingat Google Calendar, hitung mundur ujian, dan bank soal TWK, TIU (numerik, penalaran, figural bergambar) dan TKP dengan lima pilihan dan pembahasan. Tampil seperti buku tulis kotak-kotak dengan tinta biru dan coretan pena merah.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Kalam:wght@700&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: guru les yang sabar, menyemangati, jelas
+   IDEA: buku tulis kotak-kotak matematika, dikoreksi pena merah
+   PICTURE: alat latihan itu sendiri: kartu soal besar di atas kertas kotak
+   COLOUR and TYPE: kertas putih, tinta biru #1d3fa0, pena merah #d62828, stabilo kuning; Lexend + Kalam untuk coretan
+   LAYOUT: judul kecil, tab, lalu alat langsung di layar pertama */
+:root{color-scheme:light dark;--bg:light-dark(#fdfdfb,#11151f);--grid:light-dark(#dfe7f3,#1c2333);--ink:light-dark(#17213a,#e6ebf5);--blue:light-dark(#1d3fa0,#8fb0ff);--red:light-dark(#d62828,#ff7a7a);--hl:light-dark(#fff07a,#5a5210);--card:light-dark(#ffffff,#171d2b);--mute:light-dark(#5b6478,#9aa4b8);--ok:light-dark(#1d7a3e,#6fdc95)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px)}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 6px;text-wrap:balance;color:var(--blue)}
+h2{font-size:26px;line-height:1.15;margin:28px 0 10px;color:var(--blue)}
+h3{font-size:18px;margin:18px 0 6px}
+.hand{font-family:Kalam,cursive;color:var(--red)}
+.sub{color:var(--mute);margin:0 0 18px;max-width:62ch}
+nav{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:8px;margin:0 0 22px;position:sticky;top:0;padding:8px 0;background:var(--bg);z-index:5}
+nav a{flex:none;white-space:nowrap;min-height:44px;display:flex;align-items:center;padding:0 16px;border:2px solid var(--blue);border-radius:22px;color:var(--blue);text-decoration:none;font-weight:600;background:var(--card)}
+nav a[aria-current=page]{background:var(--blue);color:var(--bg)}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1.5px solid var(--grid);border-radius:14px;padding:18px;box-shadow:0 2px 0 var(--grid)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.tg .big{font-size:40px;font-weight:700;color:var(--blue);line-height:1}
+.tg small{color:var(--mute)}
+.bar{height:12px;border-radius:6px;background:var(--grid);position:relative;margin:10px 0 4px;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--blue);border-radius:6px}
+.bar b{position:absolute;top:0;bottom:0;width:3px;background:var(--red)}
+.mark{background:var(--hl);padding:0 4px;border-radius:3px}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:14px}
+td.n{text-align:right;white-space:nowrap}
+.q{font-size:clamp(40px,9vw,84px);font-weight:700;color:var(--blue);text-align:center;line-height:1.1;margin:10px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,select,input{font:inherit;font-size:16px;min-height:44px;border-radius:10px}
+button{border:2px solid var(--blue);background:var(--blue);color:var(--bg);padding:0 18px;font-weight:600;cursor:pointer}
+#msub{min-height:56px;font-size:20px;padding:0 24px}
+.paperg{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.paper{margin:0;background:var(--card);background-image:repeating-linear-gradient(transparent 0 31px,var(--grid) 31px 32px)}
+.paper svg{width:100%;height:auto;display:block}
+.paper figcaption{margin-top:8px;font-size:15px}
+.hw{font-family:Kalam,cursive;fill:var(--ink)}.hw.b,.hw .b,tspan.b{fill:var(--blue)}.r,tspan.r,.hw.r{fill:var(--red)}
+.ln{fill:none;stroke:var(--blue);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rl{fill:none;stroke:var(--red);stroke-width:2.5;stroke-linecap:round}
+.box rect{fill:none;stroke:var(--ink);stroke-width:2;rx:4}.bx rect{stroke:var(--blue)}
+.fg{width:64px;height:64px;background:var(--card);border:1.5px solid var(--grid);border-radius:8px}
+.fg .sk,.sk{fill:none;stroke:var(--ink);stroke-width:2.5}.fg .fl,.fl{fill:var(--ink);stroke:var(--ink);stroke-width:2.5}.fg .gr{fill:var(--mute);fill-opacity:.45;stroke:var(--ink);stroke-width:2.5}
+.figrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}.eq{font-size:26px;font-weight:700;color:var(--mute);padding:0 4px}
+.mtx{display:grid;grid-template-columns:repeat(3,64px);gap:6px;margin:10px 0}
+.fopts{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}.fopts button{display:flex;align-items:center;gap:8px}
+.q2{border-style:dashed;border-color:var(--red)}
+.cd .cdg{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}.cd .big{font-size:clamp(34px,6vw,48px);font-weight:700;color:var(--blue);line-height:1}.cd .big.r{color:var(--red)}.cd small{color:var(--mute)}
+.dots{display:flex;gap:4px;margin-top:8px;flex-wrap:wrap}.dot{width:14px;height:14px;border-radius:50%;border:2px solid var(--grid)}.dot.on{background:var(--ok);border-color:var(--ok)}
+.cal{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}a.gc{color:var(--blue);font-weight:600;white-space:nowrap}a.gc.big2{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border:2px solid var(--blue);border-radius:10px;text-decoration:none;background:var(--card);white-space:normal}
+.tbar{height:8px;background:var(--grid);border-radius:4px;overflow:hidden;margin:10px 0}.tbar i{display:block;height:100%;width:100%;background:var(--red)}
+.gq{font-size:20px;min-height:90px;font-weight:600}button:disabled{opacity:.45;cursor:default}.rk{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--blue);color:var(--bg);font-size:14px}
+.kg{font-size:22px;color:var(--blue);margin:26px 0 10px}#tricks>.grid{margin-bottom:6px}
+.ortu{border-left:5px solid var(--red)}.ortu p{max-width:68ch}textarea{width:100%;font:inherit;font-size:16px;border:2px solid var(--grid);border-radius:10px;padding:10px;background:var(--card);color:var(--ink);margin-top:6px}
+.ay{margin:0}.ay .ar{font-family:Amiri,serif;font-size:26px;line-height:1.9;text-align:right;color:var(--blue);margin:10px 0 4px}.ay blockquote{margin:8px 0;font-size:17px}.why{margin:8px 0 0;padding:8px 12px;background:color-mix(in srgb,var(--hl) 45%,var(--card));border-radius:6px}
+.cx{margin-top:12px;padding-top:10px;border-top:1.5px dashed var(--grid);font-size:15px}.cx p{margin:4px 0}.r2{color:var(--red);font-weight:600}
+details summary{cursor:pointer;color:var(--blue);font-weight:600;min-height:44px;display:flex;align-items:center}.kd{background:var(--card);border:1.5px solid var(--grid);border-radius:12px;padding:4px 14px;margin:10px 0}.kd[open]{padding-bottom:14px}.core{border-left:5px solid var(--blue)}.core input{width:22px;height:22px;min-height:0;vertical-align:-4px;accent-color:var(--blue)}
+.xp{padding:10px 14px;margin:-8px 0 18px}.xp .bar{margin:6px 0 0}.xp .bar i{background:linear-gradient(90deg,var(--blue),var(--red))}button.sm{min-height:36px;padding:0 12px;font-size:14px}
+#toasts{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:50;display:grid;gap:6px;pointer-events:none}.toast{background:var(--blue);color:var(--bg);padding:8px 16px;border-radius:20px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.2);animation:tin .3s ease}.toast.ok{background:var(--ok)}.exp.good{border-left-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--card))}.toast.big{background:var(--red);font-size:17px}@keyframes tin{from{transform:translateY(-12px);opacity:0}}
+.cf{position:fixed;top:-10px;width:9px;height:14px;z-index:60;animation:fall 1.8s ease-in forwards;pointer-events:none}@keyframes fall{to{top:105vh;transform:rotate(720deg)}}
+.shake{animation:shk .35s}@keyframes shk{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+@media(prefers-reduced-motion:reduce){.shake,.toast{animation:none}}
+.badges{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin-bottom:18px}.bd{background:var(--card);border:1.5px dashed var(--grid);border-radius:12px;padding:10px;display:grid;gap:2px;opacity:.6}.bd.on{opacity:1;border:2px solid var(--blue)}.bd b{font-size:22px;color:var(--red)}.bd span{font-weight:600}.bd small{color:var(--mute);font-size:13px}
+.fthd{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;position:sticky;top:60px;background:var(--card);padding:6px 0;z-index:3}#ftT{font-size:26px;color:var(--blue);font-variant-numeric:tabular-nums}#ftT.r{color:var(--red)}
+.opts button.sel{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 14%,var(--card))}button.fl2{background:var(--hl);color:var(--ink);border-color:var(--hl)}
+.ftg{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:4px;margin-top:16px}.ftg button{min-height:40px;padding:0;font-size:14px;background:var(--card);color:var(--ink);border:1.5px solid var(--grid);font-weight:400}.ftg button.an{background:var(--blue);color:var(--bg);border-color:var(--blue)}.ftg button.rg{background:var(--hl);color:var(--ink);border-color:#c9a400}.ftg button.cu{outline:3px solid var(--red);outline-offset:1px}
+/* UI polish */
+.card{border-radius:16px;box-shadow:0 1px 0 var(--grid),0 6px 18px -10px rgba(20,40,100,.25)}
+h2{display:inline-block;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--hl) 70%,transparent) 62%);padding:0 4px;margin-left:-4px}
+button{border-radius:12px;box-shadow:0 3px 0 color-mix(in srgb,var(--blue) 60%,#000);transition:transform .08s,box-shadow .08s}button:active:not(:disabled){transform:translateY(2px);box-shadow:0 1px 0 color-mix(in srgb,var(--blue) 60%,#000)}
+button.ghost{box-shadow:0 3px 0 var(--grid)}.opts button,.ftg button{box-shadow:0 2px 0 var(--grid)}
+.opts button:hover:not(:disabled){border-color:var(--blue)}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:10px}.logo{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--red);color:#fff;font:700 17px Lexend,sans-serif;transform:rotate(-6deg);box-shadow:0 3px 0 color-mix(in srgb,var(--red) 60%,#000)}
+.top .tt{flex:1}.top .tt b{display:block;color:var(--blue);font-size:17px}.top .tt small{color:var(--mute)}
+.xp{margin:0 0 14px;padding:10px 14px}
+.hero{display:none}body[data-v=rencana] .hero{display:block}
+nav.gnav{display:flex;gap:6px;position:sticky;top:0;z-index:20;background:var(--bg);padding:8px 0;margin:0 0 6px;overflow:visible}
+nav.gnav a{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px;border:2px solid var(--grid);border-radius:14px;color:var(--ink);text-decoration:none;font-weight:600;background:var(--card);padding:0 10px}
+nav.gnav a svg{width:22px;height:22px;flex:none}nav.gnav a[aria-current=page]{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 16px}.subnav:empty{display:none}.subnav a{min-height:40px;display:flex;align-items:center;padding:0 14px;border-radius:20px;background:var(--card);border:1.5px solid var(--grid);color:var(--blue);text-decoration:none;font-weight:600;font-size:15px}.subnav a[aria-current=page]{background:color-mix(in srgb,var(--blue) 14%,var(--card));border-color:var(--blue)}
+@media(max-width:700px){body{padding-bottom:84px}nav.gnav{position:fixed;left:0;right:0;bottom:0;top:auto;margin:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom));border-top:1.5px solid var(--grid);box-shadow:0 -6px 18px -12px rgba(0,0,0,.3)}nav.gnav a{flex-direction:column;gap:2px;font-size:11.5px;min-height:56px;border:0;padding:4px 2px;background:transparent}nav.gnav a[aria-current=page]{background:color-mix(in srgb,var(--blue) 14%,var(--bg));color:var(--blue)}.fthd{top:0}}
+.misi .mhd{display:flex;gap:14px;align-items:center}.ring{width:76px;height:76px;flex:none}.ring circle{fill:none;stroke-width:9}.ring .bg{stroke:var(--grid)}.ring .fg2{stroke:var(--ok);stroke-linecap:round;transition:stroke-dashoffset .6s}.ring text{font:700 18px Lexend,sans-serif;fill:var(--ink)}
+.ms{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 12px;margin-top:8px;border:1.5px solid var(--grid);border-radius:12px;text-decoration:none;color:var(--ink);background:var(--card)}.ms .ck{width:28px;height:28px;border-radius:50%;border:2.5px solid var(--grid);display:grid;place-items:center;flex:none;font-weight:700;color:#fff}.ms.ok .ck{background:var(--ok);border-color:var(--ok)}.ms.ok span{text-decoration:line-through;color:var(--mute)}.ms span{flex:1}.ms em{font-style:normal;color:var(--blue);font-weight:600;white-space:nowrap}
+.cd{margin-top:4px}
+
+.tin{display:grid;gap:4px}.tin input{font-size:22px;font-weight:700;width:100%}.ted{border:2px solid var(--blue)}
+.ayh{margin:8px 0 6px;border-left:5px solid var(--ok)}.ayh .ar{font-size:30px}.aypk{display:grid;gap:8px;margin-top:12px;max-height:360px;overflow-y:auto;padding:2px}.aypk button{text-align:left;display:grid;gap:2px;padding:10px 12px;font-weight:400;color:var(--ink)}.aypk button b{color:var(--blue)}.aypk button span{font-size:14px;color:var(--mute)}.row button.sm.on{background:var(--blue);color:var(--bg)}.aypk button.on{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--card))}
+button.ghost{background:transparent;color:var(--blue)}
+select,input{border:2px solid var(--grid);background:var(--card);color:var(--ink);padding:0 12px}
+input.ans{font-size:32px;width:min(180px,100%);text-align:center;font-weight:700}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.stat{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;color:var(--mute)}
+.stat b{color:var(--ink);font-size:22px}
+.fb{min-height:30px;text-align:center;font-weight:600}
+.opts{display:grid;gap:10px;margin-top:12px}
+.opts button{background:var(--card);color:var(--ink);border:2px solid var(--grid);text-align:left;padding:10px 14px;font-weight:400}
+.opts button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.opts button.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,var(--card))}
+.exp{margin-top:12px;padding:12px 14px;border-left:4px solid var(--red);background:color-mix(in srgb,var(--hl) 35%,var(--card));border-radius:6px;display:none}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:10px;background:var(--grid);color:var(--mute)}
+.tbl{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:2px;font-size:14px;text-align:center}
+.tbl div{padding:6px 0;background:var(--card);border-radius:4px}
+.tbl .h{font-weight:700;color:var(--blue);background:transparent}
+.tbl .x{background:var(--hl)}
+.trk h3{color:var(--blue)}.trk p{margin:4px 0}
+.ex{font-family:Kalam,cursive;color:var(--red);font-size:19px}
+.scroll{overflow-x:auto}
+@media(prefers-reduced-motion:no-preference){.pop{animation:pop .25s ease}@keyframes pop{from{transform:scale(.9);opacity:.4}}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.tbl{font-size:11px}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<div id="toasts" aria-live="polite"></div>
+<div class="wrap">
+<header class="top"><span class="logo">430</span><div class="tt"><b>Buku latihan SKD</b><small>Menuju skor 430+ · kisi-kisi 2026</small></div><button id="sndT" class="ghost sm">Suara</button></header>
+<div class="hero"><h1>Halo, pejuang 430!</h1>
+<p class="sub">Sedikit tapi setiap hari. Selesaikan misi hari ini, jaga rantai titik hijau, dan lihat skormu naik. <span class="hand">Kamu pasti bisa!</span></p></div>
+<nav class="gnav" id="gnav" aria-label="Menu utama"></nav><div class="subnav" id="subnav"></div>
+<div class="xp card"><div class="row" style="justify-content:space-between"><b id="xpL"></b><span class="sub" style="margin:0" id="xpN"></span></div><div class="bar"><i id="xpB"></i></div></div>
+
+
+<section id="v-rencana">
+<div class="grid" style="margin-bottom:8px"><div class="card misi"><div class="mhd"><svg class="ring" id="ring" viewBox="0 0 76 76" role="img" aria-label="Progres misi"></svg><div><h3 style="margin:0">Misi hari ini</h3><p class="sub" id="msub" style="margin:4px 0 0"></p></div></div><div id="mlist"></div></div><div class="card cd" id="cd"></div></div>
+<figure class="card ay ayh" id="ayHome"></figure>
+<h2>Target skor per bagian</h2>
+<p>Format SKD 2026: <b>110 soal, 100 menit</b>. Garis merah = nilai ambang batas (wajib lewat semua). Batang biru = target kita.</p>
+<div class="grid" id="targets"></div>
+<div class="row" style="margin-top:14px;justify-content:space-between"><p style="margin:0">Total target: <span class="mark"><b id="tTot">435</b></span> dari 550. TKP jadi andalan karena tidak ada jawaban bernilai nol, jadi TIU tidak harus sempurna.</p><button id="tBtn">Ubah target</button></div><div id="tEd" style="margin-top:12px"></div>
+
+<h2>Rencana 8 minggu, mulai hari ini</h2>
+<p class="sub">SKD 2026 dijadwalkan <b>2 sampai 21 Februari 2027</b> (tanggal persis tiap peserta muncul di SSCASN). Jadi kamu harus <b>siap penuh sebelum 2 Februari</b>. Setelah itu tinggal tryout ringan sampai hari ujianmu.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Minggu</th><th>Tanggal</th><th>Fokus (kisi-kisi 2026)</th><th>Lulus tahap kalau</th><th>Kalender</th></tr></thead><tbody id="plan"></tbody></table></div>
+
+<h2>Jadwal belajar untuk pekerja kantoran</h2>
+<p class="sub">Kamu kerja Senin sampai Jumat, 09.00 sampai 18.00. Belajarnya dipecah jadi sesi pendek di hari kerja (±2 jam) dan sesi panjang di akhir pekan (±5 jam). Totalnya ±16 jam seminggu, cukup untuk mengejar 430. Ketuk "+ Kalender" untuk memasang pengingat yang berulang sampai 21 Februari. Jamnya bisa diubah di Google Calendar.</p>
+<h3>Senin sampai Jumat</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Jam</th><th>Kegiatan</th><th>Kalender</th></tr></thead><tbody id="wd"></tbody></table></div>
+<h3>Sabtu dan Minggu</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Jam</th><th>Kegiatan</th><th>Kalender</th></tr></thead><tbody id="we"></tbody></table></div>
+<p class="sub" style="margin-top:10px">Kunci untuk pekerja: <b>TIU yang berat dikerjakan pagi</b> saat otak masih segar. Malam hari setelah kerja cukup latihan soal dan game. Jangan belajar sampai larut, karena kurang tidur menurunkan skor TIU.</p>
+<h3>Pengingat penting</h3>
+<div class="cal" id="cal"></div>
+
+<h2>Bagi waktu saat ujian</h2>
+<p>Kerjakan <b>TKP dulu</b> (±30 detik/soal, 23 menit), lalu <b>TWK</b> (±45 detik, 23 menit), lalu <b>TIU</b> (±75 detik, 44 menit). Sisa 10 menit untuk soal yang dilewati. Soal TIU yang macet lebih dari 2 menit: lewati, tandai, kembali nanti. Tidak ada nilai minus, jadi <span class="mark">jangan ada soal yang dikosongkan</span>.</p>
+</section>
+
+<section id="v-perkalian">
+<h2>Latihan perkalian kilat</h2>
+<div class="card">
+<div class="row" style="justify-content:center">
+<label for="lvl">Level</label>
+<select id="lvl">
+<option value="1">1. Tabel 2 sampai 5</option><option value="2">2. Tabel 6 sampai 9</option><option value="3">3. Tabel 1 sampai 10 campur</option><option value="4">4. Tabel 11 sampai 20</option><option value="5">5. Dua digit × satu digit</option><option value="6">6. Pembagian (kebalikan tabel)</option><option value="7">7. Kuadrat 11 sampai 25</option>
+</select>
+<button id="start">Mulai 60 detik</button>
+</div>
+<div class="q" id="mq" aria-live="polite">7 × 8</div>
+<div class="row" style="justify-content:center"><input class="ans" id="ma" inputmode="numeric" autocomplete="off" aria-label="Jawaban" placeholder="?"><button id="msub">Jawab</button></div>
+<div class="fb" id="mf"></div>
+<div class="stat"><span>Waktu <b id="mt">60</b></span><span>Benar <b id="mc">0</b></span><span>Salah <b id="mw">0</b></span><span>Rekor level ini <b id="mb">0</b></span></div>
+<p class="sub" style="text-align:center;margin-top:10px">Ketik jawaban lalu ketuk Jawab (atau tekan Enter). Target awal: 20 benar per menit di level 1 sampai 3 sebelum naik level.</p>
+<div id="miss"></div>
+</div>
+<h3>Tabel perkalian 1 sampai 10</h3>
+<p class="sub">Ketuk satu kotak untuk menyorot baris dan kolomnya. Hafalkan yang sering salah, biasanya 6×7, 7×8, 8×9, 6×8.</p>
+<div class="tbl" id="tbl"></div>
+</section>
+
+<section id="v-trik">
+<h2>Trik hitung cepat</h2>
+<p class="sub"><b>Tidak perlu menghafal semuanya.</b> Mulai dari 7 trik inti saja, satu per hari selama seminggu. Ketujuh trik ini sudah cukup untuk sebagian besar soal hitungan TIU. Langsung praktikkan di game Kejar Waktu TIU.</p><div id="tricks"></div>
+<h3>Pecahan yang wajib hafal</h3>
+<p><b>Kenapa harus hafal?</b> Soal TIU sering memakai persen seperti 12,5%, 37,5%, atau 62,5%. Kalau kamu tahu 37,5% = 3/8, maka 37,5% × 64 cukup dihitung 64 ÷ 8 = 8, lalu 8 × 3 = 24. Tidak perlu mengalikan 0,375 × 64. Tabel ini juga membantu soal perbandingan x dan y: 0,2 dan 1/5 langsung terlihat sama.</p>
+<div class="scroll"><table><thead><tr><th>Pecahan</th><th class="n">Desimal</th><th class="n">Persen</th></tr></thead><tbody id="frac"></tbody></table></div>
+</section>
+
+<section id="v-coretan">
+<h2>Coretan cepat untuk TIU</h2>
+<p class="sub"><b>30 pola coretan</b> yang mencakup semua materi TIU di kisi-kisi 2026: numerik (berhitung, deret angka, perbandingan kuantitatif, soal cerita), verbal (silogisme, penalaran induktif, analitis), dan figural (serial, analogi, matriks). Di ujian CAT, ada lokasi yang menyediakan kertas buram dan ada yang tidak. Alat tulis sendiri tidak boleh dibawa. Jadi latih pola coretan di bawah ini dua cara: dulu di kertas, lalu <b>bayangkan</b> menulisnya di kepala. Polanya sama, kamu cukup "melihat" kertasnya.</p>
+<div class="grid paperg">
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Coretan deret angka">
+<g class="hw" font-size="26"><text x="22" y="40">2</text><text x="76" y="40">5</text><text x="128" y="40">10</text><text x="184" y="40">17</text><text x="238" y="40">26</text><text x="292" y="40" class="r">?</text></g>
+<g class="ln"><path d="M30 48Q55 70 80 48"/><path d="M84 48Q110 70 136 48"/><path d="M138 48Q165 70 192 48"/><path d="M194 48Q220 70 246 48"/><path d="M250 48Q275 70 296 48" class="rl"/></g>
+<g class="hw b" font-size="20"><text x="44" y="94">+3</text><text x="98" y="94">+5</text><text x="152" y="94">+7</text><text x="206" y="94">+9</text><text x="258" y="94" class="r">+11</text></g>
+<g class="hw" font-size="17" fill="var(--mute)"><text x="72" y="134">+2</text><text x="126" y="134">+2</text><text x="180" y="134">+2</text><text x="234" y="134" class="r">+2</text></g>
+<circle cx="298" cy="32" r="20" class="rl" fill="none"/><text x="262" y="164" class="hw r" font-size="22">= 37</text></svg>
+<figcaption><b>Deret: tulis selisih di bawah.</b> Belum kelihatan polanya? Tulis selisih dari selisihnya. Kalau tetap aneh, coba ×, lalu cek pola loncat (suku 1, 3, 5 terpisah dari 2, 4, 6).</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Segitiga jarak kecepatan waktu">
+<path d="M90 20L160 20" class="ln" stroke-width="0"/><path d="M40 150L120 20L200 150Z" class="ln" stroke-width="3"/><path d="M68 100H172" class="ln" stroke-width="3"/><path d="M120 100V150" class="ln" stroke-width="3"/>
+<text x="110" y="80" class="hw" font-size="30">J</text><text x="78" y="138" class="hw b" font-size="26">K</text><text x="140" y="138" class="hw b" font-size="26">W</text>
+<g class="hw" font-size="18"><text x="215" y="50">J = K × W</text><text x="215" y="84">W = J ÷ K</text><text x="215" y="118">K = J ÷ W</text><text x="208" y="156" class="r" font-size="15">150 ÷ 60 = 2,5</text></g></svg>
+<figcaption><b>Kecepatan: gambar segitiga JKW.</b> Tutup huruf yang ditanya dengan jari. Yang tersisa sejajar = kali, yang atas-bawah = bagi. 2,5 jam = 2 jam 30 menit.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Kotak bagian perbandingan">
+<g class="box"><rect x="14" y="30" width="34" height="40"/><rect x="50" y="30" width="34" height="40"/><rect x="86" y="30" width="34" height="40"/></g>
+<g class="box bx"><rect x="132" y="30" width="34" height="40"/><rect x="168" y="30" width="34" height="40"/><rect x="204" y="30" width="34" height="40"/><rect x="240" y="30" width="34" height="40"/><rect x="276" y="30" width="34" height="40"/></g>
+<g class="hw" font-size="15"><text x="20" y="56">80</text><text x="56" y="56">80</text><text x="92" y="56">80</text><text x="138" y="56">80</text><text x="174" y="56">80</text><text x="210" y="56">80</text><text x="246" y="56">80</text><text x="282" y="56">80</text></g>
+<g class="hw b" font-size="20"><text x="58" y="22">A = 3</text><text x="200" y="22">B = 5</text></g>
+<g class="hw" font-size="19"><text x="14" y="110">640 ÷ 8 kotak = 80</text><text x="14" y="148" class="r">B = 5 × 80 = 400 rb</text></g></svg>
+<figcaption><b>Perbandingan: gambar kotak.</b> Satu kotak = satu bagian. Total dibagi jumlah kotak, lalu hitung kotak yang ditanya. Nol di belakang (000) cukup ditulis "rb".</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Coretan diskon dengan membuang nol">
+<g class="hw" font-size="21"><text x="14" y="36">200.000 → <tspan class="b">200</tspan></text><text x="14" y="76">200 × 0,8 = 160</text><text x="14" y="114">160 × 0,9 = 144</text><text x="14" y="154" class="r">→ Rp144.000</text></g>
+<path d="M44 30L96 30" class="rl"/><text x="200" y="76" class="hw" font-size="16" fill="var(--mute)">diskon 20%</text><text x="200" y="114" class="hw" font-size="16" fill="var(--mute)">diskon 10%</text></svg>
+<figcaption><b>Persen dan uang: buang nol dulu.</b> Hitung dengan angka kecil, kembalikan nolnya di akhir. Diskon 20% artinya bayar 0,8 dari harga.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Coretan pekerja berbalik nilai dan rata-rata">
+<g class="hw" font-size="19"><text x="10" y="32" class="b" font-size="15">orang × hari = tetap</text><text x="14" y="64">6 × 12 = 72</text><text x="14" y="96">9 × ? = 72 → <tspan class="r">8</tspan></text>
+<text x="176" y="32" class="b" font-size="15">jumlah = rata × n</text><text x="176" y="64">5 × 12 = 60</text><text x="176" y="96">6 × 13 = 78</text><text x="176" y="130" class="r">78 − 60 = 18</text></g>
+<path d="M164 14V150" class="ln" stroke-dasharray="4 6"/></svg>
+<figcaption><b>Pekerja dan rata-rata: ubah jadi jumlah.</b> Pekerja: kalikan dulu, lalu bagi. Rata-rata: jangan hitung rata-ratanya, hitung jumlahnya.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Kotak posisi untuk soal urutan">
+<g class="box"><rect x="14" y="40" width="54" height="54"/><rect x="74" y="40" width="54" height="54"/><rect x="134" y="40" width="54" height="54"/><rect x="194" y="40" width="54" height="54"/><rect x="254" y="40" width="54" height="54"/></g>
+<g class="hw" font-size="14" fill="var(--mute)"><text x="36" y="30">1</text><text x="96" y="30">2</text><text x="156" y="30">3</text><text x="216" y="30">4</text><text x="276" y="30">5</text></g>
+<g class="hw" font-size="30"><text x="32" y="78" class="r">E</text><text x="272" y="78" class="r">C</text><text x="92" y="78" class="b">A</text><text x="152" y="78" class="b">D</text><text x="212" y="78">B</text></g>
+<text x="14" y="140" class="hw" font-size="17">isi yang pasti dulu, lalu sisanya</text></svg>
+<figcaption><b>Analitis urutan: gambar kotak posisi.</b> Isi syarat yang pasti dulu (paling depan, paling belakang), lalu syarat yang "tepat di belakang", terakhir sisanya.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Cek angka satuan">
+<g class="hw" font-size="22"><text x="14" y="38">6<tspan class="r">7</tspan> × 4<tspan class="r">3</tspan> = ?</text><text x="14" y="80"><tspan class="r">7 × 3 = 21</tspan> → akhiran 1</text></g>
+<g class="hw" font-size="19"><text x="14" y="120">A. 2.871</text><text x="120" y="120" class="r">B. 2.881 ✓</text><text x="14" y="156">C. 2.884</text><text x="120" y="156">D. 2.876</text></g>
+<path d="M12 114L94 114M12 150L94 150M118 150L200 150" class="rl" opacity=".7"/></svg>
+<figcaption><b>Pilihan jawaban: coret dari angka satuan.</b> Sering tinggal satu pilihan yang akhirannya cocok, tanpa menghitung penuh. Bisa juga dengan perkiraan: 67 × 43 ≈ 70 × 40 = 2.800.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Urutan cek soal gambar">
+<g class="hw" font-size="20"><text x="14" y="32" class="b">Soal gambar, cek urut:</text><text x="14" y="66">1. jumlah benda</text><text x="14" y="98">2. bentuk / sisi</text><text x="14" y="130">3. arah putar</text><text x="14" y="162">4. warna isi</text></g>
+<g transform="translate(210 40)"><circle cx="10" cy="10" r="7" class="fl"/><circle cx="30" cy="10" r="7" class="fl"/><circle cx="50" cy="10" r="7" class="fl"/></g>
+<polygon points="250,78 262,100 238,100" class="sk"/><rect x="272" y="80" width="20" height="20" class="sk"/>
+<path d="M240 125L260 125M254 119L260 125L254 131" class="ln" stroke-width="3"/><path d="M280 135L280 115M274 121L280 115L286 121" class="ln" stroke-width="3"/>
+<circle cx="250" cy="155" r="9" class="sk"/><circle cx="280" cy="155" r="9" class="fl"/></svg>
+<figcaption><b>Figural: cek satu sifat dalam satu waktu.</b> Bandingkan baris ke kanan, lalu kolom ke bawah. Begitu satu sifat cocok, langsung coret pilihan yang tidak punya sifat itu.</figcaption></figure>
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Deret selang-seling">
+<g class="hw" font-size="24"><text x="10" y="70" class="b">3</text><text x="50" y="70">10</text><text x="96" y="70" class="b">5</text><text x="136" y="70">20</text><text x="182" y="70" class="b">7</text><text x="222" y="70">40</text><text x="278" y="70" class="r">?</text></g>
+<g class="ln"><path d="M16 44Q58 10 100 44"/><path d="M102 44Q144 10 186 44"/><path d="M188 44Q234 10 282 44" stroke-dasharray="4 4"/></g>
+<g class="rl" opacity=".8"><path d="M62 82Q104 118 146 82"/><path d="M148 82Q190 118 232 82"/></g>
+<g class="hw" font-size="17"><text x="44" y="20" class="b">+2</text><text x="132" y="20" class="b">+2</text><text x="226" y="20" class="b">+2</text><text x="92" y="122" class="r">×2</text><text x="180" y="122" class="r">×2</text><text x="200" y="160" class="r" font-size="22">? = 9</text></g></svg>
+<figcaption><b>Selang-seling: dua warna.</b> Lengkungkan suku ganjil di atas dan suku genap di bawah. Ternyata ada dua deret: +2 dan ×2. Posisi "?" ganjil, jadi 7 + 2 = 9.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Deret kali lalu tambah">
+<g class="hw" font-size="26"><text x="14" y="50">2</text><text x="80" y="50">5</text><text x="140" y="50">11</text><text x="208" y="50">23</text><text x="280" y="50" class="r">?</text></g>
+<g class="ln"><path d="M26 58Q54 84 82 58"/><path d="M92 58Q118 84 144 58"/><path d="M160 58Q186 84 210 58"/><path d="M228 58Q256 84 282 58" class="rl"/></g>
+<g class="hw b" font-size="16"><text x="30" y="100">×2+1</text><text x="96" y="100">×2+1</text><text x="164" y="100">×2+1</text><text x="236" y="100" class="r">×2+1</text></g>
+<text x="14" y="150" class="hw" font-size="17">selisih 3, 6, 12 → <tspan class="r">dobel</tspan> → ? = 47</text></svg>
+<figcaption><b>Selisihnya ikut dobel? Coba "kali lalu tambah".</b> Selisih 3, 6, 12 berlipat dua, tanda polanya ×2 + 1. Jadi 23 × 2 + 1 = 47.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Perbandingan kuantitatif dengan desimal">
+<g class="hw" font-size="22"><text x="30" y="36" class="b">x</text><text x="200" y="36" class="b">y</text><text x="14" y="76">3/8</text><text x="186" y="76">0,4</text><text x="14" y="114">0,375</text><text x="186" y="114">0,400</text></g>
+<path d="M160 20V130" class="ln" stroke-dasharray="4 6"/><text x="150" y="114" class="hw r" font-size="26">&lt;</text>
+<path d="M186 120H250" class="rl"/><text x="14" y="158" class="hw r" font-size="17">samakan jumlah angka desimal</text></svg>
+<figcaption><b>Perbandingan x dan y: tulis berdampingan.</b> Ubah keduanya ke bentuk yang sama (desimal 3 angka), lalu bandingkan dari kiri. 0,375 &lt; 0,400, jadi x &lt; y.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Diagram lingkaran silogisme">
+<circle cx="110" cy="85" r="70" class="ln" stroke-width="2.5"/><circle cx="90" cy="90" r="30" class="ln" stroke="var(--ink)"/><circle cx="185" cy="80" r="45" class="rl"/>
+<g class="hw" font-size="22"><text x="80" y="98">A</text><text x="70" y="36" class="b">B</text><text x="200" y="86" class="r">C</text></g>
+<g class="hw" font-size="16"><text x="232" y="116" font-size="15">A dan C</text><text x="232" y="138" class="r" font-size="15">belum tentu</text><text x="232" y="160" class="r" font-size="15">bertemu</text></g></svg>
+<figcaption><b>Silogisme: gambar lingkaran.</b> "Semua A adalah B" = A di dalam B. "Sebagian B adalah C" = C memotong B. Kalau C bisa digambar tanpa menyentuh A, berarti tidak ada kesimpulan pasti tentang A dan C.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Tabel umur">
+<g class="hw" font-size="18"><text x="80" y="28" class="b">sekarang</text><text x="200" y="28" class="b">+10 thn</text><text x="10" y="64">anak</text><text x="10" y="100">ayah</text><text x="100" y="64">x</text><text x="100" y="100">3x</text><text x="206" y="64">x + 10</text><text x="206" y="100">3x + 10</text>
+<text x="10" y="138">3x + 10 = 2(x + 10)</text><text x="10" y="164" class="r">x = 10 → ayah 30</text></g>
+<path d="M66 40H300M66 76H300M180 12V112M66 12V112" class="ln" stroke-width="1.5"/></svg>
+<figcaption><b>Soal umur: tabel sekarang dan nanti.</b> Tulis umur sekarang dengan x, tambahkan tahunnya di kolom kanan, baru buat persamaan dari kalimat "2 kali".</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Kotak pekerjaan kerja bersama">
+<g class="box"><rect x="14" y="30" width="44" height="40"/><rect x="62" y="30" width="44" height="40"/><rect x="110" y="30" width="44" height="40"/><rect x="158" y="30" width="44" height="40"/><rect x="206" y="30" width="44" height="40"/><rect x="254" y="30" width="44" height="40"/></g>
+<g class="hw" font-size="16"><text x="30" y="56" class="b">A</text><text x="76" y="56" class="r">B</text><text x="124" y="56" class="r">B</text><text x="172" y="56" class="b">A</text><text x="220" y="56" class="r">B</text><text x="268" y="56" class="r">B</text></g>
+<text x="14" y="20" class="hw" font-size="15" fill="var(--mute)">pekerjaan = 6 kotak</text>
+<g class="hw" font-size="18"><text x="14" y="104"><tspan class="b">A 6 jam</tspan> → 1 kotak/jam</text><text x="14" y="130"><tspan class="r">B 3 jam</tspan> → 2 kotak/jam</text><text x="14" y="160">bersama 3 kotak/jam → <tspan class="r">2 jam</tspan></text></g></svg>
+<figcaption><b>Kerja bersama: ubah jadi kotak.</b> Pilih jumlah kotak yang habis dibagi kedua waktu (KPK 6 dan 3 = 6). Hitung kotak per jam masing-masing, jumlahkan, lalu bagi.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Mulai dari 100">
+<g class="hw" font-size="26"><text x="14" y="66" class="b">100</text><text x="120" y="66">120</text><text x="236" y="66" class="r">96</text></g>
+<g class="ln"><path d="M62 56H112M104 50L112 56L104 62"/><path d="M172 56H228M220 50L228 56L220 62"/></g>
+<g class="hw" font-size="16"><text x="58" y="26">naik 20%</text><text x="166" y="26">turun 20%</text></g>
+<text x="14" y="110" class="hw" font-size="19">120 × 0,8 = 96</text><text x="14" y="150" class="hw r" font-size="20">100 → 96 = turun 4%</text></svg>
+<figcaption><b>Soal persen tanpa angka: mulai dari 100.</b> Kalau harga awal tidak disebut, anggap 100. Hasil akhirnya langsung terbaca sebagai persen.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Untung rugi dari harga jual">
+<g class="box"><rect x="14" y="26" width="110" height="44"/></g><g class="box bx"><rect x="170" y="26" width="136" height="44"/></g>
+<g class="hw" font-size="18"><text x="24" y="54">modal 100%</text><text x="180" y="54">jual 115%</text></g>
+<path d="M128 48H164M156 42L164 48L156 54" class="ln"/>
+<g class="hw" font-size="19"><text x="14" y="108">115% = 230.000</text><text x="14" y="146" class="r">modal = 230.000 ÷ 1,15 = 200.000</text></g></svg>
+<figcaption><b>Untung rugi: modal selalu 100%.</b> Untung 15% artinya harga jual = 115% modal. Rugi 10% artinya harga jual = 90% modal. Cari yang ditanya dari situ.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Rata-rata gabungan">
+<g class="hw" font-size="18"><text x="14" y="32" class="b">kelompok</text><text x="120" y="32" class="b">orang × rata</text><text x="250" y="32" class="b">jumlah</text>
+<text x="14" y="58">A</text><text x="120" y="58">20 × 70</text><text x="250" y="58">1.400</text><text x="14" y="86">B</text><text x="120" y="86">30 × 80</text><text x="250" y="86">2.400</text>
+<text x="14" y="124">total</text><text x="120" y="124">50 orang</text><text x="250" y="124">3.800</text></g><path d="M10 98H310" class="rl"/>
+<text x="120" y="160" class="hw r" font-size="18">3.800 ÷ 50 = 76</text></svg>
+<figcaption><b>Rata-rata gabungan: tabel 3 kolom.</b> Jangan rata-ratakan 70 dan 80 jadi 75. Kalikan dulu menjadi jumlah, tambahkan, baru bagi dengan total orang.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Dua kendaraan berpapasan">
+<path d="M20 70H300" class="ln" stroke-width="3"/><circle cx="20" cy="70" r="6" class="fl"/><circle cx="300" cy="70" r="6" class="fl"/>
+<g class="hw" font-size="18"><text x="12" y="98" class="b">A</text><text x="292" y="98" class="b">B</text><text x="128" y="98">120 km</text><text x="30" y="36" class="b">40 km/jam →</text><text x="186" y="36" class="r">← 20 km/jam</text>
+<text x="14" y="134" font-size="16">saling mendekat → kecepatan dijumlah</text><text x="14" y="164" class="r">120 ÷ (40 + 20) = 2 jam</text></g></svg>
+<figcaption><b>Berpapasan: jumlahkan kecepatan.</b> Kalau berlawanan arah dan saling mendekat, kecepatannya dijumlah. Kalau searah dan saling menyusul, kecepatannya dikurangi.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="KPK untuk bertemu lagi">
+<g class="hw" font-size="20"><text x="14" y="40" class="b">A tiap 4:</text><text x="120" y="40">4</text><text x="160" y="40">8</text><text x="198" y="40" class="r">12</text><text x="244" y="40">16</text>
+<text x="14" y="90" class="b">B tiap 6:</text><text x="120" y="90">6</text><text x="198" y="90" class="r">12</text><text x="244" y="90">18</text></g>
+<rect x="190" y="18" width="40" height="84" rx="10" class="rl"/>
+<text x="14" y="146" class="hw" font-size="19">bertemu lagi tiap <tspan class="r">12 menit</tspan> (KPK)</text></svg>
+<figcaption><b>"Bersamaan lagi kapan?": daftar kelipatan.</b> Tulis kelipatan masing-masing ke kanan sampai ada angka yang sama. Itu KPK-nya. Biasanya cukup 3 sampai 4 angka.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Pola penalaran induktif">
+<g class="hw" font-size="18"><text x="14" y="32">2022 hujan &gt; 300 → banjir</text><text x="14" y="60">2023 hujan &gt; 300 → banjir</text><text x="14" y="88">2024 hujan &gt; 300 → banjir</text><text x="14" y="122" class="b">2026 hujan 350 → ?</text><text x="14" y="158" class="r">"kemungkinan besar" ✓   "pasti" ✗</text></g>
+<g class="rl"><path d="M262 22l6 8 12-14"/><path d="M262 50l6 8 12-14"/><path d="M262 78l6 8 12-14"/></g></svg>
+<figcaption><b>Penalaran induktif: tulis polanya ke bawah.</b> Pola dari beberapa kejadian hanya memberi kemungkinan. Pilih jawaban dengan kata "kemungkinan besar" atau "cenderung", dan coret yang memakai kata "pasti" atau "selalu".</figcaption></figure>
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Suku ke-n">
+<g class="hw" font-size="22"><text x="14" y="34">3, 7, 11, … <tspan class="b">U₂₀ = ?</tspan></text><text x="14" y="76" font-size="20">beda 4 · langkah 20 − 1 = <tspan class="r">19</tspan></text><text x="14" y="118">U₂₀ = 3 + 19 × 4</text><text x="14" y="160" class="r">= 3 + 76 = 79</text></g>
+<g class="ln"><path d="M24 44Q40 56 56 44"/><path d="M60 44Q76 56 92 44"/></g></svg>
+<figcaption><b>Suku ke-n: hitung langkahnya.</b> Dari suku ke-1 ke suku ke-n ada (n − 1) langkah. Deret tambah: pertama + langkah × beda. Deret kali: pertama × rasio pangkat langkah.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Persen jadi pecahan">
+<g class="hw" font-size="22"><text x="14" y="34">37,5% × 64</text><text x="14" y="76"><tspan class="b">37,5% = 3/8</tspan></text><text x="14" y="118">64 ÷ 8 = 8</text><text x="14" y="160" class="r">8 × 3 = 24</text></g>
+<g class="hw" font-size="16" fill="var(--mute)"><text x="180" y="34">hafalan:</text><text x="180" y="62">12,5% = 1/8</text><text x="180" y="88">25% = 1/4</text><text x="180" y="114">62,5% = 5/8</text><text x="180" y="140">75% = 3/4</text></g>
+<path d="M168 16V150" class="ln" stroke-dasharray="4 6"/></svg>
+<figcaption><b>Persen sulit: ganti jadi pecahan.</b> Bagi dengan penyebut dulu, baru kali pembilang. Angka jadi kecil dan tidak perlu menghitung koma.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Coba angka untuk perbandingan">
+<g class="hw" font-size="20"><text x="14" y="26" class="b">x &gt; 0. Bandingkan x² dan x</text><text x="14" y="62">coba x = 2 → 4 &gt; 2</text><text x="14" y="94">coba x = ½ → ¼ &lt; ½</text><text x="14" y="134" class="r">hasilnya beda → tidak dapat</text><text x="14" y="160" class="r">ditentukan</text></g>
+<g class="rl"><path d="M236 50l6 8 12-14"/></g><path d="M236 80l16 16M252 80l-16 16" class="rl"/></svg>
+<figcaption><b>Perbandingan dengan huruf: coba 2 angka.</b> Coba angka besar (2) dan pecahan (½), kadang juga 1 dan bilangan negatif bila boleh. Kalau hasilnya berbeda, jawabannya "tidak dapat ditentukan".</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Jika maka dengan panah">
+<g class="hw" font-size="24"><text x="14" y="36"><tspan class="b">P</tspan> → <tspan class="b">Q</tspan></text></g>
+<g class="hw" font-size="16" fill="var(--mute)"><text x="96" y="34">jika hujan → jalan basah</text></g>
+<g class="hw" font-size="20"><text x="14" y="72">P ada → Q ada</text><text x="14" y="102">Q tidak ada → P tidak ada</text><text x="14" y="132">Q ada → P ?</text><text x="14" y="162">P tidak ada → Q ?</text></g>
+<g class="rl"><path d="M262 62l6 8 12-14"/><path d="M262 92l6 8 12-14"/></g><g class="hw r" font-size="16"><text x="200" y="132">belum tentu</text><text x="200" y="162">belum tentu</text></g></svg>
+<figcaption><b>Jika–maka: gambar panah.</b> Panah hanya berjalan satu arah. Boleh maju (P maka Q) atau mundur sambil dinegasikan (tidak Q maka tidak P). Selain itu, jawabannya "belum tentu".</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Tabel logika">
+<g class="hw" font-size="17"><text x="110" y="28" class="b">Renang</text><text x="180" y="28" class="b">Catur</text><text x="246" y="28" class="b">Musik</text><text x="14" y="66">Ani</text><text x="14" y="106">Budi</text><text x="14" y="146">Cici</text></g>
+<path d="M90 40H310M90 80H310M90 120H310M90 160H310M90 40V160M164 40V160M236 40V160M310 40V160" class="ln" stroke-width="1.5"/>
+<g class="hw" font-size="24"><text x="118" y="68" class="r">✗</text><text x="190" y="68" class="b">✓</text><text x="262" y="68" class="r">✗</text><text x="118" y="108" class="b">✓</text><text x="190" y="108" class="r">✗</text><text x="262" y="108" class="r">✗</text><text x="118" y="148" class="r">✗</text><text x="190" y="148" class="r">✗</text><text x="262" y="148" class="b">✓</text></g></svg>
+<figcaption><b>Siapa punya apa: tabel centang.</b> Isi tanda ✗ dari petunjuk "tidak/bukan" dulu. Baris atau kolom yang tinggal satu kotak kosong pasti ✓. Setiap ✓ membuat sisa kotak di baris dan kolomnya jadi ✗.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Duduk melingkar">
+<circle cx="90" cy="84" r="52" class="ln" stroke-width="2.5"/>
+<g class="hw" font-size="22"><text x="82" y="24" class="b">A</text><text x="150" y="92" class="b">B</text><text x="82" y="162" class="b">C</text><text x="10" y="92" class="r">D</text></g>
+<path d="M124 38Q144 52 148 66M142 58L148 66L152 56" class="rl"/>
+<g class="hw" font-size="16"><text x="190" y="40">A berhadapan C</text><text x="190" y="66">B tepat setelah A</text><text x="190" y="86" font-size="14">(searah jarum jam)</text><text x="190" y="124" class="r">sisa kursi = D</text><text x="190" y="150" class="r">B berhadapan D</text></g></svg>
+<figcaption><b>Duduk melingkar: gambar lingkaran dan kursinya.</b> Taruh orang pertama di atas, lalu isi yang "berhadapan" (seberang lingkaran), kemudian "tepat di sebelah". Gambar panah arah jarum jam supaya tidak tertukar.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Peluang kelereng">
+<g><circle cx="24" cy="40" r="11" class="rl" fill="var(--red)"/><circle cx="52" cy="40" r="11" fill="var(--red)"/><circle cx="80" cy="40" r="11" fill="var(--red)"/><circle cx="116" cy="40" r="11" fill="var(--blue)"/><circle cx="144" cy="40" r="11" fill="var(--blue)"/><circle cx="172" cy="40" r="11" fill="var(--blue)"/><circle cx="200" cy="40" r="11" fill="var(--blue)"/><circle cx="228" cy="40" r="11" fill="var(--blue)"/></g>
+<g class="hw" font-size="20"><text x="14" y="86"><tspan class="r">3 merah</tspan> + <tspan class="b">5 biru</tspan> = 8</text><text x="14" y="124" font-size="18">peluang = diminta ÷ semua</text><text x="14" y="160" class="r">= 3/8</text></g></svg>
+<figcaption><b>Peluang: gambar bendanya.</b> Peluang = banyak yang diminta ÷ banyak semua kemungkinan. Contoh lain: dadu punya 6 sisi, jadi peluang muncul angka genap = 3/6 = 1/2.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Analogi gambar">
+<rect x="14" y="20" width="54" height="54" class="sk"/><rect x="100" y="34" width="26" height="26" class="fl"/><path d="M76 47H94M88 41L94 47L88 53" class="ln"/>
+<circle cx="190" cy="47" r="27" class="sk"/><path d="M224 47H242M236 41L242 47L236 53" class="ln"/><circle cx="270" cy="47" r="13" class="fl"/>
+<text x="150" y="56" class="hw" font-size="24" fill="var(--mute)">=</text>
+<g class="hw" font-size="18"><text x="14" y="112">tulis perubahannya:</text><text x="14" y="140" class="b">besar → kecil, putih → hitam</text><text x="14" y="166" class="r" font-size="16">bentuk tetap → lingkaran kecil hitam</text></g></svg>
+<figcaption><b>Analogi gambar: tulis perubahannya dengan kata.</b> Lihat pasangan pertama, tulis apa saja yang berubah (ukuran, warna, arah, jumlah). Terapkan perubahan yang sama ke gambar ketiga.</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Matriks gambar">
+<g transform="translate(14 10)"><path d="M0 0H150V150H0ZM50 0V150M100 0V150M0 50H150M0 100H150" class="ln" stroke-width="1.5"/>
+<circle cx="25" cy="25" r="14" class="sk"/><rect x="61" y="11" width="28" height="28" class="gr"/><polygon points="125,10 140,38 110,38" class="fl"/>
+<rect x="11" y="61" width="28" height="28" class="sk"/><polygon points="75,60 90,88 60,88" class="gr"/><circle cx="125" cy="75" r="14" class="fl"/>
+<polygon points="25,110 40,138 10,138" class="sk"/><circle cx="75" cy="125" r="14" class="gr"/><text x="117" y="137" class="hw r" font-size="34">?</text></g>
+<g class="hw" font-size="16"><text x="182" y="36">tiap baris: ○ □ △</text><text x="182" y="60">sekali saja</text><text x="182" y="96" class="b">kolom 3 = hitam</text><text x="182" y="140" class="r">? = □ hitam</text></g></svg>
+<figcaption><b>Matriks gambar: cek baris, lalu kolom.</b> Cari sifat yang tetap di setiap baris (bentuk muncul sekali), lalu sifat di setiap kolom (warna). Gabungkan keduanya untuk kotak "?".</figcaption></figure>
+
+<figure class="card paper"><svg viewBox="0 -4 320 184" role="img" aria-label="Serial rotasi">
+<g transform="translate(6 10) scale(.9)"><path d="M30 8L46 28H35V52H25V28H14Z" class="sk"/></g>
+<g transform="translate(66 10) scale(.9)"><path d="M30 8L46 28H35V52H25V28H14Z" class="sk" transform="rotate(45 30 30)"/></g>
+<g transform="translate(126 10) scale(.9)"><path d="M30 8L46 28H35V52H25V28H14Z" class="sk" transform="rotate(90 30 30)"/></g>
+<g transform="translate(186 10) scale(.9)"><path d="M30 8L46 28H35V52H25V28H14Z" class="sk" transform="rotate(135 30 30)"/></g>
+<text x="268" y="50" class="hw r" font-size="34">?</text>
+<g class="hw b" font-size="16"><text x="44" y="86">+45°</text><text x="104" y="86">+45°</text><text x="164" y="86">+45°</text><text x="226" y="86" class="r">+45°</text></g>
+<g class="hw" font-size="19"><text x="14" y="128">0° → 45° → 90° → 135° → <tspan class="r">180°</tspan></text><text x="14" y="160" class="r">? = panah menghadap ke bawah</text></g></svg>
+<figcaption><b>Serial gambar berputar: tulis derajatnya.</b> Ubah setiap gambar jadi angka derajat (atas 0°, kanan 90°, bawah 180°, kiri 270°). Soal gambar berubah jadi deret angka biasa.</figcaption></figure>
+</div>
+
+<h2>Cara menjawab cepat di waktu singkat</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Kebiasaan</th><th>Kenapa cepat</th></tr></thead><tbody>
+<tr><td>Baca pertanyaannya dulu (kalimat terakhir), baru ceritanya</td><td>Kamu tahu angka mana yang penting dan bisa langsung lompati yang tidak dipakai</td></tr>
+<tr><td>Lirik pilihan A sampai E sebelum menghitung</td><td>Kalau pilihannya jauh berbeda, cukup dengan perkiraan. Kalau mirip, cek angka satuan</td></tr>
+<tr><td>Masukkan pilihan ke soal (coba-coba dari C)</td><td>Untuk soal umur atau persamaan, menguji 1 sampai 2 pilihan sering lebih cepat dari rumus. Mulai dari C, karena nilai tengah langsung memberi tahu harus naik atau turun</td></tr>
+<tr><td>Ubah persen jadi pecahan</td><td>Kali satu angka lalu bagi, bukan kali desimal panjang (lihat tab Trik)</td></tr>
+<tr><td>Batas 75 detik per soal TIU</td><td>Lewat 2 menit: pilih jawaban paling masuk akal, tandai, lanjut. Kembali kalau ada sisa waktu</td></tr>
+<tr><td>Isi semua soal</td><td>Salah atau kosong sama-sama 0, jadi menebak tidak ada ruginya</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="v-soal">
+<h2>Soal latihan dengan pembahasan</h2>
+<div class="card">
+<div class="row"><label for="cat">Jenis soal</label><select id="cat"></select><label for="nq">Jumlah</label><select id="nq"><option>10</option><option>20</option><option>30</option></select><button id="go">Mulai 10 soal</button></div>
+<div id="quiz" style="margin-top:16px"><p class="sub">Pilih jenis soal lalu tekan Mulai. Lima pilihan A sampai E seperti ujian asli. TWK dan TIU: benar 5, salah 0. TKP: setiap pilihan bernilai 1 sampai 5. Target waktu: TKP 30 detik, TWK 45 detik, TIU 75 detik per soal.</p></div>
+</div>
+<p class="sub" id="hist" style="margin-top:12px"></p>
+</section>
+<section id="v-semangat">
+<h2>Semangat: untuk siapa kamu berjuang</h2>
+<div class="card ortu">
+<h3>Untuk Bapak dan Ibu</h3>
+<p>Ingat lagi berapa pagi Bapak berangkat kerja sebelum matahari terbit, dan berapa malam Ibu terjaga waktu kamu sakit. Mereka tidak pernah menghitung lelahnya. Satu jam belajarmu malam ini kecil sekali dibandingkan bertahun-tahun pengorbanan mereka.</p>
+<p>Bayangkan hari pengumuman nanti. Kamu menunjukkan layar HP ke Bapak dan Ibu, lalu melihat mata mereka berkaca-kaca. <b>Hari itu dibangun dari malam-malam seperti malam ini.</b></p>
+<p>Kalau rasa malas datang, ingat: kamu tidak belajar hanya untuk dirimu sendiri. Setiap soal yang kamu kerjakan adalah caramu bilang "terima kasih" kepada mereka.</p>
+<label for="why" style="font-weight:600;display:block;margin-top:12px">Tulis alasanmu sendiri (muncul di atas tab Rencana setiap hari)</label>
+<textarea id="why" rows="3" placeholder="Contoh: Aku ingin Ibu tidak perlu bekerja lagi dan Bapak bisa bangga."></textarea>
+</div>
+
+<h2>Ayat Al-Qur'an</h2>
+<div class="grid ayat" id="ayat"></div>
+<h2>Hadis Rasulullah ﷺ</h2>
+<div class="grid ayat" id="hadis"></div>
+<p class="sub" style="margin-top:14px">Terjemahan ayat mengikuti makna terjemahan Kemenag. Untuk bacaan lengkap, buka <a href="https://quran.kemenag.go.id" target="_blank" rel="noopener">quran.kemenag.go.id</a>.</p>
+</section>
+
+<section id="v-cepat">
+<h2>Latihan cepat</h2>
+<div class="card">
+<p>15 soal campur: 5 TWK, 5 TIU, 5 TKP. Setiap soal punya batas waktu seperti di ujian (TKP 30 detik, TWK 45 detik, TIU 75 detik). Setelah menjawab, langsung terlihat benar atau salah beserta jawaban yang benar. Kalau waktu habis, soal dianggap kosong.</p>
+<div id="lc"><div class="row" style="justify-content:center"><button id="lcP">Mulai latihan cepat</button></div></div>
+</div>
+<p class="sub" id="lcH" style="margin-top:12px"></p>
+</section>
+
+<section id="v-tryout">
+<h2>Full test SKD</h2>
+<div id="ft" class="card"></div>
+<p class="sub" id="ftH" style="margin-top:12px"></p>
+</section>
+
+<section id="v-game">
+<h2>Game TIU, TWK, dan TKP</h2>
+<p class="sub">Setiap game memberi XP. Kumpulkan XP untuk naik pangkat dari Pejuang Pemula sampai Legenda SKD, dan buka lencana di bawah.</p>
+<div class="badges" id="badges"></div>
+<div class="grid">
+<div class="card" style="grid-column:1/-1">
+<h3>Kejar Waktu TIU</h3>
+<p class="sub">Waktu awal 90 detik. Jawaban benar menambah 2 detik, jawaban salah memotong 5 detik. Soalnya dibuat acak, jadi tidak pernah habis: berhitung, deret angka, dan perbandingan kuantitatif (TIU numerik 2026).</p>
+<div class="row"><label for="tm2">Jenis</label><select id="tm2"><option value="mix">Campur</option><option value="h">Berhitung cepat</option><option value="d">Deret angka</option><option value="p">Perbandingan kuantitatif</option></select><button id="tgP">Main</button></div>
+<div class="stat" style="margin-top:12px"><span>Waktu <b id="tgT">90</b></span><span>Skor <b id="tgS">0</b></span><span>Beruntun <b id="tgK">0</b></span><span>Rekor <b id="tgB">0</b></span></div>
+<div class="tbar"><i id="tgBar"></i></div>
+<p class="tag" id="tgC"></p>
+<p class="q" id="tgQ" style="font-size:clamp(26px,6vw,48px)">Ketuk Main untuk mulai</p>
+<div class="opts fopts" id="tgO"></div>
+<p class="fb" id="tgF"></p>
+</div>
+
+<div class="card">
+<h3>Kilat TWK: benar atau salah</h3>
+<p class="sub">Makin beruntun, waktunya makin singkat (8 sampai 4 detik), 3 nyawa. Benar beruntun memberi bonus. Semua dari 5 topik TWK 2026.</p>
+<div class="row" style="justify-content:space-between"><span>Nyawa <b id="gl">❤❤❤</b></span><span>Skor <b id="gs">0</b></span><span>Rekor <b id="gb">0</b></span></div>
+<div class="tbar"><i id="gt"></i></div>
+<p class="tag" id="ga"></p>
+<p id="gq" class="gq">Tekan Main untuk mulai.</p>
+<div class="row" style="justify-content:center"><button id="gB" class="ghost">Benar</button><button id="gS" class="ghost">Salah</button><button id="gP">Main</button></div>
+<p class="fb" id="gf"></p>
+</div>
+<div class="card">
+<h3>Urutkan TKP: dari terbaik ke terburuk</h3>
+<p class="sub">Ketuk 5 pilihan berurutan, mulai dari yang paling baik (5 poin). Ini melatih rasa "jawaban terbaik" seperti di ujian.</p>
+<div id="tk"><div class="row" style="justify-content:center"><button id="tkP">Main</button></div></div>
+<p class="sub" id="tkb"></p>
+</div>
+</div>
+</section>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const PR=['Mantap, benar!','Hebat, jawabanmu tepat!','Keren, lanjutkan!','Tepat sekali!','Luar biasa!','Masya Allah, benar!','Kamu makin jago!','Pintar! Pertahankan!'];const praise=()=>PR[Math.floor(Math.random()*PR.length)];
+const ansTxt=(q,i)=>{const t=String(q[2][i]);return'ABCDE'[i]+'. '+(t.includes('<svg')?'(gambar yang ditandai hijau)':t)};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* targets */
+const TDEF={TWK:110,TIU:120,TKP:205};const getT=()=>Object.assign({},TDEF,store.get('skd-target',{}));
+const T=[{n:'TWK',soal:30,max:150,pg:65,st:5},{n:'TIU',soal:35,max:175,pg:80,st:5},{n:'TKP',soal:45,max:225,pg:166,st:1}];
+const PRE={400:[95,105,200],430:[105,120,205],450:[110,130,210],480:[120,145,215],500:[130,155,215]};
+const note=(x,t)=>x.n==='TKP'?`rata-rata ${(t/45).toLocaleString('id-ID',{maximumFractionDigits:2})} per soal`:`${t/5} benar dari ${x.soal}`;
+const drawTargets=()=>{const tg=getT(),tot=tg.TWK+tg.TIU+tg.TKP;
+$('#targets').innerHTML=T.map(x=>`<div class="card tg"><div class="row" style="justify-content:space-between"><b>${x.n}</b><small>${x.soal} soal · maks ${x.max}</small></div><div class="big">${tg[x.n]}</div><small>${note(x,tg[x.n])}</small><div class="bar"><i style="width:${tg[x.n]/x.max*100}%"></i><b style="left:${x.pg/x.max*100}%"></b></div><small>Ambang batas ${x.pg}</small></div>`).join('');
+$('#tTot').textContent=tot;document.querySelectorAll('.tTot').forEach(e=>e.textContent=tot)};
+const tEdit=()=>{const tg=getT();$('#tEd').innerHTML=`<div class="card ted"><h3 style="margin-top:0">Atur target skormu</h3><p class="sub">Pilih cepat:</p><div class="row">${Object.keys(PRE).map(k=>`<button class="ghost sm" data-pre="${k}">${k}</button>`).join('')}</div>
+<div class="grid" style="margin-top:12px">${T.map(x=>`<label class="tin"><b>${x.n}</b><span class="sub" style="margin:0">min ${x.pg} (ambang) · maks ${x.max}</span><input type="number" inputmode="numeric" id="ti${x.n}" min="${x.pg}" max="${x.max}" step="${x.st}" value="${tg[x.n]}"></label>`).join('')}</div>
+<p style="font-size:20px;margin:14px 0 6px">Total: <b id="tLive">${tg.TWK+tg.TIU+tg.TKP}</b> dari 550</p><p class="fb" id="tErr" style="text-align:left"></p><div class="row"><button id="tSave">Simpan target</button><button id="tCan" class="ghost">Batal</button><button id="tRst" class="ghost">Kembalikan ke 435</button></div></div>`;
+const live=()=>{const v=T.map(x=>+$('#ti'+x.n).value||0);$('#tLive').textContent=v[0]+v[1]+v[2]};T.forEach(x=>$('#ti'+x.n).addEventListener('input',live))};
+$('#tBtn').addEventListener('click',tEdit);
+$('#tEd').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.pre){PRE[b.dataset.pre].forEach((v,i)=>$('#ti'+T[i].n).value=v);$('#tLive').textContent=b.dataset.pre;return}
+if(b.id==='tCan'){$('#tEd').innerHTML='';return}
+if(b.id==='tRst'){store.set('skd-target',{});$('#tEd').innerHTML='';drawTargets();toast('Target kembali ke 435');return}
+if(b.id==='tSave'){const o={};for(const x of T){let v=Math.round(+$('#ti'+x.n).value);if(!(v>=x.pg&&v<=x.max)){$('#tErr').textContent=`Target ${x.n} harus antara ${x.pg} dan ${x.max}.`;$('#tErr').style.color='var(--red)';return}if(x.st===5&&v%5){v=Math.round(v/5)*5}o[x.n]=v}store.set('skd-target',o);$('#tEd').innerHTML='';drawTargets();toast('Target baru disimpan: '+(o.TWK+o.TIU+o.TKP));snd('ok');if(typeof drawFtTarget==='function')drawFtTarget()}});
+drawTargets();
+
+
+/* tables */
+let h='<div class="h">×</div>';for(let j=1;j<=10;j++)h+=`<div class="h">${j}</div>`;
+for(let i=1;i<=10;i++){h+=`<div class="h">${i}</div>`;for(let j=1;j<=10;j++)h+=`<div data-r="${i}" data-c="${j}">${i*j}</div>`}
+$('#tbl').innerHTML=h;
+$('#tbl').addEventListener('click',e=>{const d=e.target.closest('[data-r]');if(!d)return;document.querySelectorAll('#tbl [data-r]').forEach(x=>x.classList.toggle('x',x.dataset.r===d.dataset.r&&+x.dataset.c<=+d.dataset.c||x.dataset.c===d.dataset.c&&+x.dataset.r<=+d.dataset.r))});
+
+/* drill */
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const gen={1:()=>[R(2,5),R(2,10)],2:()=>[R(6,9),R(2,10)],3:()=>[R(2,10),R(2,10)],4:()=>[R(11,20),R(2,9)],5:()=>[R(12,99),R(3,9)],6:()=>{const a=R(2,10),b=R(2,10);return[a*b,a,'÷']},7:()=>{const a=R(11,25);return[a,a,'²']}};
+let cur=null,tm=null,left=0,c=0,w=0,misses=[];
+const best=store.get('skd-best',{});
+const ask=()=>{const g=gen[$('#lvl').value]();const op=g[2]||'×';cur={a:g[0],b:g[1],op,v:op==='÷'?g[0]/g[1]:g[0]*g[1]};$('#mq').textContent=op==='²'?`${cur.a}²`:`${cur.a} ${op} ${cur.b}`;$('#mq').classList.remove('pop');void $('#mq').offsetWidth;$('#mq').classList.add('pop');$('#ma').value=''};
+const showBest=()=>$('#mb').textContent=best[$('#lvl').value]||0;
+showBest();$('#lvl').addEventListener('change',showBest);
+$('#start').addEventListener('click',()=>{clearInterval(tm);left=60;c=0;w=0;misses=[];$('#mc').textContent=0;$('#mw').textContent=0;$('#mt').textContent=60;$('#mf').textContent='';$('#miss').innerHTML='';ask();$('#ma').focus();
+tm=setInterval(()=>{left--;$('#mt').textContent=left;if(left<=0){clearInterval(tm);const L=$('#lvl').value;let msg=`Waktu habis! ${c} benar.`;if(c>(best[L]||0)){best[L]=c;store.set('skd-best',best);msg+=' Rekor baru!';showBest()}$('#mf').textContent=msg;markDay();addXP(c);mission('kali');$('#mf').style.color='var(--blue)';cur=null;
+if(misses.length)$('#miss').innerHTML='<h3>Yang perlu diulang</h3><p class="ex">'+misses.map(m=>m).join(' &nbsp;·&nbsp; ')+'</p>'}},1000)});
+const submit=()=>{if(!cur||$('#ma').value===''){$('#ma').focus();return}const ok=+$('#ma').value===cur.v;
+if(ok){c++;fx(true,$('#mq'));$('#mf').textContent=praise();$('#mf').style.color='var(--ok)'}else{w++;fx(false,$('#ma'));const q=cur.op==='²'?`${cur.a}²`:`${cur.a} ${cur.op} ${cur.b}`;misses.push(`${q} = ${cur.v}`);$('#mf').textContent=`Belum tepat: ${q} = ${cur.v}`;$('#mf').style.color='var(--red)'}
+$('#mc').textContent=c;$('#mw').textContent=w;ask();$('#ma').focus()};
+$('#ma').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();submit()}});
+$('#msub').addEventListener('pointerdown',e=>e.preventDefault());
+$('#msub').addEventListener('click',submit);
+
+/* tricks */
+const KG=[['Perkalian',[
+['Kali 4 dan kali 8','Kali 4 = gandakan 2 kali. Kali 8 = gandakan 3 kali.','37 × 4 → 74 → 148 · 23 × 8 → 46 → 92 → 184'],
+['Kali 5','Kalikan 10, lalu bagi 2.','48 × 5 → 480 ÷ 2 = 240'],
+['Kali 9','Kalikan 10, lalu kurangi angka itu sekali.','7 × 9 → 70 − 7 = 63'],
+['Kali 11 (dua digit)','Pisahkan dua digitnya, sisipkan jumlahnya di tengah. Jika jumlahnya ≥ 10, tambahkan 1 ke depan.','34 × 11 → 3 (7) 4 = 374 · 78 × 11 → 7 (15) 8 = 858'],
+['Kali 12','Kali 10 ditambah kali 2.','34 × 12 → 340 + 68 = 408'],
+['Kali 15','Kali 10 ditambah setengahnya.','46 × 15 → 460 + 230 = 690'],
+['Kali 25','Kalikan 100, lalu bagi 4.','36 × 25 → 3.600 ÷ 4 = 900'],
+['Kali 50','Kalikan 100, lalu bagi 2.','68 × 50 → 6.800 ÷ 2 = 3.400'],
+['Kali 99','Kalikan 100, lalu kurangi angka itu sekali.','47 × 99 → 4.700 − 47 = 4.653'],
+['Kali 101','Angka dua digit cukup ditulis dua kali.','47 × 101 = 4.747'],
+['Kali 125','Kalikan 1.000, lalu bagi 8.','48 × 125 → 48.000 ÷ 8 = 6.000'],
+['Belasan × belasan','Angka pertama + satuan angka kedua, kali 10, tambah hasil kali satuannya.','13 × 14 → (13 + 4) × 10 + 3 × 4 = 182'],
+['Puluhan sama, satuan berjumlah 10','Puluhan × (puluhan + 1), lalu tulis hasil kali satuannya (2 digit) di belakang.','43 × 47 → 4 × 5 = 20, 3 × 7 = 21 → 2.021'],
+['Dekat 100','Hitung kurangnya dari 100. Angka pertama dikurangi kekurangan angka kedua, lalu tulis hasil kali kekurangannya (2 digit).','97 × 96 → kurang 3 dan 4 → 97 − 4 = 93, 3 × 4 = 12 → 9.312'],
+['Mengapit angka bulat','Jika dua angka mengapit angka bulat yang sama jaraknya, pakai tengah² − jarak².','48 × 52 → 50² − 2² = 2.500 − 4 = 2.496'],
+['Separuh dan gandakan','Bagi 2 satu angka, kali 2 angka lainnya, sampai jadi mudah.','16 × 35 → 8 × 70 = 560'],
+['Pecah jadi mudah','Pecah salah satu angka jadi puluhan + satuan.','7 × 38 → 7 × 30 + 7 × 8 = 210 + 56 = 266']]],
+['Pembagian',[
+['Bagi 5','Kalikan 2, lalu bagi 10.','235 ÷ 5 → 470 ÷ 10 = 47'],
+['Bagi 25','Kalikan 4, lalu bagi 100.','675 ÷ 25 → 2.700 ÷ 100 = 27'],
+['Bagi 125','Kalikan 8, lalu bagi 1.000.','3.000 ÷ 125 → 24.000 ÷ 1.000 = 24'],
+['Coret nol yang sama','Buang nol di belakang yang sama banyak dari kedua angka.','48.000 ÷ 1.200 → 480 ÷ 12 = 40'],
+['Habis dibagi 3 dan 9','Jumlahkan semua digitnya. Kalau jumlahnya habis dibagi 3 (atau 9), angkanya juga.','4.725 → 4 + 7 + 2 + 5 = 18 → habis dibagi 3 dan 9'],
+['Habis dibagi 4','Cukup lihat dua digit terakhir.','3.716 → 16 habis dibagi 4, jadi 3.716 juga']]],
+['Kuadrat dan akar',[
+['Kuadrat berakhiran 5','Angka depan × (angka depan + 1), lalu tulis 25 di belakang.','45² → 4 × 5 = 20 → 2.025'],
+['Kuadrat dekat 50','(25 + selisih dari 50) sebagai ratusan, lalu selisih² (2 digit) di belakang.','53² → 28 | 09 = 2.809 · 47² → 22 | 09 = 2.209'],
+['Kuadrat berurutan','(n + 1)² = n² + n + (n + 1).','31² → 900 + 30 + 31 = 961'],
+['Akar kuadrat sempurna','Angka satuan menebak ujungnya, ratusan menebak depannya. Lalu pilih yang lebih dekat.','√2.304 → satuan 4 → ujung 2 atau 8. 23 di antara 4² dan 5² → 4_. 45² = 2.025, masih kurang → 48'],
+['Hafal kuadrat 11 sampai 25','Yang paling sering keluar.','13² = 169 · 14² = 196 · 17² = 289 · 19² = 361 · 23² = 529 · 24² = 576']]],
+['Persen dan pecahan',[
+['10%, 5%, 1%','10% = geser koma 1 kali. 5% = setengah dari 10%. 1% = geser koma 2 kali. Gabungkan.','15% dari 340 → 34 + 17 = 51'],
+['Persen bisa ditukar','a% dari b sama dengan b% dari a.','8% dari 25 = 25% dari 8 = 2'],
+['Persen jadi pecahan','Pakai tabel pecahan di bawah: bagi dulu, lalu kali.','37,5% = 3/8 → 37,5% × 64 = 64 ÷ 8 × 3 = 24'],
+['Diskon bertingkat','Kalikan sisa persennya, jangan dijumlah.','20% + 10% → 0,8 × 0,9 = 0,72 → total diskon 28%, bukan 30%'],
+['Naik lalu turun','Naik x% lalu turun x% tidak kembali ke awal. Hasilnya selalu turun.','Naik 20% lalu turun 20% → 1,2 × 0,8 = 0,96 → turun 4%'],
+['Persen perubahan','(baru − lama) ÷ lama. Selalu bagi dengan yang lama.','80 → 100 → 20 ÷ 80 = 25%'],
+['Harga sebelum diskon','Harga akhir dibagi sisa persennya.','Setelah diskon 20% jadi 120.000 → 120.000 ÷ 0,8 = 150.000'],
+['Bandingkan dua pecahan','Kali silang, sisi yang hasilnya lebih besar adalah pecahan yang lebih besar.','5/7 vs 7/10 → 5 × 10 = 50, 7 × 7 = 49 → 5/7 lebih besar'],
+['Bagi pecahan','Balik pecahan kedua, lalu kalikan.','3/4 ÷ 3/8 → 3/4 × 8/3 = 2']]],
+['Soal cerita',[
+['Perbandingan','Total dibagi jumlah bagian, lalu kali bagian yang ditanya.','A : B = 3 : 5, total 640 → 640 ÷ 8 = 80 → B = 400'],
+['Kecepatan rata-rata pulang pergi','Bukan dirata-rata biasa. Pakai 2 × a × b ÷ (a + b).','Pergi 60, pulang 40 km/jam → 2 × 60 × 40 ÷ 100 = 48 km/jam, bukan 50'],
+['Kerja bersama','Waktu bersama = (A × B) ÷ (A + B).','A selesai 6 jam, B 3 jam → 18 ÷ 9 = 2 jam'],
+['Pekerja berbalik nilai','Orang × hari selalu tetap.','6 orang 12 hari → 72 → 9 orang = 8 hari'],
+['Rata-rata','Ubah ke jumlah: jumlah = rata-rata × banyak data.','5 data rata-rata 12 = 60. Jadi 6 data rata-rata 13 = 78 → data baru 18'],
+['Umur','Selisih umur dua orang tidak pernah berubah.','Ayah 40, anak 10 → selisih 30 selamanya. Ayah 2 kali umur anak saat anak 30'],
+['Bunga tunggal','Bunga = modal × persen × tahun.','2.000.000 × 6% × 2 tahun = 240.000'],
+['Hari ke depan','Bagi jumlah hari dengan 7, pakai sisanya.','Hari ini Senin, 30 hari lagi → 30 ÷ 7 sisa 2 → Rabu']]],
+['Deret dan cek jawaban',[
+['Urutan cek deret','1. selisih, 2. selisih bertingkat, 3. kali/bagi, 4. selang-seling, 5. bilangan khusus.','Kuadrat 1, 4, 9, 16 · pangkat tiga 1, 8, 27, 64 · prima 2, 3, 5, 7, 11, 13'],
+['Cek angka satuan','Lihat angka satuan hasil untuk mencoret pilihan yang salah.','67 × 43 → 7 × 3 = 21 → jawabannya berakhiran 1 (2.881)'],
+['Ganjil dan genap','Ganjil × ganjil = ganjil. Angka apa pun × genap = genap.','37 × 53 pasti ganjil, coret semua pilihan genap'],
+['Perkiraan dulu','Bulatkan, lalu pilih yang paling dekat bila pilihannya berjauhan.','198 × 51 ≈ 200 × 50 = 10.000 → pilih 10.098']]]];
+const CORE=['Kali 5','Kali 9','Kali 11 (dua digit)','Kali 25','Persen jadi pecahan','Coret nol yang sama','Cek angka satuan'];
+const allK=KG.flatMap(g=>g[1]);const coreK=CORE.map(n=>allK.find(k=>k[0]===n));const done=store.get('skd-core',[]);
+const kc=k=>`<div class="card"><h3>${k[0]}</h3><p>${k[1]}</p><p class="ex">${k[2]}</p></div>`;
+$('#tricks').innerHTML=`<h3 class="kg">7 trik inti <span class="tag">wajib</span></h3><p>Satu trik sehari. Centang kalau sudah bisa dipakai tanpa melihat.</p><div class="grid trk">${coreK.map((k,i)=>`<div class="card core"><h3><label><input type="checkbox" data-c="${i}" ${done.includes(i)?'checked':''}> Hari ${i+1}: ${k[0]}</label></h3><p>${k[1]}</p><p class="ex">${k[2]}</p></div>`).join('')}</div>
+<h3 class="kg">Trik tambahan <span class="tag">opsional</span></h3><p class="sub">Buka hanya kalau 7 trik inti sudah lancar. Tidak perlu dihafal semua: cukup pilih yang terasa paling mudah buatmu.</p>`+KG.map(g=>{const ks=g[1].filter(k=>!CORE.includes(k[0]));return`<details class="kd"><summary>${g[0]} (${ks.length} trik)</summary><div class="grid trk">${ks.map(kc).join('')}</div></details>`}).join('');
+$('#tricks').addEventListener('change',e=>{const c=e.target.dataset.c;if(c===undefined)return;const d=store.get('skd-core',[]).filter(x=>x!=+c);if(e.target.checked)d.push(+c);store.set('skd-core',d)});
+const F=[['1/2','0,5','50%'],['1/3','0,333…','33,3%'],['1/4','0,25','25%'],['3/4','0,75','75%'],['1/5','0,2','20%'],['1/6','0,1666…','16,7%'],['1/8','0,125','12,5%'],['3/8','0,375','37,5%'],['5/8','0,625','62,5%'],['1/10','0,1','10%'],['1/20','0,05','5%'],['1/25','0,04','4%']];
+$('#frac').innerHTML=F.map(f=>`<tr><td>${f[0]}</td><td class="n">${f[1]}</td><td class="n">${f[2]}</td></tr>`).join('');
+
+/* question bank */
+const Q=[
+['Hitung','25% dari 480 adalah …',['96','120','140','160','100'],1,'25% = 1/4. Jadi 480 ÷ 4 = 120.'],
+['Hitung','12,5% dari 96 adalah …',['8','12','14','16','10'],1,'12,5% = 1/8. Jadi 96 ÷ 8 = 12.'],
+['Hitung','0,75 × 64 = …',['42','46','48','52','56'],2,'0,75 = 3/4. 64 ÷ 4 = 16, lalu 16 × 3 = 48.'],
+['Hitung','3/8 sama dengan …',['35%','37,5%','38%','40%','32,5%'],1,'1/8 = 12,5%, jadi 3/8 = 3 × 12,5% = 37,5%.'],
+['Hitung','99 × 47 = …',['4.553','4.643','4.653','4.753','4.663'],2,'99 × 47 = 100 × 47 − 47 = 4.700 − 47 = 4.653.'],
+['Hitung','45² = …',['1.825','2.025','2.205','2.125','2.015'],1,'Trik berakhiran 5: 4 × 5 = 20, tulis 25 di belakang → 2.025.'],
+['Hitung','1/4 + 2/3 = …',['3/7','5/12','11/12','3/4','7/12'],2,'Samakan penyebut 12: 3/12 + 8/12 = 11/12.'],
+['Deret','2, 5, 10, 17, 26, …',['35','36','37','39','38'],2,'Selisihnya +3, +5, +7, +9, berikutnya +11. 26 + 11 = 37.'],
+['Deret','3, 6, 12, 24, …',['36','42','48','50','46'],2,'Setiap suku dikali 2. 24 × 2 = 48.'],
+['Deret','1, 1, 2, 3, 5, 8, …',['11','12','13','14','15'],2,'Setiap suku = jumlah dua suku sebelumnya. 5 + 8 = 13.'],
+['Deret','4, 9, 7, 12, 10, …',['8','13','15','17','14'],2,'Polanya +5, −2 bergantian. 10 + 5 = 15.'],
+['Deret','2, 6, 3, 9, 6, 18, …',['12','15','21','54','9'],1,'Polanya ×3, −3 bergantian. Setelah 18 giliran −3 → 15.'],
+['Deret','1, 4, 9, 16, 25, …',['30','34','36','40','49'],2,'Ini bilangan kuadrat: 1², 2², 3², 4², 5², berikutnya 6² = 36.'],
+['Soal cerita','Baju Rp200.000 didiskon 20%, lalu didiskon lagi 10%. Harga akhirnya …',['Rp140.000','Rp144.000','Rp150.000','Rp160.000','Rp154.000'],1,'200.000 × 0,8 = 160.000. Lalu 160.000 × 0,9 = 144.000. Diskon bertingkat tidak dijumlah.'],
+['Soal cerita','Uang A : B = 3 : 5. Jumlah uang mereka Rp640.000. Uang B adalah …',['Rp240.000','Rp320.000','Rp400.000','Rp420.000','Rp380.000'],2,'Jumlah bagian 3 + 5 = 8. 640.000 ÷ 8 = 80.000 per bagian. B = 5 × 80.000 = 400.000.'],
+['Soal cerita','Mobil melaju 60 km/jam menempuh 150 km. Waktu tempuhnya …',['2 jam 15 menit','2 jam 30 menit','2 jam 50 menit','3 jam','2 jam 40 menit'],1,'Waktu = jarak ÷ kecepatan = 150 ÷ 60 = 2,5 jam = 2 jam 30 menit.'],
+['Soal cerita','6 pekerja menyelesaikan proyek dalam 12 hari. Jika dikerjakan 9 pekerja, selesai dalam …',['6 hari','8 hari','10 hari','18 hari','9 hari'],1,'Perbandingan berbalik nilai: 6 × 12 = 72 hari-orang. 72 ÷ 9 = 8 hari.'],
+['Soal cerita','Rata-rata 5 bilangan adalah 12. Setelah ditambah 1 bilangan, rata-ratanya 13. Bilangan itu …',['13','15','18','20','16'],2,'Jumlah awal 5 × 12 = 60. Jumlah baru 6 × 13 = 78. Bilangan baru = 78 − 60 = 18.'],
+['Soal cerita','Pedagang membeli 40 kg beras seharga Rp12.000/kg dan menjual semuanya dengan untung 15%. Untungnya …',['Rp60.000','Rp72.000','Rp80.000','Rp84.000','Rp90.000'],1,'Modal 40 × 12.000 = 480.000. Untung 15% × 480.000 = 72.000.'],
+['Perbandingan','x = 0,25 dan y = 1/5. Maka …',['x > y','x < y','x = y','Tidak dapat ditentukan','x + y = 0,5'],0,'y = 1/5 = 0,2. Karena 0,25 > 0,2, maka x > y.'],
+['Perbandingan','p = 3² dan q = 2³. Maka …',['p > q','p < q','p = q','Tidak dapat ditentukan','p + q = 18'],0,'p = 9 dan q = 8, jadi p > q.'],
+['Deret','Baris 1: 2, 4, 8 · Baris 2: 3, 9, 27 · Baris 3: 4, 16, ?',['32','48','64','20','128'],2,'Pola angka dalam tabel: baris berisi n, n², n³. Untuk 4: 4³ = 64.'],
+['Deret','Baris 1: 5, 3, 15 · Baris 2: 4, 6, 24 · Baris 3: 7, 2, ?',['9','12','14','16','10'],2,'Kolom ketiga = kolom 1 × kolom 2. 7 × 2 = 14.'],
+['Deret','Baris 1: 12, 4, 3 · Baris 2: 20, 5, 4 · Baris 3: 36, ?, 9',['3','4','6','9','12'],1,'Kolom 1 ÷ kolom 2 = kolom 3. 36 ÷ ? = 9, jadi ? = 4.'],
+['Verbal','Lima orang antre. E paling depan. C paling belakang. A berada di depan B. D tepat di belakang A. Urutan dari depan adalah …',['E, A, D, B, C','E, A, B, D, C','A, D, E, B, C','E, D, A, B, C','E, B, A, D, C'],0,'E di posisi 1 dan C di posisi 5. Sisa A, B, D. D harus tepat di belakang A, dan A di depan B, jadi A, D, B. Urutan: E, A, D, B, C.'],
+['Verbal','Rina lebih tinggi dari Sari. Sari lebih tinggi dari Tia. Uli lebih pendek dari Tia. Siapa yang paling pendek?',['Rina','Sari','Tia','Uli','Tidak dapat ditentukan'],3,'Urutkan dari tinggi ke pendek: Rina, Sari, Tia, Uli. Jadi yang paling pendek Uli.'],
+['Verbal','Lima tahun terakhir, setiap kali curah hujan bulanan di atas 300 mm, Desa X banjir. Bulan ini curah hujan 350 mm. Kesimpulan yang paling mungkin …',['Desa X pasti banjir bulan ini','Desa X kemungkinan besar banjir bulan ini','Desa X tidak akan banjir','Banjir tidak ada hubungannya dengan hujan','Warga Desa X pasti mengungsi'],1,'Ini penalaran induktif: pola dari pengalaman memberi kemungkinan besar, bukan kepastian. Hindari kata "pasti".'],
+['Verbal','Semua A adalah B. Sebagian B adalah C. Kesimpulan yang tepat …',['Semua A adalah C','Sebagian A adalah C','Tidak ada A yang C','Tidak dapat ditarik kesimpulan yang pasti','Semua C adalah A'],3,'B yang termasuk C belum tentu B yang berasal dari A. Jadi hubungan A dan C tidak bisa dipastikan.'],
+['Verbal','Semua peserta yang lulus pelatihan mendapat sertifikat. Budi mendapat sertifikat. Maka …',['Budi pasti lulus pelatihan','Budi tidak ikut pelatihan','Budi belum tentu lulus pelatihan','Semua yang bersertifikat lulus pelatihan','Budi tidak lulus pelatihan'],2,'Pernyataan hanya bilang lulus → sertifikat, bukan sebaliknya. Sertifikat bisa didapat dari jalan lain.']];
+/* figures */
+const P2=(n,cx,cy,r,rot)=>Array.from({length:n},(_,i)=>{const a=(rot+i*360/n)*Math.PI/180;return(cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1)}).join(' ');
+const sh=(k,o={})=>{const{x=30,y=30,r=20,f=0,rot=0}=o;const c=f===1?'fl':f===2?'gr':'sk';
+if(k==='c')return`<circle cx="${x}" cy="${y}" r="${r}" class="${c}"/>`;
+if(k==='arr')return`<path d="M30 8L46 28H35V52H25V28H14Z" class="${c}" transform="rotate(${rot} 30 30)"/>`;
+const n=k==='t'?3:k==='s'?4:+k;return`<polygon points="${P2(n,x,y,r,(k==='s'?45:-90)+rot)}" class="${c}"/>`};
+const many=(k,n,f)=>{let s='';for(let i=0;i<n;i++){const x=n===1?30:10+i*(40/(n-1));s+=sh(k,{x,y:30,r:n>3?6:8,f})}return s};
+const cell=s=>`<svg viewBox="0 0 60 60" class="fg" aria-hidden="true">${s}</svg>`;
+const qm=`<svg viewBox="0 0 60 60" class="fg q2"><text x="30" y="42" text-anchor="middle" font-size="34" class="hw r">?</text></svg>`;
+const row=a=>`<div class="figrow">${a.join('')}</div>`;
+const mtx=a=>`<div class="mtx">${a.join('')}</div>`;
+Q.push(
+['Figural','Gambar berikutnya dalam deret adalah …',[cell(sh('arr',{rot:180})),cell(sh('arr',{rot:225})),cell(sh('arr',{rot:90})),cell(sh('arr',{rot:0})),cell(sh('arr',{rot:270}))],0,'Panah berputar 45° searah jarum jam setiap langkah: 0°, 45°, 90°, 135°, lalu 180° (menghadap ke bawah).',row([0,45,90,135].map(r=>cell(sh('arr',{rot:r}))).concat(qm))],
+['Figural','Gambar berikutnya dalam deret adalah …',[cell(sh('5')),cell(sh('6')),cell(sh('7')),cell(sh('8')),cell(sh('c'))],2,'Jumlah sisi bertambah satu: 3 (segitiga), 4, 5, 6, lalu 7 sisi.',row([sh('t'),sh('s'),sh('5'),sh('6')].map(cell).concat(qm))],
+['Figural','Kotak besar putih : kotak kecil hitam = lingkaran besar putih : …',[cell(sh('c',{r:10,f:1})),cell(sh('c',{r:10})),cell(sh('c',{r:22,f:1})),cell(sh('s',{r:13,f:1})),cell(sh('c',{r:22}))],0,'Perubahannya: ukuran mengecil dan warna jadi hitam, bentuk tetap. Jadi lingkaran kecil hitam.',row([cell(sh('s',{r:26})),cell(sh('s',{r:13,f:1})),'<span class="eq">=</span>',cell(sh('c',{r:22})),qm])],
+['Figural','Gambar yang tepat untuk mengisi tanda tanya adalah …',[cell(many('t',3)),cell(many('t',2)),cell(many('s',3)),cell(many('c',3)),cell(many('t',4))],0,'Setiap baris punya satu bentuk, dan jumlahnya bertambah 1, 2, 3 ke kanan. Baris ketiga segitiga, jadi 3 segitiga.',mtx([many('c',1),many('c',2),many('c',3),many('s',1),many('s',2),many('s',3),many('t',1),many('t',2)].map(cell).concat(qm))],
+['Figural','Gambar yang tepat untuk mengisi tanda tanya adalah …',[cell(sh('s',{f:1})),cell(sh('s')),cell(sh('t',{f:1})),cell(sh('c',{f:1})),cell(sh('c'))],0,'Setiap baris dan kolom berisi lingkaran, kotak, dan segitiga tepat satu kali, dan kolom ketiga selalu hitam. Yang belum ada di baris 3 adalah kotak, warnanya hitam.',mtx([sh('c'),sh('s',{f:2}),sh('t',{f:1}),sh('s'),sh('t',{f:2}),sh('c',{f:1}),sh('t'),sh('c',{f:2})].map(cell).concat(qm))],
+['TWK','Pancasila sebagai dasar negara tercantum dalam Pembukaan UUD 1945 alinea …',['Pertama','Kedua','Ketiga','Keempat','Batang tubuh Pasal 1'],3,'Rumusan Pancasila ada di alinea keempat Pembukaan UUD 1945.'],
+['TWK','Menurut UUD 1945 Pasal 1 ayat (1), Negara Indonesia ialah …',['Negara federal berbentuk republik','Negara kesatuan yang berbentuk republik','Negara serikat','Negara kesatuan berbentuk kerajaan','Negara persemakmuran'],1,'Pasal 1 ayat (1): "Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik."'],
+['TWK','Semboyan Bhinneka Tunggal Ika berasal dari kitab …',['Negarakertagama','Arjunawiwaha','Sutasoma','Pararaton','Bharatayudha'],2,'Kitab Sutasoma karya Mpu Tantular. Negarakertagama karya Mpu Prapanca.'],
+['TWK','Hak dan kewajiban warga negara ikut serta dalam upaya pembelaan negara diatur dalam UUD 1945 …',['Pasal 27 ayat (1)','Pasal 27 ayat (3)','Pasal 28','Pasal 31 ayat (1)','Pasal 33 ayat (3)'],1,'Pasal 27 ayat (3). Pasal 30 ayat (1) mengatur usaha pertahanan dan keamanan negara.'],
+['TWK','Ketentuan bahasa negara diatur dalam UUD 1945 Pasal …',['32','35','36','36A','36B'],2,'Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Pasal 35 bendera, 36A lambang negara, 36B lagu kebangsaan.'],
+['TWK','Kalimat yang menggunakan kata baku adalah …',['Ia sedang menganalisa data','Kami akan menganalisis data itu','Mereka merubah jadwal rapat','Ijin cuti sudah diberikan','Data itu sudah di analisis'],1,'Baku: menganalisis, mengubah, izin, dianalisis (di- sebagai awalan ditulis serangkai).'],
+['TWK','Sumpah Pemuda dicetuskan pada …',['Kongres Pemuda I, 1926','Kongres Pemuda II, 28 Oktober 1928','Sidang BPUPKI, 1945','Berdirinya Budi Utomo, 1908','Sidang PPKI, 18 Agustus 1945'],1,'Sumpah Pemuda lahir di Kongres Pemuda II pada 28 Oktober 1928.'],
+['TWK','Lambang sila ketiga Pancasila adalah …',['Bintang','Rantai','Pohon beringin','Kepala banteng','Padi dan kapas'],2,'Sila 1 bintang, sila 2 rantai, sila 3 pohon beringin, sila 4 kepala banteng, sila 5 padi dan kapas.'],
+['TWK','Rekan kerja Anda memalsukan laporan perjalanan dinas. Sikap yang menunjukkan integritas adalah …',['Diam saja agar hubungan tetap baik','Ikut melakukannya karena sudah biasa','Menegur dan melaporkannya kepada atasan sesuai aturan','Menyebarkannya di media sosial','Meminta bagian dari uang tersebut'],2,'Integritas berarti jujur dan taat aturan: menegur, lalu melapor lewat jalur resmi.'],
+['TWK','Pancasila sebagai dasar negara disahkan oleh PPKI pada tanggal …',['1 Juni 1945','22 Juni 1945','17 Agustus 1945','18 Agustus 1945','29 Mei 1945'],3,'PPKI mengesahkan UUD 1945, termasuk Pancasila di Pembukaannya, pada 18 Agustus 1945.'],
+['TKP','Lima menit sebelum layanan tutup, seorang warga datang dengan berkas lengkap. Sikap Anda …',['Tetap melayani dengan ramah sampai urusannya selesai','Melayani, dan bila belum selesai memberinya prioritas besok pagi','Mencatat datanya lalu memintanya kembali besok','Memintanya datang lagi besok karena hampir tutup','Menolak karena sudah waktunya pulang'],[5,4,3,2,1],'Aspek pelayanan publik: utamakan kepentingan warga dengan ramah dan tuntas.'],
+['TKP','Anda ditugaskan dalam proyek bersama unit lain yang belum Anda kenal. Anda …',['Menghubungi mereka lebih dulu, berkenalan, dan menyepakati pembagian tugas','Ikut rapat koordinasi yang dijadwalkan dan aktif memberi masukan','Menunggu diajak berkoordinasi','Mengerjakan bagian sendiri tanpa koordinasi','Meminta atasan menggantikan Anda'],[5,4,3,2,1],'Aspek jejaring kerja: proaktif membangun kerja sama.'],
+['TKP','Rekan baru dari daerah lain sering ditertawakan karena logatnya. Anda …',['Menegur sopan yang menertawakan dan mengajak saling menghargai','Mengajak rekan baru bergabung agar ia nyaman','Tidak ikut menertawakan','Diam saja karena bukan urusan Anda','Ikut tertawa agar suasana cair'],[5,4,3,2,1],'Aspek sosial budaya: menghargai keberagaman dan berani meluruskan dengan sopan.'],
+['TKP','Kantor menerapkan aplikasi baru yang belum Anda kuasai. Anda …',['Mempelajari panduannya sampai bisa, lalu membantu rekan lain','Mengikuti pelatihan yang disediakan kantor','Bertanya ke rekan setiap kali kesulitan','Tetap memakai cara lama selama masih boleh','Menganggap aplikasi itu merepotkan'],[5,4,3,2,1],'Aspek adaptasi TIK: mau belajar teknologi baru dan berbagi.'],
+['TKP','Atasan memberi tugas mendesak saat tugas lain Anda hampir tenggat. Anda …',['Menyusun prioritas, menyampaikan rencana ke atasan, dan menyelesaikan keduanya','Lembur agar keduanya selesai','Mengerjakan tugas baru dulu, tugas lama menyusul','Meminta tugas baru diberikan ke orang lain','Menolak tugas baru'],[5,4,3,2,1],'Aspek profesionalisme: kelola prioritas dan komunikasikan, bukan menolak.'],
+['TKP','Di grup WhatsApp kantor ada pesan ajakan membenci kelompok tertentu. Anda …',['Tidak menyebarkan, mengingatkan anggota grup, dan melapor ke admin atau pihak berwenang','Mengingatkan pengirimnya secara pribadi','Tidak menanggapi dan tidak menyebarkan','Keluar dari grup','Meneruskan pesan itu untuk minta pendapat orang lain'],[5,4,3,2,1],'Aspek anti radikalisme: menolak, meluruskan, dan melapor.'],
+['TKP','Seorang warga marah karena antrean layanan lama. Anda …',['Mendengarkan, meminta maaf, menjelaskan penyebabnya, dan mempercepat layanan sesuai prosedur','Meminta maaf dan menjelaskan perkiraan waktu tunggu','Meminta warga bersabar','Memanggil petugas keamanan','Membalas dengan nada tinggi'],[5,4,3,2,1],'Aspek pelayanan publik: empati, jelaskan, lalu beri solusi sesuai prosedur.'],
+['TKP','Rekan dari unit lain meminta data untuk laporannya. Anda …',['Memberikan data sesuai ketentuan secepatnya dan menawarkan penjelasan bila perlu','Memberikan data setelah pekerjaan Anda selesai','Mengirim sebagian data yang mudah dicari','Memintanya mencari sendiri','Menolak karena bukan tugas Anda'],[5,4,3,2,1],'Aspek jejaring kerja: membantu unit lain dengan cepat dan tetap sesuai aturan.'],
+['TKP','Anda menemukan kesalahan pada laporan yang sudah dikirim ke atasan. Anda …',['Segera memberi tahu atasan, memperbaikinya, dan memastikan tidak terulang','Memperbaiki dan mengirim revisi dengan penjelasan singkat','Memperbaikinya diam-diam di laporan berikutnya','Menunggu sampai atasan menyadarinya','Menyalahkan rekan yang memberi data'],[5,4,3,2,1],'Aspek profesionalisme: jujur, bertanggung jawab, dan memperbaiki diri.'],
+['TKP','Anda ditempatkan di daerah dengan adat yang sangat berbeda. Anda …',['Mempelajari dan menghormati adat setempat serta ikut kegiatan warga','Bertanya pada rekan setempat tentang kebiasaan yang perlu dijaga','Menyesuaikan diri seperlunya','Tetap dengan kebiasaan sendiri','Meminta pindah tugas'],[5,4,3,2,1],'Aspek sosial budaya: menghargai dan beradaptasi dengan keberagaman.'],
+['TKP','Teman mengajak Anda ikut kelompok yang menolak Pancasila sebagai dasar negara. Anda …',['Menolak, menjelaskan bahwa Pancasila adalah konsensus bangsa, dan melapor bila ada ajakan berbahaya','Menolak dan mengingatkan teman dengan baik','Menolak tanpa penjelasan','Ikut sekali karena penasaran','Ikut dan mengajak orang lain'],[5,4,3,2,1],'Aspek anti radikalisme: teguh pada Pancasila dan berani meluruskan.'],
+['TKP','Data penting kantor harus segera dikirim ke instansi lain. Anda …',['Mengirim lewat sistem resmi kantor yang aman dan memastikan penerimanya benar','Mengirim lewat email kantor dengan file berkata sandi','Mengirim lewat email pribadi agar cepat','Mengirim lewat grup WhatsApp umum','Menunda karena tidak paham caranya'],[5,4,3,2,1],'Aspek adaptasi TIK: memakai teknologi dengan aman dan sesuai aturan.']
+
+);
+const tiuCats=[...new Set(Q.filter(q=>!['TWK','TKP'].includes(q[0])).map(q=>q[0]))];
+$('#cat').innerHTML=`<option value="mix">Campur TWK, TIU, TKP</option><optgroup label="TIU"><option value="TIU">TIU semua</option>${tiuCats.map(c=>`<option value="${c}">TIU: ${c}</option>`).join('')}</optgroup><option value="TWK">TWK</option><option value="TKP">TKP</option>`;
+let set=[],qi=0,sc=0,mx=0,t0=0;
+const hist=store.get('skd-hist',[]);
+const showHist=()=>{$('#hist').textContent=hist.length?'Riwayat terakhir: '+hist.slice(-5).map(h=>`${h.d} ${h.c} (${h.p??h.s*5} poin)`).join(' · '):''};showHist();
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const isK=q=>Array.isArray(q[3]);
+const show=()=>{const q=set[qi];t0=Date.now();
+$('#quiz').innerHTML=`<div class="row" style="justify-content:space-between"><span class="tag">${isK(q)?'TKP':q[0]==='TWK'?'TWK':'TIU · '+q[0]}${q[6]&&q[6]!==q[0]?' · '+q[6]:''}</span><span class="tag">Soal ${qi+1} dari ${set.length} · Poin ${sc}</span></div><p style="font-size:19px;margin:14px 0 4px">${q[1]}</p>${q[5]||''}<div class="opts${q[0]==='Figural'?' fopts':''}">${q[2].map((o,i)=>`<button data-i="${i}"><b>${'ABCDE'[i]}.</b> ${o}</button>`).join('')}</div><div class="exp" id="exp"></div>`};
+$('#go').addEventListener('click',()=>{const c=$('#cat').value;
+set=shuffle(poolOf(c)).slice(0,+$('#nq').value).map(prep);qi=0;sc=0;mx=set.length*5;show()});
+$('#quiz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.id==='next'){qi++;if(qi<set.length)return show();
+const pct=sc/mx,lab=$('#cat').selectedOptions[0].textContent;hist.push({d:new Date().toLocaleDateString('id-ID'),c:lab,p:sc});store.set('skd-hist',hist.slice(-30));showHist();markDay();addXP(sc/5);mission('soal');
+$('#quiz').innerHTML=`<p class="q">${sc}<small style="font-size:.4em"> / ${mx} poin</small></p><p style="text-align:center">${pct>=.7?'Mantap! Kamu sudah di jalur target.':'Tidak apa-apa. Baca lagi pembahasannya, ulangi besok, skor pasti naik.'}</p><div class="row" style="justify-content:center"><button id="again">Ulangi</button></div>`;return}
+if(b.id==='again')return $('#go').click();
+if(b.dataset.i===undefined||$('#quiz .opts').dataset.done)return;
+const q=set[qi],pick=+b.dataset.i,secs=Math.round((Date.now()-t0)/1000);$('#quiz .opts').dataset.done=1;
+const k=isK(q),best=k?q[3].indexOf(5):q[3],got=k?q[3][pick]:pick===q[3]?5:0;sc+=got;fx(got>=4,b);
+document.querySelectorAll('#quiz .opts button').forEach((x,i)=>{if(i===best)x.classList.add('ok');else if(i===pick)x.classList.add('no');if(k)x.insertAdjacentHTML('beforeend',` <span class="tag">${q[3][i]} poin</span>`)});
+const ex=$('#exp');ex.style.display='block';const okk=k?got===5:got>0;if(okk)toast(praise(),'ok');ex.classList.toggle('good',okk);ex.innerHTML=`<b>${okk?praise():k?`Kamu dapat ${got} poin.`:'Belum tepat.'}</b>${okk?'':`<br>${k?'Jawaban terbaik (5 poin)':'Jawaban yang benar'}: <b class="r2">${ansTxt(q,best)}</b>`}<br>${q[4]} <span style="color:var(--mute)">(${secs} detik${secs>(k?30:q[0]==='TWK'?45:75)?', coba lebih cepat':''})</span><div class="row" style="margin-top:10px"><button id="next">${qi+1<set.length?'Soal berikutnya':'Lihat hasil'}</button></div>`});
+
+/* dates, streak, countdown */
+const ymd=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
+const D=(y,m,d)=>new Date(y,m-1,d);
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const fmt=d=>d.toLocaleDateString('id-ID',{day:'numeric',month:'short'});
+const START=D(2026,12,8),SKD=D(2027,2,2),SKDEND=D(2027,2,21),DAFTAR=D(2026,12,21);
+const days=store.get('skd-days',[]);
+const markDay=()=>{const t=ymd(new Date());if(!days.includes(t)){days.push(t);store.set('skd-days',days.slice(-120));drawCd()}};
+const drawCd=()=>{const now=new Date(),today=D(now.getFullYear(),now.getMonth()+1,now.getDate());const left=d=>Math.round((d-today)/864e5);
+let st=0,d0=days.includes(ymd(today))?today:add(today,-1);while(days.includes(ymd(d0))){st++;d0=add(d0,-1)}
+let dots='';for(let i=13;i>=0;i--){const d=add(today,-i);dots+=`<span class="dot${days.includes(ymd(d))?' on':''}" title="${fmt(d)}"></span>`}
+const ld=left(DAFTAR);
+$('#cd').innerHTML=`<div class="cdg"><div><div class="big">${Math.max(0,left(SKD))}</div><small>hari menuju SKD paling awal (2 Feb 2027)</small></div>${ld>=0?`<div><div class="big r">${ld}</div><small>hari lagi batas daftar SSCASN (21 Des 2026). Sudah daftar?</small></div>`:''}<div><div class="big">${st}</div><small>hari belajar beruntun</small><div class="dots">${dots}</div></div></div><p class="ex" style="margin:10px 0 0">${MOT[(today.getDate()+today.getMonth())%MOT.length]}</p>${store.get('skd-why','')?`<p class="why"><b>Alasanku:</b> <span id="whyT"></span></p>`:`<p class="sub" style="margin:8px 0 0"><a href="#semangat">Tulis alasanmu berjuang</a></p>`}`;const wt=document.getElementById('whyT');if(wt)wt.textContent=store.get('skd-why','')};
+const MOT=['Malas itu wajar. Mulai saja 2 menit, biasanya sisanya ikut jalan.','Satu titik hijau hari ini lebih berharga dari rencana besar besok.','Skor 430 itu 24 soal TIU benar, bukan 35. Kamu tidak harus sempurna.','Yang lulus bukan yang paling pintar, tapi yang tidak berhenti latihan.','Jangan putus rantai titik hijaumu. Hari berat? Cukup 1 putaran perkalian.','Setiap soal salah hari ini adalah soal benar di hari ujian.','Bayangkan namamu di pengumuman kelulusan. Itu alasan kamu buka halaman ini.'];
+
+/* plan */
+const W=[['Perkalian 1 sampai 10, pembagian, trik ×5 ×9 ×11 ×25. Daftar di SSCASN sebelum 21 Des','Level 3 perkalian ≥ 20 benar/menit'],
+['Perkalian 11 sampai 20, kuadrat, pecahan ↔ persen. TIU numerik: berhitung dan deret angka','Level 4 dan 7 ≥ 12/menit, deret ≥ 7/10'],
+['TIU numerik: perbandingan kuantitatif dan soal cerita (persen, perbandingan, kecepatan, pekerja)','Soal cerita ≥ 7/10'],
+['TIU verbal: silogisme, penalaran induktif, penalaran analitis','Verbal ≥ 7/10'],
+['TIU figural: serial, analogi, penalaran matriks. TWK: empat konsensus kebangsaan','Figural ≥ 7/10, game TWK ≥ 15'],
+['TWK: nasionalisme, integritas, bela negara, Bahasa Indonesia. TKP: pelayanan publik, jejaring kerja, sosial budaya','Soal TWK ≥ 40/50'],
+['TKP: adaptasi TIK, profesionalisme, anti radikalisme. Tryout penuh 1','Urutkan TKP pilihan pertama 5 poin ≥ 8 dari 10'],
+['Tryout penuh 2 dan 3 (110 soal, 100 menit). Bahas semua yang salah','Tryout ≥ 430 dua kali']];
+const gcal=(t,s,e,det,allDay,rec)=>{const u=new URLSearchParams({action:'TEMPLATE',text:t,details:det+'\n\nBuku latihan: https://claude.ai/artifact/3LeAW4KNXzW4Nx8nxViy5X',ctz:'Asia/Jakarta'});u.set('dates',allDay?`${ymd(s)}/${ymd(e)}`:`${s}/${e}`);if(rec)u.set('recur',rec);return 'https://calendar.google.com/calendar/render?'+u.toString()};
+const drawPlan=()=>{const jam='1945';const tm=(d,mins)=>{const h=+jam.slice(0,2),m=+jam.slice(2)+mins;const x=new Date(d);x.setHours(h,m,0);return ymd(x)+'T'+String(x.getHours()).padStart(2,'0')+String(x.getMinutes()).padStart(2,'0')+'00'};
+$('#plan').innerHTML=W.map((w,i)=>{const s=add(START,i*7),e=add(s,6);return`<tr><td class="n">${i+1}</td><td class="n">${fmt(s)} – ${fmt(e)}</td><td>${w[0]}</td><td>${w[1]}</td><td><a class="gc" href="${gcal('SKD minggu '+(i+1)+': '+w[0].split('.')[0],s,add(e,1),'Fokus minggu ini: '+w[0]+'\nLulus tahap kalau: '+w[1],true)}" target="_blank" rel="noopener">+ Kalender</a></td></tr>`}).join('')+`<tr><td class="n">Lanjut</td><td class="n">2 – 21 Feb</td><td>Masa SKD. Tryout setiap 2 hari, pemanasan perkalian 10 menit tiap pagi. Tidur cukup malam sebelum ujian</td><td>Cek tanggal dan lokasi ujianmu di SSCASN</td><td></td></tr>`;
+};
+const dt=(d,h)=>ymd(d)+'T'+h.replace(':','')+'00';
+const UNTIL=';UNTIL='+ymd(SKDEND)+'T235959Z';
+const WD=[['04:45','05:30','Sesi pagi: TIU berat','10 mnt latihan perkalian kilat, lalu 35 mnt materi TIU sesuai fokus minggu ini. Otak paling segar setelah Subuh.',1],
+['07:30','08:30','Perjalanan atau sebelum masuk kerja','10 mnt di HP: 1 ronde Kilat TWK atau baca 1 kelompok trik hitung cepat.',0],
+['12:15','12:30','Istirahat siang','Setelah makan: 1 ronde Urutkan TKP (5 situasi).',1],
+['18:00','19:45','Pulang, mandi, makan, salat','Istirahat penuh. Jangan belajar dulu.',0],
+['19:45','21:00','Sesi malam','10 soal latihan sesuai fokus minggu ini, 1 ronde Kejar Waktu TIU, 15 mnt TWK. Tutup dengan menulis 3 soal yang salah dan doa untuk orang tua.',1],
+['22:00','','Tidur','Supaya bisa bangun Subuh untuk sesi pagi. Tidur 6 sampai 7 jam itu bagian dari belajar.',1]];
+const WE=[['Sabtu 08:00','11:00','Sesi panjang','Materi berat minggu ini dibahas tuntas, lalu 20 soal. Mulai 24 Januari, jam ini dipakai untuk tryout penuh 100 menit, lalu bahas semua yang salah.',6,'08:00','11:00','SA'],
+['Minggu 08:00','10:00','Ulangan mingguan','Ulangi semua soal yang salah minggu ini, latihan TIU figural, hafalan TWK, dan semua game. Cek: sudah lulus target minggu ini?',7,'08:00','10:00','SU'],
+['Sabtu dan Minggu sore','','Libur total','Istirahat, keluarga, olahraga. Otak butuh jeda supaya materi tersimpan.',0]];
+const next=(dow)=>{let d=add(new Date(),1);d=new Date(d.getFullYear(),d.getMonth(),d.getDate());while(d.getDay()!==dow%7)d=add(d,1);return d};
+const drawSch=()=>{const d0=next(1)<next(3)?next(1):next(3);const firstWd=(()=>{let d=add(new Date(),1);d=new Date(d.getFullYear(),d.getMonth(),d.getDate());while(d.getDay()===0||d.getDay()===6)d=add(d,1);return d})();
+$('#wd').innerHTML=WD.map(r=>{const end=r[1]||(r[0]==='22:00'?'22:15':r[1]);const link=r[4]?`<a class="gc" href="${gcal('SKD: '+r[2],dt(firstWd,r[0]),dt(firstWd,end),r[3],false,'RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR'+UNTIL)}" target="_blank" rel="noopener">+ Kalender</a>`:'';return`<tr><td class="n">${r[0]}${r[1]?' – '+r[1]:''}</td><td><b>${r[2]}.</b> ${r[3]}</td><td>${link}</td></tr>`}).join('');
+$('#we').innerHTML=WE.map(r=>{const link=r[4]?`<a class="gc" href="${gcal('SKD: '+r[2],dt(next(r[4]),r[5]),dt(next(r[4]),r[6]),r[3],false,'RRULE:FREQ=WEEKLY;BYDAY='+r[7]+UNTIL)}" target="_blank" rel="noopener">+ Kalender</a>`:'';return`<tr><td class="n">${r[0]}${r[1]?' – '+r[1]:''}</td><td><b>${r[2]}.</b> ${r[3]}</td><td>${link}</td></tr>`}).join('');
+const T=(t,d,h1,h2,det)=>gcal(t,dt(d,h1),dt(d,h2),det,false);
+const L=[['Batas daftar SSCASN, 21 Des',gcal('BATAS daftar CPNS di SSCASN',DAFTAR,add(DAFTAR,1),'Pendaftaran CPNS 2026 ditutup hari ini. Pastikan sudah submit di sscasn.bkn.go.id',true)],
+['Cek hasil administrasi, 5 Jan',gcal('Cek hasil seleksi administrasi CPNS',D(2027,1,5),D(2027,1,6),'Hasil seleksi administrasi 5 sampai 8 Januari 2027. Cek di sscasn.bkn.go.id',true)],
+['Tryout 1, Sabtu 24 Jan 08:00',T('Tryout SKD penuh 1 (100 menit)',D(2027,1,24),'08:00','09:40','110 soal, 100 menit. Urutan: TKP, TWK, TIU. Target total 430+')],
+['Tryout 2, Sabtu 31 Jan 08:00',T('Tryout SKD penuh 2 (100 menit)',D(2027,1,31),'08:00','09:40','110 soal, 100 menit. Bahas semua yang salah')],
+['Tryout 3, Minggu 1 Feb 08:00',T('Tryout SKD penuh 3 (100 menit)',D(2027,2,1),'08:00','09:40','Target 430+ dua kali berturut-turut. Setelah ini masa SKD dimulai')]];
+$('#cal').innerHTML=L.map(l=>`<a class="gc big2" href="${l[1]}" target="_blank" rel="noopener">+ ${l[0]}</a>`).join('')};
+drawPlan();drawSch();
+
+/* game TWK */
+const TF=[['Konsensus','Pancasila tercantum dalam alinea keempat Pembukaan UUD 1945.',1],['Konsensus','Lambang sila keempat Pancasila adalah kepala banteng.',1],['Konsensus','Lambang sila kedua Pancasila adalah pohon beringin.',0],['Konsensus','Bhinneka Tunggal Ika berasal dari kitab Sutasoma karya Mpu Tantular.',1],['Konsensus','Bhinneka Tunggal Ika berasal dari kitab Negarakertagama.',0],['Konsensus','UUD 1945 disahkan PPKI pada 18 Agustus 1945.',1],['Konsensus','UUD 1945 Pasal 1 ayat (3): Negara Indonesia adalah negara hukum.',1],['Konsensus','Bentuk negara Indonesia menurut UUD 1945 adalah negara federal.',0],['Konsensus','UUD 1945 sudah diamandemen sebanyak empat kali.',1],['Konsensus','Menurut Pasal 37 ayat (5), bentuk NKRI tidak dapat diubah.',1],['Konsensus','Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD (Pasal 1 ayat 2).',1],
+['Nasionalisme','Sumpah Pemuda dicetuskan pada 28 Oktober 1928.',1],['Nasionalisme','Hari Kebangkitan Nasional diperingati setiap 20 Mei, dari berdirinya Budi Utomo.',1],['Nasionalisme','Proklamasi dibacakan di Jalan Pegangsaan Timur 56, Jakarta.',1],['Nasionalisme','Hari Lahir Pancasila diperingati setiap 1 Juni.',1],['Nasionalisme','Lagu Indonesia Raya diciptakan oleh Ismail Marzuki.',0],
+['Bela negara','Hak dan kewajiban bela negara diatur dalam UUD 1945 Pasal 27 ayat (3).',1],['Bela negara','Bela negara hanya bisa dilakukan oleh TNI dan Polri.',0],['Bela negara','Membayar pajak tepat waktu termasuk bela negara nonmiliter.',1],['Bela negara','Usaha pertahanan dan keamanan negara diatur dalam UUD 1945 Pasal 30.',1],
+['Integritas','Menerima hadiah agar urusan warga didahulukan adalah gratifikasi yang harus ditolak.',1],['Integritas','Integritas berarti taat nilai dan aturan walau tidak diawasi.',1],['Integritas','Melaporkan kecurangan rekan lewat jalur resmi sebaiknya dihindari demi solidaritas.',0],['Integritas','Memakai mobil dinas untuk mudik keluarga boleh asal bensinnya dibayar sendiri.',0],
+['Bahasa Indonesia','Bahasa negara diatur dalam UUD 1945 Pasal 36.',1],['Bahasa Indonesia','"Analisa" adalah bentuk baku.',0],['Bahasa Indonesia','"Izin" adalah bentuk baku, bukan "ijin".',1],['Bahasa Indonesia','Kata depan "di rumah" ditulis terpisah, awalan "dibaca" ditulis serangkai.',1],['Bahasa Indonesia','"Merubah" adalah bentuk baku dari kata dasar "ubah".',0],['Bahasa Indonesia','"Praktik" adalah bentuk baku, bukan "praktek".',1],['Bahasa Indonesia','"Silahkan" adalah bentuk baku.',0],['Bahasa Indonesia','"Sistem" adalah bentuk baku, bukan "sistim".',1]];
+let gd=[],gi=0,gsc=0,glv=3,gst=0,gtm=null,gleft=0,gon=false;const gbest=store.get('skd-gbest',0);$('#gb').textContent=gbest;
+const gNext=()=>{if(gi>=gd.length)gd=shuffle(TF),gi=0;const s=gd[gi];$('#ga').textContent=s[0];$('#gq').textContent=s[1];gleft=Math.max(40,80-gst*4);const gmx=gleft;clearInterval(gtm);gtm=setInterval(()=>{gleft--;$('#gt').style.width=gleft/gmx*100+'%';if(gleft<=0)gAns(-1)},100)};
+const gEnd=()=>{gon=false;clearInterval(gtm);$('#gP').hidden=false;$('#gP').textContent='Main lagi';let b=store.get('skd-gbest',0);if(gsc>b){store.set('skd-gbest',gsc);$('#gb').textContent=gsc;$('#gf').textContent=`Selesai! Skor ${gsc}. Rekor baru!`}else $('#gf').textContent=`Selesai! Skor ${gsc}.`;markDay();addXP(gsc);mission('game')};
+const gAns=a=>{if(!gon)return;const s=gd[gi];clearInterval(gtm);if(a===s[2]){gst++;fx(true,$('#gq'));gsc+=1+Math.floor(gst/5);$('#gf').textContent=gst>=5?`Benar! Beruntun ${gst}, bonus +${Math.floor(gst/5)}`:praise();$('#gf').style.color='var(--ok)'}else{gst=0;glv--;fx(false,$('#gq'));$('#gf').textContent=(a===-1?'Waktu habis. ':'Salah. ')+'Pernyataan itu '+(s[2]?'BENAR':'SALAH')+'.';$('#gf').style.color='var(--red)'}
+$('#gs').textContent=gsc;$('#gl').textContent='❤'.repeat(glv)+'♡'.repeat(3-glv);gi++;if(glv<=0)return gEnd();setTimeout(()=>gon&&gNext(),700)};
+$('#gP').addEventListener('click',()=>{gd=shuffle(TF);gi=0;gsc=0;glv=3;gst=0;gon=true;$('#gs').textContent=0;$('#gl').textContent='❤❤❤';$('#gf').textContent='';$('#gP').hidden=true;gNext()});
+$('#gB').addEventListener('click',()=>gon?gAns(1):$('#gP').click());$('#gS').addEventListener('click',()=>gon?gAns(0):$('#gP').click());
+
+/* game TKP */
+const TK=Q.filter(q=>q[0]==='TKP');let tq=null,tord=[],tsh=[],tround=0,tfirst=0;
+const tkShow=()=>{{const TKs=Q.filter(q=>q[0]==='TKP');tq=TKs[R(0,TKs.length-1)]}tsh=shuffle([0,1,2,3,4]);tord=[];
+$('#tk').innerHTML=`<p class="tag">Ronde ${tround+1} dari 5</p><p style="font-size:17px">${tq[1]}</p><div class="opts">${tsh.map(i=>`<button data-k="${i}">${tq[2][i]}</button>`).join('')}</div><div class="exp" id="tke"></div>`};
+$('#tk').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.id==='tkP'||b.id==='tkA'){tround=0;tfirst=0;return tkShow()}
+if(b.id==='tkN'){tround++;if(tround<5)return tkShow();markDay();addXP(tfirst/2);mission('game');const bb=store.get('skd-tkbest',0);if(tfirst>bb)store.set('skd-tkbest',tfirst);$('#tkb').textContent='Rekor: '+Math.max(bb,tfirst)+' dari 25 poin';$('#tk').innerHTML=`<p class="q">${tfirst}<small style="font-size:.4em"> / 25</small></p><p style="text-align:center">Poin dari pilihan pertamamu, sama seperti ujian asli. Target: rata-rata 4,6 (23 dari 25).</p><div class="row" style="justify-content:center"><button id="tkA">Main lagi</button></div>`;return}
+if(b.dataset.k===undefined||b.disabled)return;const k=+b.dataset.k;tord.push(k);b.disabled=true;b.insertAdjacentHTML('afterbegin',`<b class="rk">${tord.length}</b> `);
+if(tord.length<5)return;const pts=tq[3][tord[0]];tfirst+=pts;fx(pts>=4,null);const exact=tord.filter((k,i)=>tq[3][k]===5-i).length;
+document.querySelectorAll('#tk .opts button').forEach(x=>{const k=+x.dataset.k;x.insertAdjacentHTML('beforeend',` <span class="tag">${tq[3][k]} poin</span>`);if(tq[3][k]===5)x.classList.add('ok')});
+const ex=$('#tke');ex.style.display='block';ex.innerHTML=`<b>Pilihan pertamamu bernilai ${pts} poin.</b> Urutan tepat ${exact} dari 5. ${tq[4]}<div class="row" style="margin-top:10px"><button id="tkN">${tround<4?'Ronde berikutnya':'Lihat hasil'}</button></div>`});
+$('#tkb').textContent=store.get('skd-tkbest',0)?'Rekor: '+store.get('skd-tkbest',0)+' dari 25 poin':'';
+
+/* game TIU */
+const pick=a=>a[R(0,a.length-1)];
+const nf=n=>Number.isInteger(n)?n.toLocaleString('id-ID'):n.toLocaleString('id-ID',{maximumFractionDigits:2});
+const distract=(ans,d)=>{const c=new Set([ans]);const cand=shuffle([ans+d,ans-d,ans+2*d,ans-2*d,ans+1,ans-1,ans+10,ans-10,Math.round(ans*1.1),ans+d+1]);for(const x of cand){if(c.size>=5)break;if(x>=0&&x!==ans)c.add(x)}let k=3;while(c.size<5)c.add(ans+k++);return shuffle([...c]).map(nf)};
+const GH=[()=>{const a=R(12,99);return{q:`${a} × 11`,a:a*11,e:`Sisipkan jumlah digit: ${Math.floor(a/10)} (${Math.floor(a/10)+a%10}) ${a%10}, jadi ${nf(a*11)}.`}},
+()=>{const a=4*R(3,25);return{q:`${a} × 25`,a:a*25,e:`Kali 100 bagi 4: ${nf(a*100)} ÷ 4 = ${nf(a*25)}.`}},
+()=>{const a=R(12,98);return{q:`${a} × 5`,a:a*5,e:`Kali 10 bagi 2: ${a*10} ÷ 2 = ${a*5}.`}},
+()=>{const a=R(12,60);return{q:`${a} × 9`,a:a*9,e:`Kali 10 kurangi sekali: ${a*10} − ${a} = ${a*9}.`}},
+()=>{const a=R(12,60);return{q:`${a} × 99`,a:a*99,e:`Kali 100 kurangi sekali: ${nf(a*100)} − ${a} = ${nf(a*99)}.`}},
+()=>{const t=R(1,9),a=t*10+5;return{q:`${a}²`,a:a*a,e:`${t} × ${t+1} = ${t*(t+1)}, tulis 25 di belakang: ${nf(a*a)}.`}},
+()=>{const a=R(11,19),b=R(11,19);return{q:`${a} × ${b}`,a:a*b,e:`(${a} + ${b%10}) × 10 + ${a%10} × ${b%10} = ${a*b}.`}},
+()=>{const p=pick([[10,'1/10'],[12.5,'1/8'],[20,'1/5'],[25,'1/4'],[37.5,'3/8'],[50,'1/2'],[62.5,'5/8'],[75,'3/4']]),n=40*R(1,12),ans=n*p[0]/100;return{q:`${nf(p[0])}% dari ${nf(n)}`,a:ans,e:`${nf(p[0])}% = ${p[1]}, jadi ${nf(n)} × ${p[1]} = ${nf(ans)}.`}}];
+const GD=[()=>{const a=R(2,30),d=R(2,12);const s=[0,1,2,3,4].map(k=>a+k*d);return{q:s.join(', ')+', …',a:a+5*d,d,e:`Selisih tetap +${d}.`}},
+()=>{const a=R(1,5),r=R(2,3);const s=[0,1,2,3].map(k=>a*r**k);return{q:s.join(', ')+', …',a:a*r**4,d:a*r**3,e:`Setiap suku dikali ${r}.`}},
+()=>{const a=R(1,10),d=R(1,5),dd=R(1,3);let s=[a],x=a,dk=d;for(let k=0;k<4;k++){x+=dk;s.push(x);dk+=dd}return{q:s.join(', ')+', …',a:x+dk,d:dd,e:`Selisihnya naik +${dd} setiap langkah: ${s.slice(1).map((v,i)=>'+'+(v-s[i])).join(', ')}, lalu +${dk}.`}},
+()=>{const a=R(1,9),b=R(10,30),da=R(2,6),db=R(2,6)*pick([1,-1]);const s=[a,b,a+da,b+db,a+2*da];return{q:s.join(', ')+', …',a:b+2*db,d:Math.abs(db),e:`Dua deret selang-seling: ${a}, ${a+da}, ${a+2*da} (+${da}) dan ${b}, ${b+db}, … (${db>0?'+':''}${db}).`}},
+()=>{const a=R(2,6),m=R(2,3),c=R(1,4);let s=[a];for(let k=0;k<4;k++)s.push(s[k]*m+c);return{q:s.join(', ')+', …',a:s[4]*m+c,d:c+1,e:`Setiap suku dikali ${m} lalu ditambah ${c}.`}}];
+const FR=[[1,2],[1,3],[2,3],[1,4],[3,4],[1,5],[2,5],[3,5],[1,8],[3,8],[5,8],[1,6]];
+const GP=[()=>{const f=pick(FR),v=f[0]/f[1];const y=pick([v,v,Math.round((v+.05)*100)/100,Math.round((v-.05)*100)/100,Math.round(v*100+1)/100]);const ans=Math.abs(v-y)<1e-9?2:v>y?0:1;return{q:`x = ${f[0]}/${f[1]}   y = ${nf(y)}`,xy:[v,y],o:['x > y','x < y','x = y','x = 2y','Tidak dapat ditentukan'],a:ans,e:`${f[0]}/${f[1]} = ${nf(Math.round(v*1000)/1000)}, jadi ${['x > y','x < y','x = y'][ans]}.`}},
+()=>{const a=R(2,5),b=R(2,5);const x=a**b,y=b**a;const ans=x===y?2:x>y?0:1;return{q:`x = ${a}${'⁰¹²³⁴⁵⁶⁷⁸⁹'[b]}   y = ${b}${'⁰¹²³⁴⁵⁶⁷⁸⁹'[a]}`,xy:[x,y],o:['x > y','x < y','x = y','x = 2y','Tidak dapat ditentukan'],a:ans,e:`x = ${x}, y = ${y}.`}},
+()=>{const p=pick([10,20,25,50]),n=20*R(1,10),q=pick([10,20,25,50]),m=20*R(1,10);const x=n*p/100,y=m*q/100;const ans=x===y?2:x>y?0:1;return{q:`x = ${p}% dari ${n}   y = ${q}% dari ${m}`,xy:[x,y],o:['x > y','x < y','x = y','x = 2y','Tidak dapat ditentukan'],a:ans,e:`x = ${nf(x)}, y = ${nf(y)}.`}}];
+let tgOn=false,tgT=0,tgS=0,tgK=0,tgI=null,tgCur=null;$('#tgB').textContent=store.get('skd-tgbest',0);
+const tgNew=()=>{const m=$('#tm2').value,t=m==='mix'?pick(['h','h','d','d','p']):m;let g;do{g=pick(t==='h'?GH:t==='d'?GD:GP)()}while(g.xy&&Math.abs(g.xy[0]-2*g.xy[1])<1e-9);
+let opts,ai;if(g.o){opts=g.o;ai=g.a}else{opts=distract(g.a,g.d||Math.max(1,Math.round(g.a*0.05)));ai=opts.indexOf(nf(g.a))}
+tgCur={ai,e:g.e,ans:opts[ai]};$('#tgC').textContent=t==='h'?'Berhitung':t==='d'?'Deret angka':'Perbandingan kuantitatif';$('#tgQ').textContent=g.q;
+$('#tgO').innerHTML=opts.map((o,i)=>`<button data-i="${i}"><b>${'ABCDE'[i]}.</b> ${o}</button>`).join('')};
+const tgEnd=()=>{tgOn=false;clearInterval(tgI);$('#tgO').innerHTML='';const b=store.get('skd-tgbest',0);if(tgS>b){store.set('skd-tgbest',tgS);$('#tgB').textContent=tgS}$('#tgQ').textContent=`Skor ${tgS}`;$('#tgF').textContent=tgS>b?'Rekor baru! Besok coba kalahkan lagi.':'Waktu habis. Main lagi untuk kalahkan rekormu.';$('#tgF').style.color='var(--blue)';$('#tgP').textContent='Main lagi';markDay();addXP(tgS);mission('tiu');if(tgS>b)confetti()};
+const tgDraw=()=>{$('#tgT').textContent=Math.ceil(tgT);$('#tgBar').style.width=Math.min(100,tgT/90*100)+'%'};
+$('#tgP').addEventListener('click',()=>{tgOn=true;tgT=90;tgS=0;tgK=0;$('#tgS').textContent=0;$('#tgK').textContent=0;$('#tgF').textContent='';clearInterval(tgI);tgI=setInterval(()=>{tgT-=.1;tgDraw();if(tgT<=0)tgEnd()},100);tgNew()});
+$('#tgO').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!tgOn)return;
+if(+b.dataset.i===tgCur.ai){tgK++;fx(true,$('#tgQ'));tgS+=1+(tgK>=5?1:0);tgT+=2;$('#tgF').textContent=tgK>=5?`Benar! Beruntun ${tgK}, poin dobel`:praise()+' +2 detik';$('#tgF').style.color='var(--ok)'}
+else{tgK=0;tgT-=5;fx(false,$('#tgQ'));$('#tgF').textContent=`−5 detik. Jawabannya ${tgCur.ans}. ${tgCur.e}`;$('#tgF').style.color='var(--red)'}
+$('#tgS').textContent=tgS;$('#tgK').textContent=tgK;tgDraw();if(tgT<=0)return tgEnd();tgNew()});
+
+/* semangat */
+const AY=[['QS. Al-Insyirah 94: 5–6','فَإِنَّ مَعَ الْعُسْرِ يُسْرًا','Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan.','Soal TIU yang sekarang terasa sulit, nanti akan terasa mudah.'],
+['QS. Ar-Ra\'d 13: 11','إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ','Sesungguhnya Allah tidak mengubah keadaan suatu kaum sebelum mereka mengubah keadaan diri mereka sendiri.','Perubahan nasib dimulai dari perubahan kebiasaan, termasuk 90 menit belajar setiap hari.'],
+['QS. An-Najm 53: 39','وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ','Dan bahwa manusia hanya memperoleh apa yang telah diusahakannya.','Skor 430 tidak datang dari berharap, tapi dari latihan.'],
+['QS. Al-Insyirah 94: 7–8','','Maka apabila engkau telah selesai (dari suatu urusan), tetaplah bekerja keras (untuk urusan yang lain), dan hanya kepada Tuhanmulah engkau berharap.','Selesai satu bab, lanjut ke bab berikutnya. Usaha maksimal, lalu berharap hanya kepada Allah.'],
+['QS. Al-Baqarah 2: 286','لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا','Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya.','Kamu sanggup menjalani ini.'],
+['QS. Ali \'Imran 3: 159','','… Kemudian, apabila engkau telah membulatkan tekad, maka bertawakallah kepada Allah.','Tekad dulu, usaha, lalu tawakal.'],
+['QS. Al-Isra\' 17: 24','رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا','… Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil.','Doa untuk orang tua. Baca setiap selesai belajar.']];
+const HD=[['HR. Bukhari dan Muslim','','Amalan yang paling dicintai Allah adalah yang terus-menerus, walaupun sedikit.','Inilah rahasia rantai titik hijau: sedikit tapi setiap hari.'],
+['HR. Muslim','','Bersemangatlah meraih apa yang bermanfaat bagimu, mohonlah pertolongan kepada Allah, dan janganlah engkau lemah.','Semangat, berdoa, dan jangan menyerah.'],
+['HR. Muslim','','Barang siapa menempuh suatu jalan untuk mencari ilmu, Allah akan mudahkan baginya jalan menuju surga.','Belajar untuk ujian pun bernilai ibadah bila niatnya baik.'],
+['HR. Tirmidzi','','Rida Allah ada pada rida orang tua, dan murka Allah ada pada murka orang tua.','Minta doa dan rida Bapak Ibu sebelum berangkat ujian.'],
+['HR. Tirmidzi','','Ikatlah (untamu), lalu bertawakallah.','Ikhtiar dulu dengan maksimal, baru bertawakal.'],
+['Doa dari HR. Bukhari dan Muslim','اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ','Ya Allah, aku berlindung kepada-Mu dari kelemahan dan kemalasan.','Baca doa ini sebelum mulai belajar, saat rasa malas datang.']];
+const card=a=>`<figure class="card ay"><figcaption class="tag">${a[0]}</figcaption>${a[1]?`<p class="ar" lang="ar" dir="rtl">${a[1]}</p>`:''}<blockquote>"${a[2]}"</blockquote><p class="ex">${a[3]}</p></figure>`;
+$('#ayat').innerHTML=AY.map(card).join('');$('#hadis').innerHTML=HD.map(card).join('');
+$('#why').value=store.get('skd-why','');$('#why').addEventListener('input',()=>{store.set('skd-why',$('#why').value);drawCd()});
+MOT.push('Bersama kesulitan ada kemudahan. (QS. Al-Insyirah: 5)','Amalan yang paling dicintai Allah adalah yang terus-menerus walau sedikit. (HR. Bukhari dan Muslim)','Manusia hanya memperoleh apa yang diusahakannya. (QS. An-Najm: 39)','Ingat wajah Bapak dan Ibu saat namamu lulus nanti.','Bersemangatlah pada yang bermanfaat, mohon pertolongan Allah, dan jangan lemah. (HR. Muslim)');
+drawCd();
+
+/* ayat pilihan beranda */
+const AYALL=[...AY.map(a=>['Ayat',...a]),...HD.map(a=>['Hadis',...a])];
+const ayDraw=()=>{const ch=store.get('skd-ayat','auto');const n=new Date();const doy=Math.floor((n-new Date(n.getFullYear(),0,0))/864e5);const i=ch==='auto'?doy%AYALL.length:Math.min(+ch,AYALL.length-1);const a=AYALL[i];
+$('#ayHome').innerHTML=`<div class="row" style="justify-content:space-between"><span class="tag">${a[1]}</span><button id="ayBtn" class="ghost sm">Ganti ayat / hadis</button></div>${a[2]?`<p class="ar" lang="ar" dir="rtl">${a[2]}</p>`:''}<blockquote>"${a[3]}"</blockquote><p class="ex" style="margin:0">${a[4]}</p><p class="sub" style="margin:6px 0 0;font-size:13px">${ch==='auto'?'Berganti otomatis setiap hari':'Pilihanmu sendiri'}</p><div id="ayPick"></div>`};
+$('#ayHome').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.id==='ayBtn'||b.dataset.f){const f=b.dataset.f||'Semua';const ch=String(store.get('skd-ayat','auto'));$('#ayPick').innerHTML=`<div class="row" style="margin-top:12px">${['Semua','Ayat','Hadis'].map(x=>`<button class="ghost sm${x===f?' on':''}" data-f="${x}">${x==='Semua'?'Semua':x==='Ayat'?'Ayat Al-Qur\'an':'Hadis'}</button>`).join('')}</div><div class="aypk"><button data-ay="auto" class="ghost${ch==='auto'?' on':''}">Acak, berganti setiap hari</button>${AYALL.map((a,i)=>f!=='Semua'&&a[0]!==f?'':`<button data-ay="${i}" class="ghost${ch===String(i)?' on':''}"><b>${a[1]}</b><span>${a[3].slice(0,70)}${a[3].length>70?'…':''}</span></button>`).join('')}</div>`;return}
+if(b.dataset.ay!==undefined){store.set('skd-ayat',b.dataset.ay);ayDraw();toast('Tampilan beranda diganti');snd('ok')}});
+document.querySelectorAll('#ayat figure,#hadis figure').forEach((f,i)=>{f.insertAdjacentHTML('beforeend',`<button class="ghost sm" data-home="${i}" style="margin-top:8px">Jadikan tampilan beranda</button>`)});
+$('#v-semangat').addEventListener('click',e=>{const b=e.target.closest('[data-home]');if(!b)return;store.set('skd-ayat',b.dataset.home);ayDraw();toast('Dipasang di beranda');snd('ok')});
+ayDraw();
+
+/* contoh soal coretan */
+const CX=[['Suku berikutnya dari 2, 5, 10, 17, 26, … adalah?','37','3, 4, 7, 12, 19, …','28 (selisih +1, +3, +5, +7, lalu +9)'],
+['Mobil melaju 60 km/jam menempuh jarak 150 km. Berapa lama perjalanannya?','2,5 jam = 2 jam 30 menit','Motor menempuh 90 km dalam 1,5 jam. Berapa kecepatannya?','K = J ÷ W = 90 ÷ 1,5 = 60 km/jam'],
+['Perbandingan uang A dan B adalah 3 : 5. Jumlah uang mereka Rp640.000. Berapa uang B?','Rp400.000','Kelereng Andi : Budi = 2 : 7, jumlahnya 54. Berapa selisih kelereng mereka?','54 ÷ 9 kotak = 6. Selisih 7 − 2 = 5 kotak = 30 kelereng'],
+['Baju seharga Rp200.000 didiskon 20%, lalu didiskon lagi 10%. Berapa harga akhirnya?','Rp144.000','Tas seharga Rp350.000 didiskon 30%. Berapa yang harus dibayar?','350 × 0,7 = 245 → Rp245.000'],
+['6 orang menyelesaikan pekerjaan dalam 12 hari. Kalau dikerjakan 9 orang, berapa hari?','8 hari','Rata-rata nilai 4 siswa adalah 75. Satu siswa baru masuk dan rata-ratanya jadi 78. Berapa nilai siswa baru?','5 × 78 = 390, 4 × 75 = 300 → 90'],
+['Lima orang antre. E paling depan, C paling belakang, A di depan B, dan D tepat di belakang A. Bagaimana urutannya?','E, A, D, B, C','Empat buku dijajarkan. Kimia paling kiri, Biologi tepat di kanan Fisika, Matematika bukan paling kanan. Urutannya dari kiri?','Kimia, Matematika, Fisika, Biologi'],
+['67 × 43 = …  A. 2.871  B. 2.881  C. 2.884  D. 2.876','B, karena hanya B yang berakhiran 1','58 × 27 = …  A. 1.564  B. 1.566  C. 1.568  D. 1.562','B. 8 × 7 = 56, jadi hasilnya berakhiran 6'],
+['Deret gambar: 1 lingkaran, 2 lingkaran, 3 lingkaran, lalu?','Cek pertama (jumlah) sudah cocok: 4 lingkaran','Deret gambar: segitiga putih, kotak putih, segi lima putih, lalu?','Segi enam putih. Jumlah sisi +1, warna tetap'],
+['3, 10, 5, 20, 7, 40, … adalah?','9','1, 20, 3, 18, 5, 16, …','7. Suku ganjil 1, 3, 5 (+2), suku genap 20, 18, 16 (−2)'],
+['2, 5, 11, 23, … adalah?','47','1, 3, 7, 15, …','31. Setiap suku ×2 + 1'],
+['x = 3/8 dan y = 0,4. Hubungan x dan y?','x < y','x = 5/8 dan y = 0,6. Hubungan x dan y?','x > y, karena 0,625 > 0,600'],
+['Semua A adalah B. Sebagian B adalah C. Kesimpulannya?','Tidak dapat ditarik kesimpulan pasti tentang A dan C','Semua pegawai disiplin. Sebagian pegawai berprestasi. Kesimpulannya?','Sebagian orang yang disiplin berprestasi'],
+['Umur ayah sekarang 3 kali umur anak. 10 tahun lagi, umur ayah 2 kali umur anak. Berapa umur ayah sekarang?','30 tahun','Umur kakak sekarang 2 kali umur adik. 5 tahun lalu, umur kakak 3 kali umur adik. Berapa umur adik sekarang?','2x − 5 = 3(x − 5) → x = 10 tahun'],
+['A bisa menyelesaikan pekerjaan dalam 6 jam, B dalam 3 jam. Kalau bersama, berapa lama?','2 jam','A selesai dalam 4 jam, B dalam 12 jam. Kalau bersama?','12 kotak: A 3/jam, B 1/jam → 4/jam → 3 jam'],
+['Harga naik 20%, lalu turun 20%. Berapa perubahannya dari harga awal?','Turun 4%','Harga naik 10%, lalu naik lagi 10%. Total naiknya berapa persen?','100 → 110 → 121, jadi naik 21%'],
+['Barang dijual Rp230.000 dengan untung 15%. Berapa modalnya?','Rp200.000','Barang dijual Rp180.000 dengan rugi 10%. Berapa modalnya?','Jual = 90% modal → 180.000 ÷ 0,9 = Rp200.000'],
+['20 siswa rata-ratanya 70 dan 30 siswa rata-ratanya 80. Berapa rata-rata gabungannya?','76','10 orang rata-ratanya 60 dan 30 orang rata-ratanya 80. Berapa rata-rata gabungannya?','600 + 2.400 = 3.000 ÷ 40 = 75'],
+['Jarak A dan B 120 km. Keduanya saling mendekat dengan kecepatan 40 km/jam dan 20 km/jam. Kapan mereka bertemu?','Setelah 2 jam','Jarak dua kota 135 km. Dua mobil saling mendekat dengan kecepatan 50 km/jam dan 40 km/jam. Kapan bertemu?','135 ÷ 90 = 1,5 jam'],
+['Lampu A menyala tiap 4 menit, lampu B tiap 6 menit. Keduanya baru menyala bersama. Kapan bersama lagi?','12 menit lagi','Ani ke perpustakaan tiap 3 hari, Budi tiap 5 hari. Hari ini mereka bertemu. Kapan bertemu lagi?','15 hari lagi (KPK 3 dan 5)'],
+['Tiga tahun terakhir, setiap kali hujan di atas 300 mm, desa banjir. Tahun ini hujan 350 mm. Kesimpulannya?','Desa kemungkinan besar banjir','Setiap kali toko X diskon besar di akhir bulan, pengunjungnya naik. Bulan ini toko X diskon besar. Kesimpulannya?','Pengunjung toko X kemungkinan besar naik']];
+CX.push(['Suku ke-20 dari deret 3, 7, 11, … adalah?','79','Suku ke-15 dari deret 5, 8, 11, … adalah?','5 + 14 × 3 = 47'],
+['37,5% dari 64 adalah?','24','62,5% dari 48 adalah?','62,5% = 5/8 → 48 ÷ 8 × 5 = 30'],
+['x adalah bilangan positif. Bandingkan x² dan x.','Tidak dapat ditentukan','p > 0, x = p³, y = p². Hubungan x dan y?','Tidak dapat ditentukan (p = 2: x > y, p = ½: x < y)'],
+['Jika rajin belajar, maka lulus. Budi tidak lulus. Kesimpulannya?','Budi tidak rajin belajar','Jika listrik padam, lampu mati. Lampu mati. Kesimpulannya?','Belum tentu listrik padam'],
+['Ani, Budi, dan Cici masing-masing punya satu hobi: renang, catur, atau musik. Ani tidak suka renang dan musik. Budi tidak suka musik. Apa hobi Cici?','Musik','Dodi, Eka, dan Fani adalah guru, dokter, dan polisi. Dodi bukan dokter. Eka bukan guru dan bukan dokter. Apa pekerjaan Fani?','Dokter (Eka polisi, Dodi guru)'],
+['Empat orang duduk melingkar. A berhadapan dengan C. B duduk tepat setelah A searah jarum jam. Siapa yang berhadapan dengan B?','D','Enam orang P, Q, R, S, T, U duduk melingkar. P berhadapan S. Q tepat setelah P searah jarum jam, R tepat setelah Q. T berhadapan R. Siapa yang berhadapan dengan Q?','U'],
+['Kantong berisi 3 kelereng merah dan 5 biru. Diambil 1 kelereng. Berapa peluang terambil merah?','3/8','Sebuah dadu dilempar sekali. Berapa peluang muncul angka lebih dari 4?','Angka 5 dan 6 → 2/6 = 1/3'],
+['Kotak besar putih : kotak kecil hitam = lingkaran besar putih : …','Lingkaran kecil hitam','Segitiga menghadap atas : segitiga menghadap bawah = panah ke kanan : …','Panah ke kiri (diputar 180°)'],
+['Matriks 3 × 3 di atas: kotak "?" berisi?','Kotak hitam','Baris 1: ● ○ ◐. Baris 2: ○ ◐ ●. Baris 3: ◐ ● ?','○ (setiap baris dan kolom berisi ●, ○, ◐ sekali)'],
+['Panah 0°, 45°, 90°, 135°, lalu?','Panah 180° (menghadap ke bawah)','Panah ke atas, ke kanan, ke bawah, lalu?','Ke kiri (berputar 90° tiap langkah)']);
+document.querySelectorAll('#v-coretan figure').forEach((f,i)=>{const c=CX[i];if(!c)return;f.insertAdjacentHTML('beforeend',`<div class="cx"><p><b>Contoh soal:</b> ${c[0]}<br><b>Jawaban:</b> <span class="r2">${c[1]}</span></p><details><summary>Coba sendiri: ${c[2]}</summary><p>Jawaban: <b>${c[3]}</b></p></details></div>`)});
+
+/* bank tambahan: jawaban benar ditulis di opsi pertama, urutan diacak saat dipakai */
+const T5=(q,o,e)=>['TWK',q,o,0,e];
+const K5=(q,o,e)=>['TKP',q,o,[5,4,3,2,1],e];
+const V5=(q,o,e)=>['Verbal',q,o,0,e];
+Q.push(
+T5('Musyawarah untuk mencapai mufakat merupakan pengamalan sila …',['Keempat','Pertama','Kedua','Ketiga','Kelima'],'Sila keempat: kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan.'),
+T5('Bersikap adil kepada sesama dan menghormati hak orang lain merupakan pengamalan sila …',['Kelima','Pertama','Kedua','Ketiga','Keempat'],'Sila kelima: keadilan sosial bagi seluruh rakyat Indonesia.'),
+T5('Sidang pertama BPUPKI (29 Mei sampai 1 Juni 1945) membahas …',['Rumusan dasar negara','Pembentukan kabinet','Pemilihan presiden','Batas wilayah negara','Pembentukan tentara'],'Sidang pertama BPUPKI membahas dasar negara. Sidang kedua membahas rancangan UUD.'),
+T5('Perubahan sila pertama Piagam Jakarta menjadi "Ketuhanan Yang Maha Esa" dilakukan demi …',['Menjaga persatuan seluruh bangsa','Kepentingan golongan tertentu','Permintaan Jepang','Mempercepat proklamasi','Menyesuaikan dengan UUD negara lain'],'Perubahan disepakati agar seluruh rakyat dari berbagai agama tetap bersatu.'),
+T5('Ketua BPUPKI adalah …',['dr. K.R.T. Radjiman Wedyodiningrat','Ir. Soekarno','Drs. Mohammad Hatta','Mr. Soepomo','Mr. Mohammad Yamin'],'Ketua BPUPKI dr. Radjiman Wedyodiningrat. Ketua PPKI Ir. Soekarno.'),
+T5('Ketua PPKI adalah …',['Ir. Soekarno','Drs. Mohammad Hatta','dr. Radjiman Wedyodiningrat','Mr. Achmad Soebardjo','Ki Hajar Dewantara'],'PPKI diketuai Ir. Soekarno dengan wakil Drs. Mohammad Hatta.'),
+T5('Tokoh yang mengusulkan nama "Pancasila" pada 1 Juni 1945 adalah …',['Ir. Soekarno','Mr. Mohammad Yamin','Mr. Soepomo','Drs. Mohammad Hatta','K.H. Wahid Hasyim'],'Soekarno menyampaikan pidato dan nama Pancasila pada 1 Juni 1945.'),
+T5('Jaminan kemerdekaan tiap penduduk untuk memeluk agama diatur dalam UUD 1945 …',['Pasal 29 ayat (2)','Pasal 28','Pasal 30 ayat (1)','Pasal 31 ayat (1)','Pasal 33 ayat (1)'],'Pasal 29 ayat (2) menjamin kemerdekaan memeluk agama dan beribadat.'),
+T5('Hak setiap warga negara untuk mendapat pendidikan diatur dalam UUD 1945 …',['Pasal 31 ayat (1)','Pasal 27 ayat (1)','Pasal 29 ayat (1)','Pasal 33 ayat (3)','Pasal 34 ayat (1)'],'Pasal 31 ayat (1): setiap warga negara berhak mendapat pendidikan.'),
+T5('"Bumi, air, dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara" tercantum dalam UUD 1945 …',['Pasal 33 ayat (3)','Pasal 33 ayat (1)','Pasal 34 ayat (1)','Pasal 28H','Pasal 31 ayat (2)'],'Pasal 33 ayat (3), dipergunakan untuk sebesar-besar kemakmuran rakyat.'),
+T5('Presiden dan Wakil Presiden dipilih langsung oleh rakyat. Ketentuan ini ada di UUD 1945 …',['Pasal 6A ayat (1)','Pasal 4 ayat (1)','Pasal 7','Pasal 2 ayat (1)','Pasal 3 ayat (1)'],'Pasal 6A ayat (1), hasil amandemen.'),
+T5('Lembaga yang berwenang mengubah dan menetapkan UUD adalah …',['MPR','DPR','Presiden','Mahkamah Konstitusi','DPD'],'Pasal 3 ayat (1): MPR berwenang mengubah dan menetapkan UUD.'),
+T5('Lembaga yang berwenang menguji undang-undang terhadap UUD adalah …',['Mahkamah Konstitusi','Mahkamah Agung','Komisi Yudisial','DPR','MPR'],'Kewenangan Mahkamah Konstitusi menurut Pasal 24C.'),
+T5('MPR terdiri atas …',['Anggota DPR dan anggota DPD','Anggota DPR dan presiden','Anggota DPD dan kepala daerah','Anggota DPR saja','Anggota partai politik'],'Pasal 2 ayat (1) UUD 1945.'),
+T5('Deklarasi Djuanda 1957 menegaskan bahwa …',['Laut di antara pulau-pulau adalah wilayah Indonesia','Indonesia berbentuk federal','Pancasila dasar negara','Bahasa Indonesia bahasa persatuan','Indonesia keluar dari PBB'],'Deklarasi Djuanda menyatukan wilayah darat dan laut Nusantara.'),
+T5('Arti semboyan Bhinneka Tunggal Ika adalah …',['Berbeda-beda tetapi tetap satu','Bersatu kita teguh','Satu nusa satu bangsa','Bersama kita bisa','Kesatuan dalam keseragaman'],'Bhinneka = beraneka, tunggal = satu, ika = itu.'),
+T5('Semboyan Bhinneka Tunggal Ika pada lambang negara tertulis di …',['Pita yang dicengkeram burung Garuda','Perisai di dada Garuda','Sayap Garuda','Ekor Garuda','Kepala Garuda'],'Pita dicengkeram kaki Garuda Pancasila.'),
+T5('Jumlah bulu pada leher burung Garuda Pancasila adalah …',['45','17','8','19','5'],'Sayap 17 helai, ekor 8, pangkal ekor 19, leher 45: melambangkan 17-8-1945.'),
+T5('Pancasila sebagai ideologi terbuka berarti …',['Nilai dasarnya tetap, penerapannya dapat menyesuaikan zaman','Pancasila boleh diganti','Semua ideologi boleh masuk','Pancasila hanya untuk pemerintah','Isinya bisa diubah setiap pemilu'],'Nilai dasar tetap, nilai instrumental dan praksisnya berkembang.'),
+T5('Sikap nasionalisme dalam kehidupan sehari-hari adalah …',['Bangga dan mengutamakan produk dalam negeri','Lebih bangga memakai produk luar negeri','Menolak budaya daerah lain','Mengutamakan kepentingan kelompok','Meremehkan bahasa daerah'],'Nasionalisme berarti cinta dan bangga pada bangsa sendiri.'),
+T5('Organisasi pergerakan nasional modern pertama, yang hari berdirinya diperingati sebagai Hari Kebangkitan Nasional, adalah …',['Budi Utomo','Sarekat Islam','Indische Partij','Perhimpunan Indonesia','Muhammadiyah'],'Budi Utomo berdiri 20 Mei 1908.'),
+T5('Pencipta lagu kebangsaan Indonesia Raya adalah …',['W.R. Supratman','Ismail Marzuki','C. Simanjuntak','Ibu Sud','H. Mutahar'],'Wage Rudolf Supratman, pertama kali diperdengarkan di Kongres Pemuda II 1928.'),
+T5('Isi ikrar ketiga Sumpah Pemuda adalah …',['Menjunjung bahasa persatuan, bahasa Indonesia','Bertumpah darah yang satu, tanah Indonesia','Berbangsa yang satu, bangsa Indonesia','Berideologi Pancasila','Bernegara satu, Republik Indonesia'],'Ikrar 1 tanah air, ikrar 2 bangsa, ikrar 3 menjunjung bahasa persatuan.'),
+T5('Naskah proklamasi yang ditulis tangan Soekarno kemudian diketik oleh …',['Sayuti Melik','B.M. Diah','Sukarni','Achmad Soebardjo','Fatmawati'],'Sayuti Melik mengetik naskah proklamasi.'),
+T5('Hari Bela Negara diperingati setiap tanggal …',['19 Desember','10 November','20 Mei','1 Oktober','28 Oktober'],'Mengenang Pemerintahan Darurat Republik Indonesia (PDRI) 19 Desember 1948.'),
+T5('Sistem pertahanan dan keamanan negara Indonesia adalah …',['Sistem pertahanan dan keamanan rakyat semesta','Sistem pertahanan militer saja','Sistem wajib militer seluruh warga','Sistem pertahanan bersama negara tetangga','Sistem keamanan swasta'],'Pasal 30 ayat (2) UUD 1945: sishankamrata.'),
+T5('Contoh bela negara nonmiliter bagi seorang ASN adalah …',['Bekerja jujur dan profesional melayani masyarakat','Ikut perang di perbatasan','Menolak membayar pajak','Mengutamakan kepentingan pribadi','Membela atasan walau salah'],'Bela negara nonmiliter: bekerja sebaik-baiknya sesuai profesi.'),
+T5('Seorang ASN diberi amplop "uang terima kasih" oleh warga setelah dilayani. Sikap yang tepat adalah …',['Menolak dengan sopan karena termasuk gratifikasi','Menerima karena tidak meminta','Menerima lalu dibagi ke rekan','Menerima asal nilainya kecil','Meminta lebih besar'],'Pemberian terkait jabatan adalah gratifikasi dan wajib ditolak atau dilaporkan.'),
+T5('Gratifikasi yang terlanjur diterima wajib dilaporkan ke KPK paling lambat …',['30 hari kerja','7 hari kerja','14 hari kerja','60 hari kerja','1 tahun'],'Pasal 12C UU Pemberantasan Tindak Pidana Korupsi.'),
+T5('Yang BUKAN bagian dari nilai dasar ASN BerAKHLAK adalah …',['Kreatif','Akuntabel','Kompeten','Harmonis','Adaptif'],'BerAKHLAK: Berorientasi pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif.'),
+T5('Memakai printer dan kertas kantor untuk mencetak usaha pribadi menunjukkan …',['Kurangnya integritas','Sikap hemat','Kreativitas','Loyalitas','Profesionalisme'],'Fasilitas negara hanya untuk keperluan dinas.'),
+T5('Kalimat yang efektif adalah …',['Hadirin dimohon berdiri.','Para hadirin dimohon berdiri.','Para hadirin-hadirin dimohon berdiri.','Kepada para hadirin dimohon berdiri.','Para hadirin sekalian dimohon untuk berdiri.'],'"Hadirin" sudah jamak, jadi "para" berlebihan.'),
+T5('Kelompok kata baku adalah …',['risiko, apotek, kualitas','resiko, apotik, kwalitas','risiko, apotik, kualitas','resiko, apotek, kualitas','risiko, apotek, kwalitas'],'Baku menurut KBBI: risiko, apotek, kualitas.'),
+T5('Penulisan huruf kapital yang benar adalah …',['Kami berangkat pada hari Senin.','Kami berangkat pada Hari Senin.','Kami berangkat pada hari senin.','kami berangkat pada hari Senin.','Kami Berangkat pada hari Senin.'],'Nama hari diawali kapital, kata "hari" tidak.'),
+T5('Penulisan "di" yang benar adalah …',['Buku itu disimpan di lemari.','Buku itu di simpan di lemari.','Buku itu disimpan dilemari.','Buku itu di simpan dilemari.','Buku itu disimpan di-lemari.'],'"di" awalan kata kerja ditulis serangkai, "di" kata depan tempat ditulis terpisah.'),
+T5('Bahasa Indonesia berkedudukan sebagai bahasa negara sejak …',['Disahkannya UUD 1945 pada 18 Agustus 1945','Kongres Pemuda II 1928','Proklamasi 17 Agustus 1945','Berdirinya Budi Utomo','Kongres Bahasa Indonesia I 1938'],'Sebagai bahasa persatuan sejak 1928, sebagai bahasa negara sejak UUD 1945 (Pasal 36).'),
+K5('Warga lansia kesulitan mengisi formulir layanan daring. Anda …',['Membantu mengisikan sambil menjelaskan langkahnya','Menjelaskan cara mengisi pelan-pelan','Memberi panduan tertulis','Memintanya datang bersama keluarga','Memintanya mengisi sendiri'],'Pelayanan publik: membantu tuntas dengan ramah.'),
+K5('Seorang warga mengeluhkan layanan kantor Anda di media sosial. Anda …',['Menanggapi sopan, meminta maaf, dan menindaklanjuti keluhannya','Meneruskan keluhan ke bagian terkait','Mencatatnya untuk evaluasi','Membiarkan karena bukan akun pribadi','Membalas dengan emosi membela kantor'],'Pelayanan publik: keluhan adalah masukan untuk perbaikan.'),
+K5('Warga meminta didahulukan karena mengaku kenal pimpinan. Anda …',['Menolak sopan dan tetap melayani sesuai antrean','Menjelaskan aturan antrean','Meminta izin pimpinan dulu','Mendahulukannya diam-diam','Langsung mendahulukan karena takut'],'Pelayanan publik: adil dan tidak membeda-bedakan.'),
+K5('Warga penyandang disabilitas datang ke loket. Anda …',['Mendahulukan dan membantu sesuai kebutuhannya','Mengarahkannya ke loket prioritas','Meminta petugas lain membantu','Melayani sesuai antrean biasa','Mengabaikannya'],'Pelayanan publik: memberi kemudahan bagi kelompok rentan.'),
+K5('Sistem layanan tiba-tiba error saat antrean panjang. Anda …',['Mengumumkan kendala, mencatat data warga, dan melapor ke tim TI','Meminta maaf dan meminta warga menunggu','Melapor ke atasan','Menutup loket tanpa penjelasan','Menyalahkan sistem di depan warga'],'Pelayanan publik: terbuka, sigap, dan memberi solusi.'),
+K5('Berkas warga kurang lengkap. Anda …',['Menjelaskan berkas yang kurang dan memberi daftar tertulisnya','Memberi tahu berkas yang kurang secara lisan','Memintanya bertanya ke bagian informasi','Menolak tanpa penjelasan','Memprosesnya asal diberi imbalan'],'Pelayanan publik: jelas, membantu, dan tetap sesuai aturan.'),
+K5('Rekan baru belum memahami tugasnya. Anda …',['Menawarkan bantuan dan berbagi cara kerja','Membantu bila ia meminta','Menyarankannya bertanya ke atasan','Membiarkannya belajar sendiri','Menertawakan kesalahannya'],'Jejaring kerja: proaktif membantu rekan.'),
+K5('Dalam rapat tim terjadi perbedaan pendapat. Anda …',['Mendengarkan semua pendapat lalu mencari solusi bersama','Menyampaikan pendapat dengan data','Mengikuti suara terbanyak','Diam saja','Memaksakan pendapat sendiri'],'Jejaring kerja: kolaboratif dan menghargai pendapat.'),
+K5('Anda diminta mewakili kantor dalam forum antarinstansi. Anda …',['Menyiapkan materi, aktif berdiskusi, dan membangun kontak kerja sama','Hadir dan menyampaikan materi','Hadir dan mencatat','Hadir tetapi pasif','Menolak karena malas'],'Jejaring kerja: memanfaatkan kesempatan membangun relasi.'),
+K5('Rekan satu tim tidak mengerjakan bagiannya. Anda …',['Mengajaknya bicara baik-baik untuk mencari kendala dan membantunya','Mengingatkan tenggat waktunya','Melapor ke atasan','Mengerjakan bagiannya sambil menggerutu','Menyindirnya di grup'],'Jejaring kerja: menyelesaikan masalah tim dengan komunikasi.'),
+K5('Ada peluang kerja sama dengan komunitas untuk program kantor. Anda …',['Menjalin komunikasi dan merancang program bersama','Mengusulkannya ke atasan','Menunggu instruksi','Menganggap tidak perlu','Menolak karena merepotkan'],'Jejaring kerja: membuka kemitraan.'),
+K5('Unit lain meminta bantuan mendesak di luar jam kerja. Anda …',['Membantu sebisanya sambil memastikan tugas sendiri tetap selesai','Berjanji membantu besok pagi','Memberi kontak orang lain','Menolak karena sudah lewat jam kerja','Mengabaikan pesannya'],'Jejaring kerja: responsif terhadap kebutuhan bersama.'),
+K5('Rekan yang berbeda agama izin sebentar untuk beribadah saat jam kerja. Anda …',['Mempersilakan dan menggantikan tugasnya sementara','Mempersilakan','Mengizinkan asal cepat','Merasa keberatan','Melarangnya'],'Sosial budaya: menghormati keyakinan orang lain.'),
+K5('Anda satu tim dengan rekan dari berbagai suku. Anda …',['Senang karena bisa saling belajar dan bekerja sama dengan baik','Bekerja secara profesional','Menyesuaikan diri','Lebih dekat dengan yang satu suku','Meminta pindah ke tim yang satu suku'],'Sosial budaya: keberagaman sebagai kekuatan.'),
+K5('Warga di daerah tempat Anda bertugas mengadakan gotong royong. Anda …',['Ikut serta dan mengajak rekan lain','Ikut serta','Menyumbang konsumsi saja','Tidak ikut karena bukan warga asli','Menganggapnya buang waktu'],'Sosial budaya: berbaur dengan masyarakat.'),
+K5('Rekan sering bercanda menyinggung suku lain. Anda …',['Menegur sopan dan menjelaskan dampaknya','Tidak ikut tertawa','Mengalihkan pembicaraan','Diam saja','Ikut bercanda'],'Sosial budaya: menjaga saling menghargai.'),
+K5('Warga yang Anda layani kurang lancar berbahasa Indonesia. Anda …',['Sabar memahami, memakai bahasa sederhana, atau mencari penerjemah','Berbicara lebih pelan','Meminta keluarganya menjelaskan','Memintanya datang lain kali','Menolak melayani'],'Sosial budaya dan pelayanan: menyesuaikan dengan kebutuhan warga.'),
+K5('Kantor baru Anda punya tradisi syukuran bersama. Anda …',['Ikut dan menghormati tradisi selama tidak bertentangan dengan keyakinan','Ikut sebentar','Hadir tanpa ikut kegiatan','Tidak hadir','Mengkritik tradisi itu'],'Sosial budaya: adaptif terhadap lingkungan.'),
+K5('Anda menerima email yang meminta kata sandi akun kantor. Anda …',['Tidak memberikan dan melapor ke tim TI sebagai dugaan phishing','Tidak memberikan lalu menghapus email','Bertanya ke rekan','Membalas menanyakan identitas pengirim','Memberikan kata sandi'],'Adaptasi TIK: sadar keamanan siber.'),
+K5('Kantor beralih ke tanda tangan elektronik. Anda …',['Mempelajari dan segera menerapkannya, lalu membantu rekan','Mengikuti sosialisasinya','Memakainya bila diwajibkan','Tetap memakai cara lama','Menolak perubahan'],'Adaptasi TIK: cepat beradaptasi.'),
+K5('Ada aplikasi yang bisa mempercepat pekerjaan tim. Anda …',['Mempelajarinya lalu mengusulkan ke atasan dengan contoh manfaatnya','Mencobanya sendiri dulu','Menceritakannya ke rekan','Menunggu kantor yang memilih','Tidak peduli'],'Adaptasi TIK: inisiatif memanfaatkan teknologi.'),
+K5('Anda melihat berita viral yang belum jelas kebenarannya. Anda …',['Mengecek sumber resmi dulu dan tidak menyebarkan bila hoaks','Tidak menyebarkan','Bertanya ke teman','Menyebarkan dengan catatan "belum tentu benar"','Langsung menyebarkan'],'Adaptasi TIK: literasi digital.'),
+K5('Rekan ingin meminjam akun kerja Anda. Anda …',['Menolak sopan dan membantunya mengurus akun sendiri','Menolak','Meminjamkan asal diawasi','Meminjamkan sekali saja','Memberikan kata sandi'],'Adaptasi TIK: menjaga keamanan data.'),
+K5('Laporan manual di unit Anda sering terlambat. Anda …',['Membuat format digital bersama agar bisa diisi dan dipantau langsung','Mengusulkan digitalisasi','Mengingatkan tenggat lewat chat','Membiarkan','Menyalahkan rekan'],'Adaptasi TIK: memakai teknologi untuk efisiensi.'),
+K5('Tugas Anda selesai lebih cepat dari jadwal. Anda …',['Memeriksa ulang, melapor, lalu menawarkan bantuan atau tugas lain','Melapor ke atasan','Memeriksa ulang hasilnya','Bersantai','Pulang lebih awal tanpa izin'],'Profesionalisme: bertanggung jawab dan produktif.'),
+K5('Atasan mengkritik hasil kerja Anda. Anda …',['Menerima, menanyakan bagian yang perlu diperbaiki, lalu memperbaikinya','Menerima dan memperbaiki','Menerima tetapi kesal','Membela diri','Marah'],'Profesionalisme: terbuka pada masukan.'),
+K5('Anda ditawari promosi dengan tanggung jawab lebih berat. Anda …',['Menerima dan menyiapkan diri belajar hal baru','Menerima','Mempertimbangkan dulu','Ragu lalu menunda','Menolak karena takut'],'Profesionalisme: siap berkembang.'),
+K5('Anda mendapat pekerjaan di luar keahlian. Anda …',['Mempelajarinya cepat dan bertanya ke yang ahli','Mencoba sebisanya','Meminta waktu tambahan','Meminta dialihkan ke orang lain','Menolak'],'Profesionalisme: mau belajar.'),
+K5('Anda terjebak macet dan akan terlambat ke rapat penting. Anda …',['Mengabari lebih awal, meminta maaf, dan berangkat lebih pagi lain kali','Meminta maaf saat tiba','Diam lalu langsung duduk','Menyalahkan macet','Tidak datang'],'Profesionalisme: disiplin dan komunikatif.'),
+K5('Atasan meminta Anda mengubah data laporan agar terlihat bagus. Anda …',['Menolak sopan, menjelaskan risikonya, dan menyampaikan data apa adanya','Menolak','Bertanya ke rekan','Mengubah sebagian','Langsung mengubahnya'],'Profesionalisme dan integritas: jujur pada data.'),
+K5('Anda menemukan situs yang menyebarkan paham anti-Pancasila. Anda …',['Melaporkannya ke kanal aduan konten resmi dan tidak menyebarkan','Tidak membukanya lagi','Memperingatkan teman','Membacanya karena penasaran','Membagikannya'],'Anti radikalisme: melapor dan tidak menyebarkan.'),
+K5('Tetangga mengajak menolak hormat bendera karena dianggap salah. Anda …',['Menolak dan menjelaskan bahwa hormat bendera adalah wujud cinta tanah air','Menolak','Tidak menanggapi','Ragu-ragu','Ikut ajakannya'],'Anti radikalisme: teguh pada nilai kebangsaan.'),
+K5('Kajian di kantor mulai mengajarkan kebencian pada kelompok lain. Anda …',['Melapor ke pimpinan dan mengusulkan pembicara yang moderat','Berhenti ikut kajian','Mengingatkan penyelenggara','Tetap ikut tanpa komentar','Mendukungnya'],'Anti radikalisme: mencegah penyebaran paham intoleran.'),
+K5('Saudara Anda mulai menyebarkan konten intoleran. Anda …',['Mengajaknya berdiskusi baik-baik dan memberi sumber yang benar','Menegurnya','Menjauhinya','Membiarkannya','Ikut menyebarkan'],'Anti radikalisme: merangkul dan meluruskan.'),
+K5('Ada penggalangan dana mencurigakan untuk kelompok kekerasan. Anda …',['Tidak menyumbang dan melapor ke pihak berwajib','Tidak menyumbang','Menanyakan tujuannya','Menyumbang sedikit','Menyumbang dan mengajak orang lain'],'Anti radikalisme: memutus dukungan bagi kekerasan.'),
+K5('Anda diminta mengisi materi kebangsaan untuk pemuda. Anda …',['Menyiapkan materi menarik tentang toleransi dan Pancasila','Menerima','Meminta rekan menggantikan','Menerima tetapi asal-asalan','Menolak'],'Anti radikalisme: aktif menanamkan nilai kebangsaan.'),
+V5('Semua ASN wajib mengikuti apel pagi. Rudi adalah ASN. Kesimpulannya …',['Rudi wajib mengikuti apel pagi','Rudi tidak wajib apel pagi','Sebagian ASN tidak apel','Rudi bukan ASN','Tidak dapat disimpulkan'],'Silogisme: semua A adalah B, Rudi A, maka Rudi B.'),
+V5('Tidak ada ikan yang hidup di darat. Semua mujair adalah ikan. Kesimpulannya …',['Tidak ada mujair yang hidup di darat','Sebagian mujair hidup di darat','Semua yang hidup di air mujair','Mujair bukan ikan','Tidak dapat disimpulkan'],'Mujair termasuk ikan, dan ikan tidak hidup di darat.'),
+V5('Jika hujan, jalan licin. Jika jalan licin, banyak kecelakaan. Kesimpulannya …',['Jika hujan, banyak kecelakaan','Jika tidak hujan, tidak ada kecelakaan','Jika banyak kecelakaan, pasti hujan','Jalan licin karena kecelakaan','Tidak dapat disimpulkan'],'Silogisme berantai: P → Q dan Q → R, maka P → R.'),
+V5('Semua peserta tes membawa KTP. Sebagian peserta tes membawa pensil. Kesimpulannya …',['Sebagian orang yang membawa KTP membawa pensil','Semua yang membawa pensil peserta tes','Semua peserta membawa pensil','Tidak ada peserta yang membawa pensil','Semua yang membawa KTP membawa pensil'],'Peserta yang membawa pensil pasti juga membawa KTP.'),
+V5('Jika ia lulus SKD, ia ikut SKB. Ia tidak ikut SKB. Kesimpulannya …',['Ia tidak lulus SKD','Ia lulus SKD','Ia ikut SKD lagi','Ia lulus SKB','Tidak dapat disimpulkan'],'Modus tollens: P → Q, tidak Q, maka tidak P.'),
+V5('Survei terhadap 1.000 warga menunjukkan 80% puas dengan layanan daring. Kesimpulan yang paling tepat …',['Sebagian besar warga yang disurvei puas dengan layanan daring','Semua warga puas','20% warga tidak pernah memakai layanan','Layanan daring sudah sempurna','Layanan tatap muka harus ditutup'],'Penalaran induktif: jangan melebihi data. 80% berarti sebagian besar, bukan semua.'),
+V5('Lima tahun terakhir harga cabai selalu naik setiap musim hujan. Sekarang memasuki musim hujan. Kesimpulannya …',['Harga cabai kemungkinan besar naik','Harga cabai pasti naik dua kali lipat','Harga cabai pasti turun','Hujan tidak memengaruhi harga','Petani cabai pasti rugi'],'Penalaran induktif menghasilkan kemungkinan, bukan kepastian.'),
+V5('Andi lebih tinggi dari Budi. Cici lebih pendek dari Budi. Dodi lebih tinggi dari Andi. Siapa yang paling tinggi?',['Dodi','Andi','Budi','Cici','Tidak dapat ditentukan'],'Urutan: Dodi > Andi > Budi > Cici.'),
+V5('Rapat A, B, C, D, E diadakan Senin sampai Jumat, satu per hari. A hari Senin, D hari Jumat, C sehari setelah B, dan E bukan hari Selasa. Rapat C diadakan hari …',['Rabu','Selasa','Kamis','Senin','Jumat'],'Sisa Selasa sampai Kamis untuk B, C, E. E bukan Selasa, jadi B Selasa, C Rabu, E Kamis.'),
+V5('Lima rumah berjajar. Merah paling kiri, putih paling kanan, kuning di tengah, biru tepat di kanan kuning. Rumah hijau ada di urutan ke …',['2','1','3','4','5'],'Merah 1, kuning 3, biru 4, putih 5, jadi hijau 2.')
+);
+/* soal figural acak */
+const FGEN=[()=>{const st=pick([45,90]),r0=R(0,7)*45;const s=[0,1,2,3].map(i=>r0+i*st);const ans=r0+4*st;const o=shuffle([...new Set([ans%360,(ans+st)%360,(ans-st+360)%360,(ans+180)%360,(ans+90)%360,(ans+45)%360])].slice(0,5));return['Figural','Gambar berikutnya dalam deret adalah …',o.map(r=>cell(sh('arr',{rot:r}))),o.indexOf(ans%360),`Panah berputar ${st}° searah jarum jam setiap langkah.`,row(s.map(r=>cell(sh('arr',{rot:r}))).concat(qm))]},
+()=>{const k=pick(['c','s','t']),f=pick([0,1]),a=R(1,2);const s=[a,a+1,a+2];const ans=[k,a+3,f];const ot=k==='c'?'s':'c';const o=shuffle([ans,[k,a+4,f],[k,a+2,f],[ot,a+3,f],[k,a+3,1-f]]);return['Figural','Gambar berikutnya dalam deret adalah …',o.map(x=>cell(many(x[0],x[1],x[2]))),o.indexOf(ans),'Jumlah benda bertambah satu, bentuk dan warna tetap.',row(s.map(n=>cell(many(k,n,f))).concat(qm))]},
+()=>{const sh3=shuffle(['c','s','t']);const g=[[0,1,2],[1,2,0],[2,0,1]];const fl=[0,2,1];const cells=[];for(let r=0;r<3;r++)for(let c=0;c<3;c++)cells.push([sh3[g[r][c]],fl[c]]);const ans=cells[8];const ot=sh3.filter(x=>x!==ans[0]);const o=shuffle([ans,[ans[0],0],[ans[0],2],[ot[0],1],[ot[1],1]]);return['Figural','Gambar yang tepat untuk mengisi tanda tanya adalah …',o.map(x=>cell(sh(x[0],{f:x[1]}))),o.indexOf(ans),'Setiap baris dan kolom berisi lingkaran, kotak, dan segitiga tepat sekali. Warna mengikuti kolom: putih, abu-abu, hitam.',mtx(cells.slice(0,8).map(x=>cell(sh(x[0],{f:x[1]}))).concat(qm))]},
+()=>{const a=R(3,5);const s=[a,a+1,a+2,a+3].map(String);const ans=String(a+4);const o=shuffle([ans,String(a+5),String(a+3),String(a+2),'c']);return['Figural','Gambar berikutnya dalam deret adalah …',o.map(n=>cell(sh(n==='3'?'t':n==='4'?'s':n))),o.indexOf(ans),'Jumlah sisi bertambah satu setiap langkah.',row(s.map(n=>cell(sh(n==='3'?'t':n==='4'?'s':n))).concat(qm))]}];
+FGEN.push(()=>{const sk=shuffle(['c','s','t']);const[k1,k2,k3]=sk;const A=sh(k1,{r:22}),B=sh(k1,{r:11,f:1}),C=sh(k2,{r:22});const ans=[k2,11,1];const o=shuffle([ans,[k2,11,0],[k2,22,1],[k1,11,1],[k3,11,1]]);return['Figural','Gambar pertama berubah menjadi gambar kedua. Dengan aturan yang sama, gambar ketiga berubah menjadi …',o.map(x=>cell(sh(x[0],{r:x[1],f:x[2]}))),o.indexOf(ans),'Analogi: ukuran mengecil dan warna menjadi hitam, bentuk tetap.',row([cell(A),cell(B),'<span class="eq">=</span>',cell(C),qm])]},
+()=>{const r1=R(0,7)*45,r2=(r1+R(1,3)*90)%360;const ans=(r2+180)%360;const o=shuffle([ans,r2,(r2+90)%360,(r2+270)%360,(r2+45)%360]);return['Figural','Gambar pertama berubah menjadi gambar kedua. Dengan aturan yang sama, gambar ketiga berubah menjadi …',o.map(r=>cell(sh('arr',{rot:r}))),o.indexOf(ans),'Analogi: panah diputar 180° (berbalik arah).',row([cell(sh('arr',{rot:r1})),cell(sh('arr',{rot:(r1+180)%360})),'<span class="eq">=</span>',cell(sh('arr',{rot:r2})),qm])]});
+const genFig=()=>pick(FGEN)();
+const genNum=()=>{const t=pick(['h','d','p']);let g;do{g=pick(t==='h'?GH:t==='d'?GD:GP)()}while(g.xy&&Math.abs(g.xy[0]-2*g.xy[1])<1e-9);let opts,ai;if(g.o){opts=g.o;ai=g.a}else{opts=distract(g.a,g.d||Math.max(1,Math.round(g.a*0.05)));ai=opts.indexOf(nf(g.a))}return[t==='h'?'Hitung':t==='d'?'Deret':'Perbandingan',t==='p'?'Hubungan x dan y yang tepat: '+g.q:g.q+(t==='d'?' Suku berikutnya …':' = …'),opts,ai,g.e]};
+const prep=q=>{const o=shuffle(q[2].map((t,i)=>i));return[q[0],q[1],o.map(i=>q[2][i]),isK(q)?o.map(i=>q[3][i]):o.indexOf(q[3]),q[4],q[5],q[6]]};
+const NUMC=['Hitung','Deret','Soal cerita','Perbandingan'];
+
+/* XP, level, lencana, efek */
+const LV=[0,100,250,500,800,1200,1700,2300,3000,4000],LN=['Pejuang Pemula','Pelamar Rajin','Peserta Tangguh','Penakluk Deret','Jago Hitung','Pemburu Passing Grade','Calon ASN','Kandidat 430','ASN Teladan','Legenda SKD'];
+const lvOf=x=>{let i=0;while(i<LV.length-1&&x>=LV[i+1])i++;return i};
+const toast=(t,cls='')=>{const d=document.createElement('div');d.className='toast '+cls;d.textContent=t;$('#toasts').appendChild(d);setTimeout(()=>d.remove(),2600)};
+const drawXP=()=>{const x=store.get('skd-xp',0),l=lvOf(x),nx=LV[l+1];$('#xpL').textContent=`Level ${l+1} · ${LN[l]}`;$('#xpN').textContent=nx?`${x} / ${nx} XP`:`${x} XP · level tertinggi`;$('#xpB').style.width=(nx?(x-LV[l])/(nx-LV[l])*100:100)+'%'};
+const confetti=()=>{if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;const cols=['#d62828','#1d3fa0','#f5c400','#1d7a3e'];for(let i=0;i<40;i++){const c=document.createElement('i');c.className='cf';c.style.left=Math.random()*100+'vw';c.style.background=cols[i%4];c.style.animationDelay=Math.random()*.4+'s';c.style.transform=`rotate(${Math.random()*360}deg)`;document.body.appendChild(c);setTimeout(()=>c.remove(),2200)}};
+const addXP=(n)=>{if(!n||n<1)return;const x0=store.get('skd-xp',0),x1=x0+Math.round(n);store.set('skd-xp',x1);toast(`+${Math.round(n)} XP`);if(lvOf(x1)>lvOf(x0)){toast(`Naik level! Sekarang: ${LN[lvOf(x1)]}`,'big');confetti();snd('lv')}drawXP();checkBadges()};
+let AC=null;const snd=t=>{if(!store.get('skd-snd',true))return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.connect(g);g.connect(AC.destination);const now=AC.currentTime;const f={ok:[660,880],no:[220,150],lv:[523,1046]}[t];o.frequency.setValueAtTime(f[0],now);o.frequency.linearRampToValueAtTime(f[1],now+.15);g.gain.setValueAtTime(.12,now);g.gain.exponentialRampToValueAtTime(.001,now+.25);o.start(now);o.stop(now+.26)}catch(e){}};
+const fx=(ok,el)=>{snd(ok?'ok':'no');if(el){el.classList.remove('shake','pop');void el.offsetWidth;el.classList.add(ok?'pop':'shake')}};
+const BD=[['Langkah pertama','Selesaikan satu latihan apa pun',()=>days.length>=1],['Rantai 3 hari','Belajar 3 hari berturut-turut',()=>curStreak()>=3],['Rantai 7 hari','Belajar 7 hari berturut-turut',()=>curStreak()>=7],['Kilat TWK 20','Skor 20 di Kilat TWK',()=>store.get('skd-gbest',0)>=20],['Kejar Waktu 25','Skor 25 di Kejar Waktu TIU',()=>store.get('skd-tgbest',0)>=25],['Hati melayani','23 dari 25 di Urutkan TKP',()=>store.get('skd-tkbest',0)>=23],['Raja perkalian','30 benar dalam 60 detik',()=>Object.values(store.get('skd-best',{})).some(v=>v>=30)],['Latihan cepat pertama','Selesaikan 1 latihan cepat',()=>store.get('skd-lc-hist',[]).length>=1],['Latihan cepat 60','Skor 60 dari 75 di latihan cepat',()=>store.get('skd-lc-hist',[]).some(h=>h.p>=60)],['Misi sempurna','Selesaikan semua misi harian',()=>store.get('skd-msall',0)>=1]];
+const curStreak=()=>{const n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate());let st=0,d=days.includes(ymd(t))?t:add(t,-1);while(days.includes(ymd(d))){st++;d=add(d,-1)}return st};
+const checkBadges=()=>{const got=store.get('skd-badges',[]);BD.forEach((b,i)=>{if(!got.includes(i)&&b[2]()){got.push(i);toast('Lencana baru: '+b[0],'big');confetti()}});store.set('skd-badges',got);$('#badges').innerHTML=BD.map((b,i)=>`<div class="bd${got.includes(i)?' on':''}" title="${b[1]}"><b>${got.includes(i)?'★':'☆'}</b><span>${b[0]}</span><small>${b[1]}</small></div>`).join('')};
+$('#sndT').addEventListener('click',()=>{const v=!store.get('skd-snd',true);store.set('skd-snd',v);$('#sndT').textContent='Suara: '+(v?'nyala':'mati')});$('#sndT').textContent='Suara: '+(store.get('skd-snd',true)?'nyala':'mati');
+drawXP();
+
+/* latihan cepat */
+const LIM={TWK:45,TKP:30};const lim=q=>LIM[q[0]]||75;
+const subOf=q=>q[0]==='TWK'?'TWK':isK(q)?'TKP':'TIU';
+const drawLcH=()=>{const h=store.get('skd-lc-hist',[]);$('#lcH').textContent=h.length?'Riwayat: '+h.slice(-5).map(x=>`${x.d} ${x.p}/75`).join(' · '):''};drawLcH();
+let lcS=[],lcI=0,lcA=[],lcT=null,lcL=0,lcBusy=false;
+const lcShow=()=>{lcBusy=false;if(lcI>=lcS.length)return;const q=lcS[lcI];lcL=lim(q)*10;clearInterval(lcT);
+$('#lc').innerHTML=`<div class="row" style="justify-content:space-between"><span class="tag">${subOf(q)} · soal ${lcI+1}/15</span><span class="tag" id="lcSec">${lim(q)} detik</span></div><div class="tbar"><i id="lcBar"></i></div><p style="font-size:18px">${q[1]}</p>${q[5]||''}<div class="opts${q[0]==='Figural'?' fopts':''}">${q[2].map((o,i)=>`<button data-i="${i}"><b>${'ABCDE'[i]}.</b> ${o}</button>`).join('')}</div>`;
+lcT=setInterval(()=>{lcL--;$('#lcBar').style.width=lcL/(lim(q)*10)*100+'%';$('#lcSec').textContent=Math.ceil(lcL/10)+' detik';if(lcL<=0)lcPick(-1)},100)};
+const lcPick=i=>{if(lcBusy)return;lcBusy=true;clearInterval(lcT);const q=lcS[lcI];lcA[lcI]=i;const k=isK(q),best=k?q[3].indexOf(5):q[3];const p=i<0?0:k?q[3][i]:i===q[3]?5:0;const okk=p===5;fx(p>=4);if(okk)toast(praise(),'ok');
+document.querySelectorAll('#lc .opts button').forEach((x,j)=>{x.disabled=true;if(j===best)x.classList.add('ok');else if(j===i)x.classList.add('no');if(k)x.insertAdjacentHTML('beforeend',` <span class="tag">${q[3][j]} poin</span>`)});
+$('#lc').insertAdjacentHTML('beforeend',`<div class="exp${okk?' good':''}" style="display:block"><b>${okk?praise():i<0?'Waktu habis.':k?`Kamu dapat ${p} poin.`:'Belum tepat.'}</b>${okk?'':`<br>${k?'Jawaban terbaik (5 poin)':'Jawaban yang benar'}: <b class="r2">${ansTxt(q,best)}</b>`}<br>${q[4]}<div class="row" style="margin-top:10px"><button id="lcN">${lcI<14?'Lanjut':'Lihat hasil'}</button></div></div>`)};
+const lcNext=()=>{lcI++;if(lcI<15)return lcShow();lcEnd()};
+const lcEnd=()=>{const sc={TWK:0,TIU:0,TKP:0};lcS.forEach((q,i)=>{const a=lcA[i];sc[subOf(q)]+=a<0?0:isK(q)?q[3][a]:a===q[3]?5:0});const tot=sc.TWK+sc.TIU+sc.TKP;
+const h=store.get('skd-lc-hist',[]);h.push({d:new Date().toLocaleDateString('id-ID'),p:tot});store.set('skd-lc-hist',h.slice(-30));drawLcH();markDay();addXP(tot/3);mission('soal');if(tot>=60)confetti();
+$('#lc').innerHTML=`<p class="q">${tot}<small style="font-size:.4em"> / 75</small></p><div class="grid">${['TWK','TIU','TKP'].map(k=>`<div class="card tg"><b>${k}</b><div class="big">${sc[k]}</div><small>dari 25</small></div>`).join('')}</div><details class="kd"><summary>Lihat pembahasan</summary>${lcS.map((q,i)=>`<p><b>${i+1}. ${subOf(q)}</b> ${q[1].replace(/<[^>]+>/g,'')}<br>Jawabanmu: ${lcA[i]<0?'kosong':'ABCDE'[lcA[i]]}${isK(q)?` (${lcA[i]<0?0:q[3][lcA[i]]} poin)`:lcA[i]===q[3]?' ✓':' ✗, benar: '+'ABCDE'[q[3]]}. ${q[4]}</p>`).join('')}</details><div class="row" style="justify-content:center;margin-top:12px"><button id="lcP">Main lagi</button></div>`};
+const pickN=(arr,n)=>shuffle(arr).slice(0,n);
+$('#lc').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='lcP'){const tiu=Q.filter(q=>tiuCats.includes(q[0])||q[0]==='Verbal');lcS=[...pickN(Q.filter(q=>q[0]==='TWK'),5),...shuffle([...pickN(tiu,3),genNum(),genFig()]),...pickN(Q.filter(q=>q[0]==='TKP'),5)].map(prep);lcI=0;lcA=[];return lcShow()}if(b.id==='lcN')return lcNext();if(b.dataset.i!==undefined&&!b.disabled)lcPick(+b.dataset.i)});
+
+/* full test */
+const FTK='skd-ft';let ft=store.get(FTK,null),ftTick=null;
+const ftNew=()=>{const twk=pickN(Q.filter(q=>q[0]==='TWK'),30);const ver=pickN(Q.filter(q=>q[0]==='Verbal'),10);const num=pickN(Q.filter(q=>NUMC.includes(q[0])),12).concat(Array.from({length:5},genNum));const fig=pickN(Q.filter(q=>q[0]==='Figural'),5).concat(Array.from({length:3},genFig));const tkp=pickN(Q.filter(q=>q[0]==='TKP'),45);
+const tiu=[...ver,...shuffle(num),...fig];return{items:[...twk,...tiu,...tkp].map(prep),ans:Array(110).fill(-1),flag:Array(110).fill(0),cur:0,end:Date.now()+100*60000,done:false}};
+const ftSave=()=>store.set(FTK,ft);
+const ftScore=f=>{const s={TWK:0,TIU:0,TKP:0};f.items.forEach((q,i)=>{const a=f.ans[i];s[subOf(q)]+=a<0?0:isK(q)?q[3][a]:a===q[3]?5:0});return s};
+const ftHist=()=>{const h=store.get('skd-ft-hist',[]);$('#ftH').textContent=h.length?'Riwayat full test: '+h.slice(-5).map(x=>`${x.d}: ${x.t} (TWK ${x.w}, TIU ${x.i}, TKP ${x.k})${x.pass?' lolos':''}`).join(' · '):''};
+const ftIntro=()=>{clearInterval(ftTick);const going=ft&&!ft.done&&ft.end>Date.now();
+$('#ft').innerHTML=`<p>Simulasi CAT SKD 2026: <b>110 soal dalam 100 menit</b>, urutan TWK (30), TIU (35), lalu TKP (45). Kamu bisa loncat ke nomor mana saja, menandai soal ragu-ragu, dan menyelesaikan kapan saja. Waktu tetap berjalan walau halaman ditutup, dan jawabanmu tersimpan otomatis.</p>
+<table><thead><tr><th>Subtes</th><th class="n">Soal</th><th class="n">Ambang batas</th><th class="n">Target kita</th></tr></thead><tbody><tr><td>TWK</td><td class="n">30</td><td class="n">65</td><td class="n" id="ftTW">110</td></tr><tr><td>TIU</td><td class="n">35</td><td class="n">80</td><td class="n" id="ftTI">120</td></tr><tr><td>TKP</td><td class="n">45</td><td class="n">166</td><td class="n" id="ftTK">205</td></tr></tbody></table>
+<div class="row" style="justify-content:center;margin-top:16px">${going?`<button id="ftC">Lanjutkan tes (sisa ${Math.ceil((ft.end-Date.now())/60000)} menit)</button><button id="ftN" class="ghost">Mulai tes baru</button>`:`<button id="ftN">Mulai full test</button>`}</div>`;ftHist();drawFtTarget()};
+const TT=()=>{const t=getT();return t.TWK+t.TIU+t.TKP};const drawFtTarget=()=>{const t=getT(),m={ftTW:'TWK',ftTI:'TIU',ftTK:'TKP'};for(const k in m){const e=document.getElementById(k);if(e)e.textContent=t[m[k]]}};
+const fmtT=ms=>{const s=Math.max(0,Math.floor(ms/1000));return`${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`};
+const ftShowX=0;const ftShow=()=>{const i=ft.cur,q=ft.items[i];
+$('#ft').innerHTML=`<div class="fthd"><b id="ftT">${fmtT(ft.end-Date.now())}</b><span class="tag">${subOf(q)} · soal ${i+1} dari 110</span><button id="ftE" class="ghost">Selesai</button></div>
+<p style="font-size:18px;margin-top:14px">${q[1]}</p>${q[5]||''}<div class="opts${q[0]==='Figural'?' fopts':''}">${q[2].map((o,j)=>`<button data-a="${j}" class="${ft.ans[i]===j?'sel':''}"><b>${'ABCDE'[j]}.</b> ${o}</button>`).join('')}</div>
+<div class="row" style="justify-content:space-between;margin-top:14px"><button id="ftPv" class="ghost" ${i===0?'disabled':''}>‹ Sebelumnya</button><button id="ftF" class="ghost ${ft.flag[i]?'fl2':''}">${ft.flag[i]?'Ragu-ragu ✓':'Ragu-ragu'}</button><button id="ftNx" ${i===109?'disabled':''}>Berikutnya ›</button></div>
+<div class="ftg">${ft.items.map((x,j)=>`<button data-g="${j}" class="${ft.ans[j]>=0?'an':''} ${ft.flag[j]?'rg':''} ${j===i?'cu':''}">${j+1}</button>`).join('')}</div>
+<p class="sub">Biru = sudah dijawab · kuning = ragu-ragu · bergaris = posisi sekarang. Terjawab ${ft.ans.filter(a=>a>=0).length} dari 110.</p><div id="ftCf"></div>`};
+const ftStart=()=>{clearInterval(ftTick);ftTick=setInterval(()=>{if(!ft||ft.done)return clearInterval(ftTick);const l=ft.end-Date.now();const t=document.getElementById('ftT');if(t){t.textContent=fmtT(l);t.classList.toggle('r',l<5*60000)}if(l<=0)ftFinish()},1000);ftShow()};
+const ftFinish=()=>{clearInterval(ftTick);ft.done=true;ftSave();const s=ftScore(ft),t=s.TWK+s.TIU+s.TKP,pass=s.TWK>=65&&s.TIU>=80&&s.TKP>=166;
+const h=store.get('skd-ft-hist',[]);h.push({d:new Date().toLocaleDateString('id-ID'),w:s.TWK,i:s.TIU,k:s.TKP,t,pass});store.set('skd-ft-hist',h.slice(-30));markDay();addXP(50+t/10);mission('soal');if(pass)confetti();
+const PG={TWK:[65,150],TIU:[80,175],TKP:[166,225]};
+$('#ft').innerHTML=`<p class="q">${t}<small style="font-size:.4em"> / 550</small></p><p style="text-align:center;font-weight:600">${t>=TT()&&pass?`Luar biasa! Target ${TT()} tercapai.`:pass?`Lolos ambang batas. Kurang ${Math.max(0,TT()-t)} poin lagi menuju target ${TT()}.`:'Belum lolos ambang batas. Lihat subtes yang merah, fokuskan latihan di sana.'}</p>
+<div class="grid">${['TWK','TIU','TKP'].map(k=>`<div class="card tg"><div class="row" style="justify-content:space-between"><b>${k}</b><small>ambang ${PG[k][0]}</small></div><div class="big" style="color:${s[k]>=PG[k][0]?'var(--ok)':'var(--red)'}">${s[k]}</div><small>${s[k]>=PG[k][0]?'Lolos':'Belum lolos'}</small><div class="bar"><i style="width:${s[k]/PG[k][1]*100}%"></i><b style="left:${PG[k][0]/PG[k][1]*100}%"></b></div></div>`).join('')}</div>
+<details class="kd"><summary>Pembahasan soal yang salah atau kosong</summary>${ft.items.map((q,i)=>{const a=ft.ans[i];const p=a<0?0:isK(q)?q[3][a]:a===q[3]?5:0;if(p===5)return'';return`<p><b>${i+1}. ${subOf(q)}</b> ${q[1].replace(/<[^>]+>/g,'')}<br>Jawabanmu: ${a<0?'kosong':'ABCDE'[a]} (${p} poin). ${isK(q)?'Terbaik: '+'ABCDE'[q[3].indexOf(5)]:'Benar: '+'ABCDE'[q[3]]+' '+String(q[2][q[3]]).replace(/<svg[\s\S]*?<\/svg>/g,'(gambar)')}. ${q[4]}</p>`}).join('')}</details>
+<div class="row" style="justify-content:center;margin-top:12px"><button id="ftN">Tes baru</button></div>`;ftHist()};
+$('#ft').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.id==='ftN'){ft=ftNew();ftSave();return ftStart()}if(b.id==='ftC')return ftStart();
+if(b.dataset.a!==undefined){ft.ans[ft.cur]=+b.dataset.a;ftSave();document.querySelectorAll('#ft .opts button').forEach(x=>x.classList.toggle('sel',x===b));const g=document.querySelector(`#ft [data-g="${ft.cur}"]`);g&&g.classList.add('an');return}
+if(b.id==='ftPv'){ft.cur--;ftSave();return ftShow()}if(b.id==='ftNx'){ft.cur++;ftSave();return ftShow()}
+if(b.id==='ftF'){ft.flag[ft.cur]=ft.flag[ft.cur]?0:1;ftSave();return ftShow()}
+if(b.dataset.g!==undefined){ft.cur=+b.dataset.g;ftSave();return ftShow()}
+if(b.id==='ftE'){const k=ft.ans.filter(a=>a<0).length,r=ft.flag.filter(Boolean).length;$('#ftCf').innerHTML=`<div class="exp" style="display:block"><b>Yakin selesai?</b> ${k} soal belum dijawab, ${r} ditandai ragu-ragu. Soal kosong bernilai 0.<div class="row" style="margin-top:10px"><button id="ftY">Ya, selesai</button><button id="ftX" class="ghost">Kembali</button></div></div>`;return}
+if(b.id==='ftY')return ftFinish();if(b.id==='ftX'){$('#ftCf').innerHTML='';return}});
+if(ft&&!ft.done&&ft.end<=Date.now()){ftFinish()}else ftIntro();
+checkBadges();
+
+/* bank tambahan 2 (jawaban benar di opsi pertama, diacak saat dipakai) */
+const TW=(t,q,o,e)=>['TWK',q,o,0,e,undefined,t];
+const KP=(t,q,o,e)=>['TKP',q,o,[5,4,3,2,1],e,undefined,t];
+const VB=(t,q,o,e)=>['Verbal',q,o,0,e,undefined,t];
+const NM=(c,q,o,e)=>[c,q,o,0,e];
+const PK=['x > y','x < y','x = y','x = 2y','Tidak dapat ditentukan'];
+const PQ=(q,a,e)=>['Perbandingan',q,[PK[a],...PK.filter((_,i)=>i!==a)],0,e];
+Q.push(
+TW('Nasionalisme','Pertempuran 10 November 1945 di Surabaya diperingati sebagai …',['Hari Pahlawan','Hari Kebangkitan Nasional','Hari Sumpah Pemuda','Hari Kesaktian Pancasila','Hari Bela Negara'],'10 November diperingati sebagai Hari Pahlawan.'),
+TW('Nasionalisme','Pendiri Taman Siswa yang hari lahirnya diperingati sebagai Hari Pendidikan Nasional adalah …',['Ki Hajar Dewantara','R.A. Kartini','Dewi Sartika','H.O.S. Tjokroaminoto','Douwes Dekker'],'Ki Hajar Dewantara lahir 2 Mei, diperingati sebagai Hardiknas.'),
+TW('Nasionalisme','Sikap nasionalisme di era digital adalah …',['Menyebarkan konten positif tentang budaya Indonesia','Ikut menyebarkan hoaks agar viral','Menghina daerah lain di media sosial','Lebih bangga memakai produk asing','Tidak peduli pada isu bangsa'],'Nasionalisme juga ditunjukkan lewat perilaku di dunia maya.'),
+TW('Nasionalisme','Peristiwa Rengasdengklok bertujuan …',['Mendesak Soekarno dan Hatta segera memproklamasikan kemerdekaan','Menyusun UUD 1945','Membentuk PPKI','Menyerah kepada Sekutu','Memilih presiden pertama'],'Golongan muda membawa Soekarno-Hatta ke Rengasdengklok agar proklamasi segera dilakukan.'),
+TW('Nasionalisme','Chauvinisme adalah …',['Cinta tanah air berlebihan yang merendahkan bangsa lain','Cinta tanah air yang wajar','Paham persatuan dunia','Sikap menghargai bangsa lain','Paham kedaerahan'],'Chauvinisme adalah nasionalisme sempit yang harus dihindari.'),
+TW('Integritas','Anda datang terlambat dan rekan menawarkan mengisi absensi Anda lebih awal. Sikap yang berintegritas adalah …',['Menolak dan mengisi absensi sesuai jam kedatangan sebenarnya','Menerima karena hanya sekali','Menerima asal tidak ketahuan','Meminta rekan lain yang mengisi','Mengisi absensi rekan sebagai balasan'],'Integritas berarti jujur, termasuk dalam hal kecil.'),
+TW('Integritas','Konflik kepentingan terjadi ketika …',['Keputusan dinas dipengaruhi kepentingan pribadi atau keluarga','Pegawai berbeda pendapat dalam rapat','Atasan memberi tugas tambahan','Dua unit memiliki target berbeda','Pegawai mengikuti pelatihan'],'Konflik kepentingan mengganggu objektivitas keputusan.'),
+TW('Integritas','Seorang pegawai menemukan dompet berisi uang di ruang kantor. Sikap yang berintegritas adalah …',['Menyerahkan ke pemiliknya atau ke bagian yang berwenang','Menyimpannya untuk diri sendiri','Mengambil uangnya lalu membuang dompetnya','Membiarkannya di tempat','Membagi uangnya dengan rekan'],'Integritas: jujur walaupun tidak ada yang melihat.'),
+TW('Integritas','Whistleblowing system di instansi pemerintah berfungsi sebagai …',['Sarana melaporkan dugaan pelanggaran secara aman','Sarana promosi jabatan','Aplikasi absensi','Media hiburan pegawai','Sarana menyebar gosip'],'Pelapor pelanggaran dilindungi kerahasiaannya.'),
+TW('Integritas','Perbuatan yang termasuk korupsi adalah …',['Menyalahgunakan wewenang untuk menguntungkan diri sendiri dan merugikan keuangan negara','Bekerja lembur','Menolak hadiah dari warga','Melaporkan kecurangan','Menghemat anggaran kantor'],'Sesuai pengertian dalam UU Pemberantasan Tindak Pidana Korupsi.'),
+TW('Bela negara','Menurut UU Nomor 23 Tahun 2019, nilai dasar bela negara meliputi cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan …',['Kemampuan awal bela negara','Wajib militer','Kekuatan senjata','Kekayaan negara','Kepatuhan pada atasan'],'Lima nilai dasar bela negara dalam UU 23/2019.'),
+TW('Bela negara','Contoh bela negara bagi pelajar adalah …',['Belajar dengan sungguh-sungguh','Ikut latihan perang','Membolos sekolah','Tawuran antarsekolah','Menolak upacara bendera'],'Bela negara nonmiliter sesuai peran masing-masing.'),
+TW('Bela negara','Yang termasuk ancaman nonmiliter adalah …',['Peredaran narkoba','Agresi militer negara lain','Pemberontakan bersenjata','Pelanggaran wilayah oleh kapal perang asing','Serangan udara'],'Ancaman nonmiliter tidak memakai senjata, misalnya narkoba, hoaks, dan krisis ekonomi.'),
+TW('Bela negara','Komponen utama pertahanan negara dalam menghadapi ancaman militer adalah …',['TNI','Polri','Rakyat sipil','Satpol PP','Hansip'],'UU 3/2002 tentang Pertahanan Negara.'),
+TW('Bela negara','Bela negara bagi pegawai kantor dapat diwujudkan dengan …',['Disiplin, jujur, dan menyelesaikan tugas dengan baik','Selalu membawa senjata','Mengikuti demonstrasi setiap hari','Mengutamakan kepentingan pribadi','Menolak aturan kantor'],'Bela negara nonmiliter sesuai profesi.'),
+TW('Empat konsensus','Empat konsensus dasar berbangsa dan bernegara adalah Pancasila, UUD 1945, NKRI, dan …',['Bhinneka Tunggal Ika','Sumpah Pemuda','Proklamasi','Garuda Pancasila','Wawasan Nusantara'],'Empat pilar atau empat konsensus kebangsaan.'),
+TW('Empat konsensus','"Negara Indonesia adalah negara hukum" tercantum dalam UUD 1945 …',['Pasal 1 ayat (3)','Pasal 1 ayat (1)','Pasal 1 ayat (2)','Pasal 27 ayat (1)','Pasal 28D'],'Pasal 1 ayat (3), hasil amandemen.'),
+TW('Empat konsensus','Lambang sila kedua Pancasila adalah …',['Rantai','Bintang','Pohon beringin','Kepala banteng','Padi dan kapas'],'Rantai melambangkan kemanusiaan yang adil dan beradab.'),
+TW('Empat konsensus','Amandemen UUD 1945 dilakukan pada tahun …',['1999 sampai 2002','1945 sampai 1949','1959 sampai 1965','1998 saja','2004 sampai 2009'],'Empat kali amandemen pada 1999, 2000, 2001, dan 2002.'),
+TW('Empat konsensus','UUD 1945 Pasal 25A mengatur bahwa NKRI adalah …',['Negara kepulauan yang berciri Nusantara','Negara federal','Negara monarki','Negara daratan','Negara persemakmuran'],'Pasal 25A tentang wilayah negara.'),
+TW('Bahasa Indonesia','Kelompok kata baku adalah …',['aktivitas, objek, kategori','aktifitas, obyek, katagori','aktivitas, obyek, kategori','aktifitas, objek, kategori','aktivitas, objek, katagori'],'Baku menurut KBBI: aktivitas, objek, kategori.'),
+TW('Bahasa Indonesia','Penggunaan tanda koma yang benar adalah …',['Ia membeli buku, pensil, dan penghapus.','Ia membeli buku pensil, dan penghapus.','Ia membeli, buku, pensil dan penghapus.','Ia, membeli buku pensil dan penghapus.','Ia membeli buku, pensil, dan, penghapus.'],'Koma dipakai di antara unsur dalam rincian, termasuk sebelum "dan".'),
+TW('Bahasa Indonesia','Penulisan singkatan "dan lain-lain" yang benar adalah …',['dll.','dll','d.l.l.','DLL','dl-l'],'Singkatan tiga huruf umum diikuti satu titik: dll., dsb., dst.'),
+TW('Bahasa Indonesia','Makna kata "mufakat" adalah …',['Kesepakatan bersama','Perbedaan pendapat','Pemungutan suara','Perintah atasan','Pertentangan'],'Mufakat berarti setuju atau sepakat.'),
+TW('Bahasa Indonesia','Kalimat yang efektif adalah …',['Mereka saling memaafkan.','Mereka saling maaf-memaafkan.','Mereka saling bermaaf-maafan.','Mereka saling memaaf-maafkan satu sama lain.','Mereka saling bermaafan satu sama lain.'],'"Saling" dan bentuk ulang sama-sama bermakna timbal balik, jadi cukup salah satu.'),
+KP('Pelayanan publik','Warga menanyakan layanan yang bukan wewenang unit Anda. Anda …',['Menjelaskan dan mengarahkan ke unit yang tepat beserta kontaknya','Mengarahkannya ke unit lain','Menyuruhnya bertanya ke satpam','Mengatakan itu bukan urusan Anda','Mengabaikannya'],'Pelayanan publik: tetap membantu sampai warga tahu harus ke mana.'),
+KP('Pelayanan publik','Antrean panjang, sementara rekan loket lain sedang istirahat. Anda …',['Meminta bantuan rekan yang tersedia dan tetap melayani cepat sesuai prosedur','Melayani lebih cepat sendirian','Meminta warga bersabar','Mengeluh di depan warga','Ikut beristirahat'],'Pelayanan publik: mencari solusi agar warga cepat terlayani.'),
+KP('Pelayanan publik','Seorang warga memberi saran perbaikan layanan. Anda …',['Berterima kasih, mencatat, dan menyampaikannya ke pimpinan','Berterima kasih dan mencatatnya','Mendengarkan saja','Menganggapnya tidak penting','Menolak sarannya'],'Pelayanan publik: terbuka pada masukan.'),
+KP('Jejaring kerja','Anda punya informasi yang berguna bagi unit lain. Anda …',['Membagikannya lewat jalur resmi agar bisa dimanfaatkan','Memberi tahu bila ditanya','Membagikannya ke rekan dekat saja','Menyimpannya sendiri','Merahasiakannya agar unit Anda unggul'],'Jejaring kerja: berbagi untuk tujuan bersama.'),
+KP('Jejaring kerja','Anda baru pindah ke kantor baru. Anda …',['Berkenalan dengan rekan dan aktif membangun kerja sama','Menunggu diajak berkenalan','Berkenalan dengan atasan saja','Menyendiri','Membandingkan dengan kantor lama secara negatif'],'Jejaring kerja: proaktif membangun relasi.'),
+KP('Jejaring kerja','Proyek bersama gagal mencapai target. Anda …',['Mengajak tim mengevaluasi bersama dan menyusun perbaikan','Menganalisis kesalahan sendiri','Menunggu arahan atasan','Mencari siapa yang salah','Menyalahkan unit lain'],'Jejaring kerja: menyelesaikan masalah bersama.'),
+KP('Sosial budaya','Perayaan adat di wilayah kerja Anda menutup jalan menuju kantor. Anda …',['Menghormatinya dan menyesuaikan jadwal perjalanan','Mencari jalan lain','Menunggu sampai selesai','Mengeluh di media sosial','Memprotes panitia dengan marah'],'Sosial budaya: menghormati tradisi setempat.'),
+KP('Sosial budaya','Rekan penyandang disabilitas kesulitan mengakses ruang rapat. Anda …',['Membantunya dan mengusulkan fasilitas yang ramah disabilitas','Membantunya','Meminta orang lain membantu','Membiarkannya','Menganggapnya merepotkan'],'Sosial budaya: peduli dan inklusif.'),
+KP('Sosial budaya','Dua rekan bertengkar karena beda pandangan politik. Anda …',['Menengahi dengan tenang dan mengajak saling menghormati perbedaan','Mengajak mereka kembali bekerja','Melapor ke atasan','Membiarkannya','Ikut memanaskan suasana'],'Sosial budaya: menjaga kerukunan.'),
+KP('Adaptasi TIK','Komputer kantor Anda terkena virus. Anda …',['Memutus jaringan, melapor ke tim TI, dan tidak membuka file mencurigakan','Melapor ke tim TI','Mematikan komputer','Tetap bekerja seperti biasa','Mengirim file itu ke rekan untuk dicek'],'Adaptasi TIK: tanggap terhadap keamanan siber.'),
+KP('Adaptasi TIK','Kantor meminta laporan dalam bentuk dasbor digital. Anda …',['Mempelajari alatnya dan membuat dasbor yang rapi','Meminta contoh dari rekan','Membuatnya seadanya','Mengirim dalam format lama','Menolak'],'Adaptasi TIK: mau belajar teknologi baru.'),
+KP('Adaptasi TIK','Rapat diadakan daring dan Anda belum pernah memakai aplikasinya. Anda …',['Mencoba aplikasinya sebelum rapat agar lancar','Bertanya cara memakainya sebelum rapat','Bergabung lalu belajar saat rapat','Bergabung terlambat','Tidak ikut rapat'],'Adaptasi TIK: persiapan agar tidak menghambat.'),
+KP('Profesionalisme','Anda diberi target kerja yang tinggi. Anda …',['Menyusun rencana kerja rinci dan bekerja keras mencapainya','Berusaha sebaik mungkin','Mengerjakan semampunya','Meminta target diturunkan','Menyerah sebelum mencoba'],'Profesionalisme: terencana dan berorientasi hasil.'),
+KP('Profesionalisme','Teman dekat meminta Anda mempercepat urusannya di luar prosedur. Anda …',['Menolak dan menjelaskan prosedur yang berlaku','Menyarankannya mengikuti antrean','Membantu sedikit','Membantu diam-diam','Langsung membantunya'],'Profesionalisme: adil dan taat prosedur.'),
+KP('Profesionalisme','Anda sedang tidak enak badan, padahal ada tugas penting. Anda …',['Mengabari atasan dan memastikan tugas tetap tertangani','Tetap bekerja sebisanya','Menunda tugasnya','Izin tanpa menyerahkan tugas','Tidak masuk tanpa kabar'],'Profesionalisme: bertanggung jawab dan komunikatif.'),
+KP('Anti radikalisme','Remaja di lingkungan Anda mulai terpapar paham kekerasan dari media sosial. Anda …',['Mengajaknya berdialog dan melibatkan keluarga serta tokoh masyarakat','Menasihatinya','Melapor ke orang tuanya','Menjauhinya','Membiarkannya'],'Anti radikalisme: merangkul dan mencegah sejak dini.'),
+KP('Anti radikalisme','Anda diminta membuat konten media sosial kantor. Anda …',['Membuat konten yang menyejukkan dan memperkuat persatuan','Membuat konten informatif','Menyalin konten orang lain','Membuat konten provokatif agar viral','Menolak'],'Anti radikalisme: aktif menyebarkan pesan damai.'),
+KP('Anti radikalisme','Sebuah ceramah mengajak mengganti dasar negara. Anda …',['Menolak, meluruskan dengan dasar Pancasila, dan melapor bila mengarah ke makar','Menolak ajakannya','Pergi dari acara','Mendengarkan saja','Menyetujuinya'],'Anti radikalisme: teguh pada Pancasila.'),
+NM('Hitung','15% dari 240 adalah …',['36','24','30','40','48'],'10% = 24, 5% = 12, jadi 15% = 36.'),
+NM('Hitung','2/5 + 3/10 = …',['7/10','5/15','1/2','3/5','4/5'],'2/5 = 4/10, jadi 4/10 + 3/10 = 7/10.'),
+NM('Hitung','0,25 × 0,4 = …',['0,1','0,01','1','0,65','0,15'],'0,25 × 0,4 = 1/4 × 0,4 = 0,1.'),
+NM('Hitung','√1.225 = …',['35','25','45','33','37'],'Berakhiran 25, jadi akarnya berakhiran 5. 35² = 1.225.'),
+NM('Hitung','125 × 48 = …',['6.000','5.800','6.250','6.400','5.000'],'Kali 1.000 bagi 8: 48.000 ÷ 8 = 6.000.'),
+NM('Hitung','3/4 ÷ 3/8 = …',['2','1/2','9/32','3/2','4'],'3/4 × 8/3 = 2.'),
+NM('Soal cerita','Setelah naik 10%, harga barang menjadi Rp55.000. Harga awalnya …',['Rp50.000','Rp49.500','Rp45.000','Rp60.500','Rp52.000'],'Harga akhir = 110% harga awal, jadi 55.000 ÷ 1,1 = 50.000.'),
+NM('Soal cerita','A bisa menyelesaikan pekerjaan dalam 6 jam, B dalam 12 jam. Jika dikerjakan bersama, selesai dalam …',['4 jam','9 jam','3 jam','6 jam','18 jam'],'(6 × 12) ÷ (6 + 12) = 72 ÷ 18 = 4 jam.'),
+NM('Soal cerita','Tabungan Rp5.000.000 mendapat bunga tunggal 6% per tahun. Bunga setelah 2 tahun adalah …',['Rp600.000','Rp300.000','Rp360.000','Rp650.000','Rp1.200.000'],'5.000.000 × 6% × 2 = 600.000.'),
+NM('Soal cerita','Perbandingan umur A dan B adalah 2 : 3. Jumlah umur mereka 45 tahun. Umur B adalah …',['27 tahun','18 tahun','30 tahun','25 tahun','15 tahun'],'45 ÷ 5 = 9, jadi B = 3 × 9 = 27.'),
+NM('Soal cerita','Sebuah bus menempuh 180 km dalam 3 jam. Kecepatan rata-ratanya …',['60 km/jam','54 km/jam','90 km/jam','45 km/jam','65 km/jam'],'180 ÷ 3 = 60 km/jam.'),
+NM('Soal cerita','Lampu A berkedip setiap 6 menit dan lampu B setiap 8 menit. Keduanya berkedip bersama pukul 08.00. Mereka akan berkedip bersama lagi pukul …',['08.24','08.48','08.14','08.12','08.30'],'KPK 6 dan 8 = 24, jadi 24 menit kemudian.'),
+NM('Deret','100, 95, 85, 70, 50, …',['25','30','20','35','15'],'Selisihnya −5, −10, −15, −20, lalu −25.'),
+NM('Deret','2, 3, 5, 7, 11, 13, …',['17','15','19','16','21'],'Deret bilangan prima. Setelah 13 adalah 17.'),
+NM('Deret','1, 8, 27, 64, …',['125','100','81','216','96'],'Bilangan pangkat tiga: 1³, 2³, 3³, 4³, lalu 5³ = 125.'),
+NM('Deret','81, 27, 9, 3, …',['1','0','1/3','2','6'],'Setiap suku dibagi 3.'),
+PQ('x = 20% dari 50 dan y = 50% dari 20. Hubungan x dan y …',2,'x = 10 dan y = 10.'),
+PQ('x = 3/7 dan y = 0,4. Hubungan x dan y …',0,'3/7 ≈ 0,43, lebih dari 0,4.'),
+PQ('x = √64 + √36 dan y = √100. Hubungan x dan y …',0,'x = 8 + 6 = 14, y = 10.'),
+PQ('x = (−2)² dan y = −2². Hubungan x dan y …',0,'x = 4, sedangkan y = −(2²) = −4.'),
+PQ('p bilangan bulat dengan 2 < p < 5. x = p dan y = 3. Hubungan x dan y …',4,'p bisa 3 (x = y) atau 4 (x > y), jadi tidak dapat ditentukan.'),
+VB('Silogisme','Semua karyawan memakai seragam pada hari Senin. Hari ini Senin dan Dian tidak memakai seragam. Kesimpulannya …',['Dian bukan karyawan','Dian karyawan','Dian lupa memakai seragam','Sebagian karyawan tidak berseragam','Tidak dapat disimpulkan'],'Kalau Dian karyawan, ia pasti berseragam. Karena tidak, Dian bukan karyawan.'),
+VB('Silogisme','Jika lampu merah menyala, kendaraan berhenti. Kendaraan tidak berhenti. Kesimpulannya …',['Lampu merah tidak menyala','Lampu merah menyala','Lampu hijau menyala','Kendaraan melanggar','Tidak dapat disimpulkan'],'Modus tollens: tidak Q, maka tidak P.'),
+VB('Silogisme','Sebagian pegawai gemar membaca. Semua yang gemar membaca berwawasan luas. Kesimpulannya …',['Sebagian pegawai berwawasan luas','Semua pegawai berwawasan luas','Semua yang berwawasan luas adalah pegawai','Tidak ada pegawai yang berwawasan luas','Semua pegawai gemar membaca'],'Pegawai yang gemar membaca pasti berwawasan luas.'),
+VB('Silogisme','Tidak ada pelajar yang malas lulus ujian. Rina lulus ujian. Kesimpulannya …',['Rina bukan pelajar yang malas','Rina pelajar yang malas','Rina bukan pelajar','Semua yang lulus rajin','Tidak dapat disimpulkan'],'Kalau Rina pelajar malas, ia tidak akan lulus.'),
+VB('Penalaran induktif','Di tiga kota, pemakaian transportasi umum naik setelah tarifnya diturunkan. Kota D akan menurunkan tarif. Kesimpulan yang paling tepat …',['Pemakaian transportasi umum di kota D kemungkinan naik','Pemakaian di kota D pasti naik dua kali lipat','Pemakaian di kota D pasti turun','Tarif tidak berpengaruh','Semua warga kota D akan naik bus'],'Penalaran induktif: berdasarkan pola, hasilnya kemungkinan, bukan kepastian.'),
+VB('Penalaran induktif','Dari 50 sampel bibit padi varietas X yang diuji, semuanya tahan hama. Kesimpulan yang paling tepat …',['Varietas X cenderung tahan hama','Semua padi tahan hama','Varietas X pasti tidak pernah terkena hama selamanya','Varietas lain tidak tahan hama','Hama tidak menyerang sawah'],'Kesimpulan dari sampel bersifat kecenderungan.'),
+VB('Penalaran induktif','Setelah jam kerja fleksibel diterapkan di empat unit, keterlambatan pegawai menurun. Kesimpulan yang paling tepat …',['Jam kerja fleksibel kemungkinan menurunkan keterlambatan di unit lain','Semua pegawai pasti tidak akan terlambat lagi','Jam kerja fleksibel menurunkan kinerja','Keterlambatan tidak ada hubungannya dengan jam kerja','Unit lain pasti menolak'],'Pola di beberapa unit memberi dugaan kuat, bukan kepastian.'),
+VB('Penalaran analitis','Andi, Beni, dan Coki masing-masing membeli satu buah berbeda: apel, jeruk, atau mangga. Andi tidak membeli apel. Beni membeli jeruk. Coki membeli …',['Apel','Jeruk','Mangga','Apel atau mangga','Tidak dapat ditentukan'],'Beni jeruk, Andi bukan apel jadi mangga, Coki apel.'),
+VB('Penalaran analitis','Nilai Tari lebih tinggi dari Uni. Uni lebih tinggi dari Vina. Wati lebih rendah dari Vina. Xena lebih tinggi dari Tari. Siapa yang nilainya tertinggi ketiga?',['Uni','Tari','Vina','Xena','Wati'],'Urutan: Xena, Tari, Uni, Vina, Wati.'),
+VB('Penalaran analitis','Dodi, Eka, dan Fani adalah guru, dokter, dan polisi. Dodi bukan dokter. Eka bukan guru dan bukan dokter. Pekerjaan Fani adalah …',['Dokter','Guru','Polisi','Guru atau dokter','Tidak dapat ditentukan'],'Eka polisi, Dodi guru, jadi Fani dokter.'),
+VB('Penalaran analitis','Enam orang P, Q, R, S, T, U duduk melingkar. P berhadapan dengan S. Q tepat setelah P searah jarum jam, R tepat setelah Q. T berhadapan dengan R. Siapa yang berhadapan dengan Q?',['U','T','S','R','P'],'Kursi 1 sampai 6: P1, Q2, R3, S4, T6, sehingga U5 berhadapan dengan Q2.')
+);
+const tagOf=q=>{const t=(q[1]+' '+q[4]).toLowerCase();if(q[0]==='TKP'){if(/radikal/.test(t))return'Anti radikalisme';if(/tik|teknologi|digital|siber|aplikasi/.test(q[4].toLowerCase()))return'Adaptasi TIK';if(/jejaring/.test(t))return'Jejaring kerja';if(/sosial budaya/.test(t))return'Sosial budaya';if(/profesional/.test(t))return'Profesionalisme';return'Pelayanan publik'}
+if(q[0]==='TWK'){if(/baku|kalimat|kapital|penulisan "di"|bahasa negara|berkedudukan/.test(t))return'Bahasa Indonesia';if(/integritas|gratifikasi|amplop|berakhlak|printer|memalsukan/.test(t))return'Integritas';if(/bela negara|pembelaan negara|pertahanan/.test(t))return'Bela negara';if(/sumpah pemuda|nasionalisme|budi utomo|indonesia raya|proklamasi|kebangkitan/.test(t))return'Nasionalisme';return'Empat konsensus'}
+if(q[0]==='Verbal'){if(/kemungkinan|cenderung|survei|induktif/.test(t))return'Penalaran induktif';if(/antre|tinggi|rapat|rumah|urutan|duduk|buah|nilai|pekerjaan/.test(t))return'Penalaran analitis';return'Silogisme'}return q[0]};
+Q.forEach(q=>{if(!q[6])q[6]=tagOf(q)});
+
+const genNumT=t=>{let g;do{g=pick(t==='h'?GH:t==='d'?GD:GP)()}while(g.xy&&Math.abs(g.xy[0]-2*g.xy[1])<1e-9);let opts,ai;if(g.o){opts=g.o;ai=g.a}else{opts=distract(g.a,g.d||Math.max(1,Math.round(g.a*0.05)));ai=opts.indexOf(nf(g.a))}return[t==='h'?'Hitung':t==='d'?'Deret':'Perbandingan',t==='p'?'Hubungan x dan y yang tepat: '+g.q:g.q+(t==='d'?' Suku berikutnya …':' = …'),opts,ai,g.e]};
+const GENOF={Hitung:'h',Deret:'d',Perbandingan:'p'};
+const NUMS=['Hitung','Deret','Perbandingan','Soal cerita'],VBS=['Silogisme','Penalaran induktif','Penalaran analitis'];
+const TWS=['Nasionalisme','Integritas','Bela negara','Empat konsensus','Bahasa Indonesia'],TKS=['Pelayanan publik','Jejaring kerja','Sosial budaya','Adaptasi TIK','Profesionalisme','Anti radikalisme'];
+const isTIU=q=>!['TWK','TKP'].includes(q[0]);
+function poolOf(c){if(c==='mix')return Q.concat(Array.from({length:3},genFig),Array.from({length:3},genNum));if(c==='TIU')return Q.filter(isTIU).concat(Array.from({length:5},genFig),Array.from({length:5},genNum));if(c==='TWK'||c==='TKP')return Q.filter(q=>q[0]===c);
+const[g,s]=c.split(':');if(g==='TWK'||g==='TKP')return Q.filter(q=>q[0]===g&&q[6]===s);
+if(s==='Numerik')return Q.filter(q=>NUMS.includes(q[0])).concat(Array.from({length:6},genNum));if(s==='Verbal')return Q.filter(q=>q[0]==='Verbal');
+if(VBS.includes(s))return Q.filter(q=>q[0]==='Verbal'&&q[6]===s);if(s==='Figural')return Q.filter(q=>q[0]==='Figural').concat(Array.from({length:25},genFig));
+return Q.filter(q=>q[0]===s).concat(GENOF[s]?Array.from({length:25},()=>genNumT(GENOF[s])):[])}
+const cnt=f=>Q.filter(f).length,op=(v,l,n)=>`<option value="${v}">${l}${n!==undefined?` (${n})`:''}</option>`;
+$('#cat').innerHTML=op('mix','Campur TWK, TIU, TKP',Q.length)+`<optgroup label="TIU">${op('TIU','TIU semua',cnt(isTIU))}${op('TIU:Numerik','Numerik semua',cnt(q=>NUMS.includes(q[0]))+'+ acak')}${NUMS.map(s=>op('TIU:'+s,'Numerik: '+s,cnt(q=>q[0]===s)+(GENOF[s]?'+ acak':''))).join('')}${op('TIU:Verbal','Verbal semua',cnt(q=>q[0]==='Verbal'))}${VBS.map(s=>op('TIU:'+s,'Verbal: '+s,cnt(q=>q[0]==='Verbal'&&q[6]===s))).join('')}${op('TIU:Figural','Figural (serial, analogi, matriks)','acak tak terbatas')}</optgroup><optgroup label="TWK">${op('TWK','TWK semua',cnt(q=>q[0]==='TWK'))}${TWS.map(s=>op('TWK:'+s,s,cnt(q=>q[0]==='TWK'&&q[6]===s))).join('')}</optgroup><optgroup label="TKP">${op('TKP','TKP semua',cnt(q=>q[0]==='TKP'))}${TKS.map(s=>op('TKP:'+s,s,cnt(q=>q[0]==='TKP'&&q[6]===s))).join('')}</optgroup>`;
+const goLab=()=>{$('#go').textContent='Mulai '+$('#nq').value+' soal'};$('#nq').addEventListener('change',goLab);
+
+/* routing */
+const views=['rencana','perkalian','trik','coretan','soal','cepat','game','semangat'];
+/* navigasi grup + misi harian */
+const IC={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7"/>',pen:'<path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'};
+const GR=[['Beranda','home',['rencana']],['Belajar','book',['trik','coretan']],['Latihan','pen',['perkalian','soal','cepat']],['Game','star',['game','semangat']]];
+const VL={trik:'Trik hitung',coretan:'Coretan cepat',perkalian:'Perkalian',soal:'Soal latihan',cepat:'Latihan cepat',game:'Game',semangat:'Semangat'};
+const svgI=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
+const lastV=store.get('skd-lastv',{});
+$('#gnav').innerHTML=GR.map((g,i)=>`<a href="#${lastV[i]||g[2][0]}" data-g="${i}">${svgI(g[1])}<span>${g[0]}</span></a>`).join('');
+const MS=[['kali','Latihan perkalian 1 putaran','perkalian'],['soal','Kerjakan soal latihan atau latihan cepat','soal'],['tiu','Main Kejar Waktu TIU','game'],['game','Main Kilat TWK atau Urutkan TKP','game']];
+const msKey=()=>'skd-ms-'+ymd(new Date());
+const drawMs=()=>{const got=store.get(msKey(),[]);const n=MS.filter(m=>got.includes(m[0])).length;const C=2*Math.PI*30;
+$('#ring').innerHTML=`<circle class="bg" cx="38" cy="38" r="30"/><circle class="fg2" cx="38" cy="38" r="30" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-n/MS.length)}" transform="rotate(-90 38 38)"/><text x="38" y="44" text-anchor="middle">${n}/${MS.length}</text>`;
+$('#msub').textContent=n===MS.length?'Semua misi selesai! Kamu luar biasa hari ini.':n?`Tinggal ${MS.length-n} lagi. Selesaikan semua untuk bonus 30 XP.`:'Selesaikan 4 misi kecil ini untuk bonus 30 XP.';
+$('#mlist').innerHTML=MS.map(m=>`<a class="ms${got.includes(m[0])?' ok':''}" href="#${m[2]}"><span class="ck">${got.includes(m[0])?'✓':''}</span><span>${m[1]}</span><em>${got.includes(m[0])?'Selesai':'Mulai ›'}</em></a>`).join('')};
+const mission=k=>{const key=msKey(),got=store.get(key,[]);if(got.includes(k))return;got.push(k);store.set(key,got);if(MS.every(m=>got.includes(m[0]))){store.set('skd-msall',store.get('skd-msall',0)+1);setTimeout(()=>{toast('Misi harian selesai! +30 XP','big');addXP(30);confetti()},600)}drawMs()};
+drawMs();
+const route=()=>{const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'rencana';views.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));document.body.dataset.v=v;const gi=GR.findIndex(g=>g[2].includes(v));lastV[gi]=v;store.set('skd-lastv',lastV);
+document.querySelectorAll('#gnav a').forEach((a,i)=>{if(i===gi){a.setAttribute('aria-current','page');a.setAttribute('href','#'+v)}else a.removeAttribute('aria-current')});
+const g=GR[gi];$('#subnav').innerHTML=g[2].length>1?g[2].map(x=>`<a href="#${x}"${x===v?' aria-current="page"':''}>${VL[x]}</a>`).join(''):'';if(v==='rencana')drawMs();window.scrollTo(0,0)};
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body></html>
