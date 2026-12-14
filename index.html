@@ -116,6 +116,17 @@ input.ans{font-size:32px;width:min(180px,100%);text-align:center;font-weight:700
 .scroll{overflow-x:auto}
 @media(prefers-reduced-motion:no-preference){.pop{animation:pop .25s ease}@keyframes pop{from{transform:scale(.9);opacity:.4}}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.tbl{font-size:11px}}
+.pk{max-width:520px;margin-inline:auto}.pkhd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.pkmode{display:flex;border:2px solid var(--blue);border-radius:12px;overflow:hidden}.pkmode button{min-height:38px;border:0;border-radius:0;background:var(--card);color:var(--blue);padding:0 12px;font-size:14px}.pkmode button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+.pklv{display:flex;gap:6px;flex-wrap:wrap;padding:12px 0 4px}.pklv button{flex:none;min-height:38px;border-radius:19px;background:var(--card);color:var(--ink);border:1.5px solid var(--grid);font-size:14px;padding:0 14px;font-weight:600}.pklv button[aria-pressed=true]{background:var(--hl);border-color:var(--blue);color:var(--ink)}
+.pkbar{height:8px;border-radius:4px;background:var(--grid);overflow:hidden;margin:10px 0 4px}.pkbar i{display:block;height:100%;width:100%;background:var(--blue);transition:width 1s linear}.pkbar.low i{background:var(--red)}
+.pkstage{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:6px 0}.pkstage .q{margin:0}
+.pk input.ans{width:150px;font-size:40px;min-height:64px;border:2.5px dashed var(--blue);background:var(--bg);color:var(--ink);caret-color:var(--blue)}
+.pkpad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:340px;margin:6px auto 0}.pkpad button{min-height:58px;font-size:26px;background:var(--card);color:var(--ink);border:1.5px solid var(--grid);box-shadow:0 3px 0 var(--grid);border-radius:14px;padding:0;touch-action:manipulation}.pkpad button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--grid)}
+.pkpad .pkdel{color:var(--red);font-size:22px}.pkpad .pkok{background:var(--blue);color:var(--bg);border-color:var(--blue);font-size:18px;box-shadow:0 3px 0 light-dark(#12296b,#5a7ad0)}
+.pkstat{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 10px}.pkstat span{background:var(--bg);border:1.5px solid var(--grid);border-radius:12px;text-align:center;padding:6px 2px}.pkstat small{display:block;color:var(--mute);font-size:12px}.pkstat b{font-size:22px}
+.pkgo{width:100%;min-height:54px;font-size:19px;border-radius:14px}.pk #miss h3{margin-top:14px}
+#pkHome .pk{margin-bottom:18px}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <div id="toasts" aria-live="polite"></div>
 <div class="wrap">
@@ -128,6 +139,7 @@ input.ans{font-size:32px;width:min(180px,100%);text-align:center;font-weight:700
 
 <section id="v-rencana">
 <div class="grid" style="margin-bottom:8px"><div class="card misi"><div class="mhd"><svg class="ring" id="ring" viewBox="0 0 76 76" role="img" aria-label="Progres misi"></svg><div><h3 style="margin:0">Misi hari ini</h3><p class="sub" id="mSubT" style="margin:4px 0 0"></p></div></div><div id="mlist"></div></div><div class="card cd" id="cd"></div></div>
+<div id="pkHome"></div>
 <figure class="card ay ayh" id="ayHome"></figure>
 <h2>Target skor per bagian</h2>
 <p>Format SKD 2026: <b>110 soal, 100 menit</b>. Garis merah = nilai ambang batas (wajib lewat semua). Batang biru = target kita.</p>
@@ -154,21 +166,18 @@ input.ans{font-size:32px;width:min(180px,100%);text-align:center;font-weight:700
 
 <section id="v-perkalian">
 <h2>Latihan perkalian kilat</h2>
-<div class="card">
-<div class="row" style="justify-content:center">
-<label for="lvl">Level</label>
-<select id="lvl">
-<option value="1">1. Tabel 2 sampai 5</option><option value="2">2. Tabel 6 sampai 9</option><option value="3">3. Tabel 1 sampai 10 campur</option><option value="4">4. Tabel 11 sampai 20</option><option value="5">5. Dua digit × satu digit</option><option value="6">6. Pembagian (kebalikan tabel)</option><option value="7">7. Kuadrat 11 sampai 25</option>
-</select>
-<button id="start">Mulai 60 detik</button>
-</div>
-<div class="q" id="mq" aria-live="polite">7 × 8</div>
-<div class="row" style="justify-content:center"><input class="ans" id="ma" inputmode="numeric" autocomplete="off" aria-label="Jawaban" placeholder="?"><button id="msub">Jawab</button></div>
-<div class="fb" id="mf"></div>
-<div class="stat"><span>Waktu <b id="mt">60</b></span><span>Benar <b id="mc">0</b></span><span>Salah <b id="mw">0</b></span><span>Rekor level ini <b id="mb">0</b></span></div>
-<p class="sub" style="text-align:center;margin-top:10px">Ketik jawaban lalu ketuk Jawab (atau tekan Enter). Target awal: 20 benar per menit di level 1 sampai 3 sebelum naik level.</p>
+<div id="pkSlot"><div class="card pk" id="pkCard">
+<div class="pkhd"><div><h3 style="margin:0">Perkalian kilat</h3><p class="sub" style="margin:2px 0 0">Pilih level, tekan Mulai, lalu ketuk angka.</p></div><div class="pkmode" id="pkMode" role="group" aria-label="Mode"><button data-m="t" aria-pressed="true">60 detik</button><button data-m="s" aria-pressed="false">Santai</button></div></div>
+<div class="pklv" id="pkLv" role="group" aria-label="Level"><button data-l="1" aria-pressed="true">Tabel 2–5</button><button data-l="2" aria-pressed="false">Tabel 6–9</button><button data-l="3" aria-pressed="false">Campur 1–10</button><button data-l="4" aria-pressed="false">Tabel 11–20</button><button data-l="5" aria-pressed="false">2 digit × 1</button><button data-l="6" aria-pressed="false">Pembagian</button><button data-l="7" aria-pressed="false">Kuadrat</button></div>
+<input type="hidden" id="lvl" value="1">
+<div class="pkbar" id="pkBarW"><i id="pkBar"></i></div>
+<div class="pkstage"><div class="q" id="mq" aria-live="polite">Siap?</div><input class="ans" id="ma" inputmode="none" autocomplete="off" aria-label="Jawaban" placeholder="?"></div>
+<div class="fb" id="mf">Jawaban dicek otomatis begitu angkanya lengkap.</div>
+<div class="pkpad" id="pkPad"><button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button><button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button><button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button><button data-k="del" class="pkdel" aria-label="Hapus">⌫</button><button data-k="0">0</button><button data-k="ok" id="msub" class="pkok">Jawab</button></div>
+<div class="pkstat"><span><small>Waktu</small><b id="mt">60</b></span><span><small>Benar</small><b id="mc">0</b></span><span><small>Salah</small><b id="mw">0</b></span><span><small>Rekor</small><b id="mb">0</b></span></div>
+<button id="start" class="pkgo">Mulai</button>
 <div id="miss"></div>
-</div>
+</div></div>
 <h3>Tabel perkalian 1 sampai 10</h3>
 <p class="sub">Ketuk satu kotak untuk menyorot baris dan kolomnya. Hafalkan yang sering salah, biasanya 6×7, 7×8, 8×9, 6×8.</p>
 <div class="tbl" id="tbl"></div>
@@ -511,18 +520,28 @@ const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const gen={1:()=>[R(2,5),R(2,10)],2:()=>[R(6,9),R(2,10)],3:()=>[R(2,10),R(2,10)],4:()=>[R(11,20),R(2,9)],5:()=>[R(12,99),R(3,9)],6:()=>{const a=R(2,10),b=R(2,10);return[a*b,a,'÷']},7:()=>{const a=R(11,25);return[a,a,'²']}};
 let cur=null,tm=null,left=0,c=0,w=0,misses=[];
 const best=store.get('skd-best',{});
-const ask=()=>{const g=gen[$('#lvl').value]();const op=g[2]||'×';cur={a:g[0],b:g[1],op,v:op==='÷'?g[0]/g[1]:g[0]*g[1]};$('#mq').textContent=op==='²'?`${cur.a}²`:`${cur.a} ${op} ${cur.b}`;$('#mq').classList.remove('pop');void $('#mq').offsetWidth;$('#mq').classList.add('pop');$('#ma').value=''};
+let mode='t',run=false;
+const qTxt=()=>cur.op==='²'?`${cur.a}²`:`${cur.a} ${cur.op} ${cur.b}`;
+const ask=()=>{const g=gen[$('#lvl').value]();const op=g[2]||'×';cur={a:g[0],b:g[1],op,v:op==='÷'?g[0]/g[1]:g[0]*g[1]};$('#mq').textContent=qTxt();$('#mq').classList.remove('pop');void $('#mq').offsetWidth;$('#mq').classList.add('pop');$('#ma').value=''};
 const showBest=()=>$('#mb').textContent=best[$('#lvl').value]||0;
-showBest();$('#lvl').addEventListener('change',showBest);
-$('#start').addEventListener('click',()=>{clearInterval(tm);left=60;c=0;w=0;misses=[];$('#mc').textContent=0;$('#mw').textContent=0;$('#mt').textContent=60;$('#mf').textContent='';$('#miss').innerHTML='';ask();$('#ma').focus();
-tm=setInterval(()=>{left--;$('#mt').textContent=left;if(left<=0){clearInterval(tm);const L=$('#lvl').value;let msg=`Waktu habis! ${c} benar.`;if(c>(best[L]||0)){best[L]=c;store.set('skd-best',best);msg+=' Rekor baru!';showBest()}$('#mf').textContent=msg;markDay();addXP(c);mission('kali');$('#mf').style.color='var(--blue)';cur=null;
-if(misses.length)$('#miss').innerHTML='<h3>Yang perlu diulang</h3><p class="ex">'+misses.map(m=>m).join(' &nbsp;·&nbsp; ')+'</p>'}},1000)});
-const submit=()=>{if(!cur||$('#ma').value===''){$('#ma').focus();return}const ok=+$('#ma').value===cur.v;
-if(ok){c++;fx(true,$('#mq'));$('#mf').textContent=praise();$('#mf').style.color='var(--ok)'}else{w++;fx(false,$('#ma'));const q=cur.op==='²'?`${cur.a}²`:`${cur.a} ${cur.op} ${cur.b}`;misses.push(`${q} = ${cur.v}`);$('#mf').textContent=`Belum tepat: ${q} = ${cur.v}`;$('#mf').style.color='var(--red)'}
-$('#mc').textContent=c;$('#mw').textContent=w;ask();$('#ma').focus()};
+const setBar=()=>{$('#pkBar').style.width=(mode==='t'?left/60*100:100)+'%';$('#pkBarW').classList.toggle('low',mode==='t'&&run&&left<=10)};
+const pkIdle=()=>{run=false;cur=null;clearInterval(tm);$('#start').textContent='Mulai';$('#mq').textContent='Siap?';$('#ma').value='';$('#mt').textContent=mode==='t'?60:'∞';left=60;setBar()};
+const pkEnd=()=>{clearInterval(tm);run=false;const L=$('#lvl').value;let msg=`Selesai! ${c} benar dari ${c+w} soal.`;if(mode==='t'&&c>(best[L]||0)){best[L]=c;store.set('skd-best',best);msg+=' Rekor baru!';showBest();if(c)confetti()}$('#mf').textContent=msg;$('#mf').style.color='var(--blue)';if(c){markDay();addXP(c);mission('kali')}cur=null;$('#mq').textContent=c?'👏':'Siap?';$('#start').textContent='Main lagi';
+if(misses.length)$('#miss').innerHTML='<h3>Yang perlu diulang</h3><p class="ex">'+[...new Set(misses)].join(' &nbsp;·&nbsp; ')+'</p>'};
+const pkStart=()=>{clearInterval(tm);left=60;c=0;w=0;misses=[];run=true;$('#mc').textContent=0;$('#mw').textContent=0;$('#mt').textContent=mode==='t'?60:'∞';$('#mf').textContent=mode==='t'?'Ayo! Ketuk angka jawabannya.':'Santai saja, tidak ada batas waktu. Tekan Selesai kalau sudah.';$('#mf').style.color='var(--mute)';$('#miss').innerHTML='';$('#start').textContent=mode==='t'?'Ulang dari awal':'Selesai';ask();setBar();
+if(mode==='t')tm=setInterval(()=>{left--;$('#mt').textContent=left;setBar();if(left<=0)pkEnd()},1000)};
+showBest();pkIdle();
+$('#pkLv').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#lvl').value=b.dataset.l;$('#pkLv').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));showBest();$('#mf').textContent='Level: '+b.textContent+'.';$('#mf').style.color='var(--mute)';if(run)ask()});
+$('#pkMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;$('#pkMode').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));pkIdle();$('#mf').textContent=mode==='t'?'Jawab sebanyak mungkin dalam 60 detik.':'Mode santai: tanpa waktu, cocok untuk menghafal.';$('#mf').style.color='var(--mute)'});
+$('#start').addEventListener('click',()=>{if(run&&mode==='s')return pkEnd();pkStart()});
+const submit=()=>{if(!run){pkStart();return}if(!cur||$('#ma').value==='')return;const ok=+$('#ma').value===cur.v;
+if(ok){c++;fx(true,$('#mq'));$('#mf').textContent=praise();$('#mf').style.color='var(--ok)'}else{w++;fx(false,$('#ma'));misses.push(`${qTxt()} = ${cur.v}`);$('#mf').textContent=`Belum tepat: ${qTxt()} = ${cur.v}`;$('#mf').style.color='var(--red)'}
+$('#mc').textContent=c;$('#mw').textContent=w;ask()};
+const auto=()=>{if(run&&cur&&$('#ma').value.length>=String(cur.v).length)submit()};
+$('#ma').addEventListener('input',()=>{$('#ma').value=$('#ma').value.replace(/\D/g,'');auto()});
 $('#ma').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();submit()}});
-$('#msub').addEventListener('pointerdown',e=>e.preventDefault());
-$('#msub').addEventListener('click',submit);
+$('#pkPad').addEventListener('pointerdown',e=>e.preventDefault());
+$('#pkPad').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;if(k==='ok')return submit();if(!run){pkStart();if(k==='del')return}if(k==='del'){$('#ma').value=$('#ma').value.slice(0,-1);return}if($('#ma').value.length<5){$('#ma').value+=k;auto()}});
 
 /* tricks */
 const KG=[['Perkalian',[
@@ -1153,7 +1172,7 @@ const mission=k=>{const key=msKey(),got=store.get(key,[]);if(got.includes(k))ret
 drawMs();
 const route=()=>{const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'rencana';views.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));document.body.dataset.v=v;const gi=GR.findIndex(g=>g[2].includes(v));lastV[gi]=v;store.set('skd-lastv',lastV);
 document.querySelectorAll('#gnav a').forEach((a,i)=>{if(i===gi){a.setAttribute('aria-current','page');a.setAttribute('href','#'+v)}else a.removeAttribute('aria-current')});
-const g=GR[gi];$('#subnav').innerHTML=g[2].length>1?g[2].map(x=>`<a href="#${x}"${x===v?' aria-current="page"':''}>${VL[x]}</a>`).join(''):'';if(v==='rencana')drawMs();window.scrollTo(0,0)};
+const g=GR[gi];$('#subnav').innerHTML=g[2].length>1?g[2].map(x=>`<a href="#${x}"${x===v?' aria-current="page"':''}>${VL[x]}</a>`).join(''):'';if(v==='rencana')drawMs();const pk=$('#pkCard'),dst=v==='rencana'?$('#pkHome'):$('#pkSlot');if(pk.parentNode!==dst)dst.appendChild(pk);window.scrollTo(0,0)};
 window.addEventListener('hashchange',route);route();
 }
 </script>
